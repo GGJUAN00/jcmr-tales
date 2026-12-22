@@ -13,11 +13,12 @@ Investigado el 21-dic-2026. Orden de fuerza de la prueba: **[DATOS]** estudio co
 | Un segundo para enganchar: sorpresa → intriga → satisfacción | [OPINIÓN] Jenny Hoyos, en el [blog de YouTube](https://blog.youtube/creator-and-artist-stories/youtube-shorts-deep-dive/) |
 | El gancho debe entenderse sin sonido y anticipar el final; unir escenas con «pero» y «entonces»; ritmo rápido-medio-rápido-medio-rápido | [OPINIÓN] [entrevista de vidIQ](https://vidiq.com/blog/post/how-jenny-hoyos-gets-10m-views-per-youtube-short) |
 | Una caída en la curva es un punto exacto donde se van; un tramo plano es lo que hay que repetir, y antes | [OFICIAL] [Ayuda de YouTube](https://support.google.com/youtube/answer/9314415?hl=es) |
+| Máximo tres cosas en pantalla durante el gancho; hablar conciso más que rápido; mirar la forma de la curva y no solo el porcentaje. Sus mejores Shorts duran 34 s de media | [OPINIÓN] [Jenny Hoyos](https://rosetta.to/u/vidiq/how-jenny-hoyos-actually-makes-viral-shorts) |
 
 **Lo que no está probado:** no hay una cifra oficial de «buena retención», y las de los blogs se contradicen (para 30–60 s dicen desde 40 % hasta 80 %). Tampoco hay un estudio que compare historias animadas de más y de menos de 60 s. Nuestra única medida propia (Don Bruma): 43 % deslizó al inicio.
 
 ## Reglas obligatorias para cada video
-1. **Prueba muda.** Los primeros 3 segundos, sin sonido, deben contar el enredo. Si hace falta oír, se rehace el plano.
+1. **Prueba muda.** Los primeros 3 segundos, sin sonido, deben contar el enredo. Si hace falta oír, se rehace el plano. Como mucho tres elementos importantes en el encuadre.
 2. **La primera frase es el enredo personal**, no la regla general. Bien: «Hoy mi papá es mi hijo». Mal: «En este pueblo, el que pierde…» (va de segunda).
 3. **Pregunta abierta antes del segundo 9**, concreta y con un objeto: «la razón estaba escrita en una lista». No se responde hasta el 60–80 %.
 4. **La pregunta se recuerda** una vez a mitad de camino: el objeto reaparece en pantalla.
@@ -28,4 +29,4 @@ Investigado el 21-dic-2026. Orden de fuerza de la prueba: **[DATOS]** estudio co
 9. **Si no hace falta, se corta.** Cada frase debe ser chiste, pista o cambio; la duración sale de ahí.
 
 ## Cómo comprobarlo
-A las 48 h se mira en YouTube Studio: «eligieron verlo», porcentaje medio visto y la curva segundo a segundo (disponible para fechas desde el 25-nov-2026). Se anota aquí el segundo de cada caída y qué había en pantalla. **Cambiar una sola cosa por video** para saber qué funcionó.
+A las 48 h se mira en YouTube Studio: «eligieron verlo», porcentaje medio visto y la curva segundo a segundo (disponible para fechas desde el 25-nov-2026). Para ver los momentos clave, YouTube pide al menos 60 s de duración y 100 vistas, y tarda 1–2 días. Se compara con la media de los 10 últimos videos de duración parecida. Se anota aquí el segundo de cada caída y qué había en pantalla. **Cambiar una sola cosa por video** para saber qué funcionó.
