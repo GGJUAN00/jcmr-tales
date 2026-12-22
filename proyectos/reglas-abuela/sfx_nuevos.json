@@ -1,0 +1,15 @@
+[
+ {"name": "toc_toc_toc", "text": "three slow deliberate knocks on a wooden front door at night, eerie silence between knocks", "dur": 2.2},
+ {"name": "puerta_cruje", "text": "old wooden door creaking slowly open by itself, long eerie creak", "dur": 3},
+ {"name": "puerta_cierra", "text": "front door closing gently with a soft latch click", "dur": 1.2},
+ {"name": "llaves_cuello", "text": "bunch of brass keys jingling on a necklace", "dur": 1.2},
+ {"name": "pasitos_pantuflas", "text": "many tiny soft fluffy slippers hopping on a wooden floor, cute cartoon pitter patter", "dur": 4},
+ {"name": "deslizar_cama", "text": "kid sliding quickly under a bed on a wooden floor, fabric rustle", "dur": 1.5},
+ {"name": "reloj_nueve", "text": "old grandfather clock chiming the hour, deep warm bell strikes", "dur": 5},
+ {"name": "crujido_pan", "text": "crunchy fresh bread loaf crust squeezed, crackle", "dur": 1},
+ {"name": "pajaros_manana", "text": "gentle morning birds chirping outside a bedroom window, calm", "dur": 6},
+ {"name": "linterna_click", "text": "small plastic flashlight switch click on", "dur": 0.6},
+ {"name": "vinilo_inicio", "text": "vintage record player needle drop, soft vinyl crackle starting", "dur": 2},
+ {"name": "parpadeo_cartoon", "text": "cute cartoon eye blink sound, tiny squeak", "dur": 0.6},
+ {"name": "susto_golpe", "text": "short cartoon suspense hit, soft orchestral stab for a jump scare, kid friendly", "dur": 1.5}
+]

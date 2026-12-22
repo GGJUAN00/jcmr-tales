@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio (narrador del canal, Martín contando su historia)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.45, "speed": 1.1},
+  "leo": {"voice_id": "la6RPabI2cxKM6nIEr7B", "_nombre": "Leo Timoteo (niño, Leo)", "stability": 0.4, "similarity_boost": 0.8, "style": 0.5, "speed": 1.05},
+  "senora": {"voice_id": "eBthAb30UYbt2nojGXeA", "_nombre": "Regina (señora de la tienda, lenta y misteriosa)", "stability": 0.55, "similarity_boost": 0.8, "style": 0.35, "speed": 0.9},
+  "mama": {"voice_id": "9EU0h6CVtEDS6vriwwq5", "_nombre": "Veronica (mamá, cálida)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.45, "speed": 1.0}
+ }
+}

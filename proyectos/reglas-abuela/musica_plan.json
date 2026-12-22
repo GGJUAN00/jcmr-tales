@@ -1,0 +1,284 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "whimsical spooky",
+  "storybook"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "Gancho: la linterna",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm",
+    "music box",
+    "whispery"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 6000,
+   "lines": []
+  },
+  {
+   "section_name": "Las tres reglas",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "playful mysterious pizzicato"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 14100,
+   "lines": []
+  },
+  {
+   "section_name": "La abuela sale",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 5300,
+   "lines": []
+  },
+  {
+   "section_name": "Toc toc toc",
+   "positive_local_styles": [
+    "scary",
+    "suspenseful",
+    "low drone",
+    "dissonant high strings",
+    "tritone",
+    "heartbeat pulse",
+    "sparse",
+    "creepy music box",
+    "slow, irregular pulse",
+    "kid friendly"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "major key",
+    "cheerful",
+    "melodic"
+   ],
+   "duration_ms": 8000,
+   "lines": []
+  },
+  {
+   "section_name": "No abrí",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 5700,
+   "lines": []
+  },
+  {
+   "section_name": "La puerta se abre sola",
+   "positive_local_styles": [
+    "wonder",
+    "magical",
+    "awe",
+    "shimmering celesta",
+    "harp glissando",
+    "sweeping strings",
+    "major key",
+    "bright",
+    "medium, 90 bpm"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "scary"
+   ],
+   "duration_ms": 5500,
+   "lines": []
+  },
+  {
+   "section_name": "Pantuflas bailando",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "vintage swing dance"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 5700,
+   "lines": []
+  },
+  {
+   "section_name": "Corre a la cama",
+   "positive_local_styles": [
+    "urgent",
+    "chase",
+    "driving percussion",
+    "fast string ostinato",
+    "brass stabs",
+    "adventurous",
+    "energetic",
+    "fast, 140 bpm",
+    "kid friendly"
+   ],
+   "negative_local_styles": [
+    "slow",
+    "calm",
+    "sad"
+   ],
+   "duration_ms": 7500,
+   "lines": []
+  },
+  {
+   "section_name": "La abuela de verdad",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 6500,
+   "lines": []
+  },
+  {
+   "section_name": "El secreto",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling",
+    "mysterious",
+    "warm"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 6700,
+   "lines": []
+  },
+  {
+   "section_name": "Las nueve",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm",
+    "music box lullaby"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 8200,
+   "lines": []
+  },
+  {
+   "section_name": "Regla cuatro",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 4600,
+   "lines": []
+  },
+  {
+   "section_name": "Con ellas puestas",
+   "positive_local_styles": [
+    "playful mysterious sting",
+    "celesta",
+    "pizzicato",
+    "ends on a clear final note",
+    "short sting"
+   ],
+   "negative_local_styles": [
+    "long fade"
+   ],
+   "duration_ms": 5230,
+   "lines": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# Bitácora
+
+## 21 de diciembre de 2026
+- **Retención:** investigación con estudios de datos reales y nueve reglas obligatorias ([guía](investigacion/guias/retencion.md)).
+- **Idioma:** se midieron 59 canales pequeños. Español típico: 4.747 vistas por video; inglés: 2.631. Seguimos en español, con título en inglés y pista de audio en inglés aparte.
+- **Nichos:** se midieron la demanda y la competencia de 24 nichos. Seguimos en «En este pueblo…», siempre con una regla que no exista.
+- **JC rehecho:** diseño más amable, piel, piedra, pelo y sombras mejores; 12 expresiones; labios que siguen las letras de la voz.
+- **Secundarios:** pelo de mechones con 10 peinados, cara en 3D y ropa con cuello, puños, cinturón y cordones en 23 personajes.
+- **Animación:** rebote natural en brazos y cuello, miradas rápidas y parpadeo.
+- **En producción:** «Mi papá es mi hijo hoy».
+- **Repositorio** creado.
+
+## 19 a 21 de diciembre de 2026
+- Se publicaron los 6 primeros videos: entre 900 y 1.700 vistas cada uno.
+- Diagnóstico: narración lenta (1,9 palabras por segundo frente a 3,8–4,1 en los éxitos medidos), protagonista distinto en cada video y arranque tardío.
+
+## 17 y 18 de diciembre de 2026
+- Nace el canal: nombre, marca, guía de cuentas y publicación.
+- Estudio propio con Blender, ElevenLabs y Remotion. Piloto «Isla Guacamaya».

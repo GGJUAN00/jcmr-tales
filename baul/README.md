@@ -1,0 +1,22 @@
+# Baúl de videos
+
+Los videos pesan demasiado para una carpeta normal, así que cada uno está en la sección [Releases](https://github.com/GGJUAN00/jcmr-tales/releases), listo para descargar.
+
+| Video | Estreno | HD | Celular | Descargar | YouTube |
+|---|---|---|---|---|---|
+| Mi superpoder es rebobinar 3 segundos… y lo usé 41 veces ⏪😱 | 21 dic 2026 | 115 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-rebobinar) | [Ver](https://youtu.be/94Ghi9JCNC4) |
+| Mi SOMBRA se fue de vacaciones… y me dejó una nota 😳🏖️ | 21 dic 2026 | 101 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sombra) | [Ver](https://youtu.be/oz-Uca5_qEA) |
+| Mi abuela tiene 3 reglas… y esta noche rompí las 3 😳👵 | 20 dic 2026 | 130 MB | 23 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-reglas-abuela) | [Ver](https://youtu.be/nujg1WSmZ0Q) |
+| Mi mascota crece con CADA mentira… y hoy dije la más grande 🐉😳 | 20 dic 2026 | 186 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-dragon-mentiras) | [Ver](https://youtu.be/EAFB0RsEZJI) |
+| Un botón que NO debería existir… y el portero sabe por qué 😨🛗 | 19 dic 2026 | 109 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-boton-13) | [Ver](https://youtu.be/bTxJk3ZOuO0) |
+| Una nube se COME los colores… y está prohibido hacer ruido 😱🌫️ | 19 dic 2026 | 158 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-bruma-largo) | [Ver](https://youtu.be/69RXXBOOyMw) |
+| Piloto: Isla Guacamaya | 17 dic 2026 | 59 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-piloto_isla_guacamaya) | — |
+
+## Guardados en privado hasta su estreno
+
+- En este mundo, los ABUELOS son los más rápidos… y yo tengo 12 👵⚡ — 22 dic 2026
+- En este mundo, REÍRSE cuesta dinero… y yo debo mil 💰😂 — 22 dic 2026
+- En este pueblo, SANTA sale por sorteo… y me tocó a mí 🎅😳 — 23 dic 2026
+- Si pones CARA FEA a tu regalo… se ESCAPA 🎁😳 — 23 dic 2026
+- Todos ven tu barra de VERGÜENZA… y la mía está al 99% 😳🚀 — 24 dic 2026
+- En este pueblo, en Nochebuena NADIE puede MENTIR 🎄😳 — 24 dic 2026

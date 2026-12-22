@@ -1,0 +1,673 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1230,
+ "framesDir": "isla/piloto/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "f0": 8,
+   "f1": 79
+  },
+  {
+   "id": "t1",
+   "speaker": "tico",
+   "f0": 102,
+   "f1": 133
+  },
+  {
+   "id": "m1",
+   "speaker": "mora",
+   "f0": 147,
+   "f1": 180
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "f0": 219,
+   "f1": 280
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "f0": 318,
+   "f1": 383
+  },
+  {
+   "id": "t2",
+   "speaker": "tico",
+   "f0": 546,
+   "f1": 578
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "f0": 609,
+   "f1": 683
+  },
+  {
+   "id": "m2",
+   "speaker": "mora",
+   "f0": 741,
+   "f1": 829
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "f0": 882,
+   "f1": 1005
+  },
+  {
+   "id": "t3",
+   "speaker": "tico",
+   "f0": 1058,
+   "f1": 1128
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "f0": 1134,
+   "f1": 1222
+  }
+ ],
+ "captions": [
+  {
+   "w": "ese",
+   "f": 8
+  },
+  {
+   "w": "cofre",
+   "f": 19
+  },
+  {
+   "w": "se",
+   "f": 40
+  },
+  {
+   "w": "está",
+   "f": 43
+  },
+  {
+   "w": "moviendo",
+   "f": 49
+  },
+  {
+   "w": "solo",
+   "f": 63
+  },
+  {
+   "w": "yo",
+   "f": 102
+  },
+  {
+   "w": "lo",
+   "f": 113
+  },
+  {
+   "w": "abro",
+   "f": 118
+  },
+  {
+   "w": "Tico",
+   "f": 147
+  },
+  {
+   "w": "espera",
+   "f": 158
+  },
+  {
+   "w": "pero",
+   "f": 219
+  },
+  {
+   "w": "el",
+   "f": 228
+  },
+  {
+   "w": "cofre",
+   "f": 231
+  },
+  {
+   "w": "tenía",
+   "f": 241
+  },
+  {
+   "w": "otros",
+   "f": 253
+  },
+  {
+   "w": "planes",
+   "f": 263
+  },
+  {
+   "w": "por",
+   "f": 318
+  },
+  {
+   "w": "el",
+   "f": 325
+  },
+  {
+   "w": "mercado",
+   "f": 328
+  },
+  {
+   "w": "entre",
+   "f": 342
+  },
+  {
+   "w": "mangos",
+   "f": 351
+  },
+  {
+   "w": "y",
+   "f": 364
+  },
+  {
+   "w": "arepas",
+   "f": 365
+  },
+  {
+   "w": "noooo",
+   "f": 546
+  },
+  {
+   "w": "por",
+   "f": 609
+  },
+  {
+   "w": "suerte",
+   "f": 617
+  },
+  {
+   "w": "Chigüi",
+   "f": 639
+  },
+  {
+   "w": "nada",
+   "f": 651
+  },
+  {
+   "w": "como",
+   "f": 659
+  },
+  {
+   "w": "nadie",
+   "f": 665
+  },
+  {
+   "w": "tranquilo",
+   "f": 741
+  },
+  {
+   "w": "no",
+   "f": 778
+  },
+  {
+   "w": "te",
+   "f": 783
+  },
+  {
+   "w": "vamos",
+   "f": 787
+  },
+  {
+   "w": "a",
+   "f": 794
+  },
+  {
+   "w": "hacer",
+   "f": 796
+  },
+  {
+   "w": "daño",
+   "f": 807
+  },
+  {
+   "w": "no",
+   "f": 882
+  },
+  {
+   "w": "era",
+   "f": 889
+  },
+  {
+   "w": "un",
+   "f": 893
+  },
+  {
+   "w": "cofre",
+   "f": 897
+  },
+  {
+   "w": "embrujado",
+   "f": 907
+  },
+  {
+   "w": "era",
+   "f": 928
+  },
+  {
+   "w": "un",
+   "f": 936
+  },
+  {
+   "w": "pichón",
+   "f": 939
+  },
+  {
+   "w": "que",
+   "f": 954
+  },
+  {
+   "w": "quería",
+   "f": 959
+  },
+  {
+   "w": "volver",
+   "f": 971
+  },
+  {
+   "w": "a",
+   "f": 983
+  },
+  {
+   "w": "casa",
+   "f": 986
+  },
+  {
+   "w": "nuestra",
+   "f": 1058
+  },
+  {
+   "w": "primera",
+   "f": 1072
+  },
+  {
+   "w": "pluma",
+   "f": 1089
+  },
+  {
+   "w": "dorada",
+   "f": 1104
+  },
+  {
+   "w": "cuál",
+   "f": 1134
+  },
+  {
+   "w": "será",
+   "f": 1144
+  },
+  {
+   "w": "la",
+   "f": 1152
+  },
+  {
+   "w": "próxima",
+   "f": 1156
+  },
+  {
+   "w": "aventura",
+   "f": 1170
+  },
+  {
+   "w": "en",
+   "f": 1185
+  },
+  {
+   "w": "Isla",
+   "f": 1189
+  },
+  {
+   "w": "Guacamaya",
+   "f": 1197
+  }
+ ],
+ "groups": [
+  {
+   "t": "Ese cofre...",
+   "f": 8,
+   "end": 40
+  },
+  {
+   "t": "se está moviendo",
+   "f": 40,
+   "end": 63
+  },
+  {
+   "t": "solo",
+   "f": 63,
+   "end": 91
+  },
+  {
+   "t": "Yo lo abro",
+   "f": 102,
+   "end": 145
+  },
+  {
+   "t": "Tico",
+   "f": 147,
+   "end": 158
+  },
+  {
+   "t": "espera",
+   "f": 158,
+   "end": 192
+  },
+  {
+   "t": "Pero el cofre",
+   "f": 219,
+   "end": 241
+  },
+  {
+   "t": "tenía otros planes",
+   "f": 241,
+   "end": 292
+  },
+  {
+   "t": "Por el mercado",
+   "f": 318,
+   "end": 342
+  },
+  {
+   "t": "entre mangos y arepas...",
+   "f": 342,
+   "end": 395
+  },
+  {
+   "t": "Noooo",
+   "f": 546,
+   "end": 590,
+   "y": 0.75
+  },
+  {
+   "t": "Por suerte...",
+   "f": 609,
+   "end": 639
+  },
+  {
+   "t": "Chigüi nada como",
+   "f": 639,
+   "end": 665
+  },
+  {
+   "t": "nadie",
+   "f": 665,
+   "end": 695
+  },
+  {
+   "t": "Tranquilo...",
+   "f": 741,
+   "end": 778,
+   "y": 0.28
+  },
+  {
+   "t": "no te vamos",
+   "f": 778,
+   "end": 794,
+   "y": 0.28
+  },
+  {
+   "t": "a hacer daño",
+   "f": 794,
+   "end": 841,
+   "y": 0.28
+  },
+  {
+   "t": "No era un cofre",
+   "f": 882,
+   "end": 907
+  },
+  {
+   "t": "embrujado...",
+   "f": 907,
+   "end": 928
+  },
+  {
+   "t": "era un pichón",
+   "f": 928,
+   "end": 954
+  },
+  {
+   "t": "que quería volver",
+   "f": 954,
+   "end": 983
+  },
+  {
+   "t": "a casa",
+   "f": 983,
+   "end": 1017
+  },
+  {
+   "t": "Nuestra primera",
+   "f": 1058,
+   "end": 1089,
+   "y": 0.4
+  },
+  {
+   "t": "pluma dorada",
+   "f": 1089,
+   "end": 1140,
+   "y": 0.4
+  },
+  {
+   "t": "Cuál será la próxima",
+   "f": 1134,
+   "end": 1170,
+   "y": 0.4
+  },
+  {
+   "t": "aventura en Isla Guacamaya",
+   "f": 1170,
+   "end": 1234,
+   "y": 0.4
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/piloto/audio/n1.mp3",
+   "from": 8,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/t1.mp3",
+   "from": 102,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/m1.mp3",
+   "from": 147,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/n2.mp3",
+   "from": 219,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/n3.mp3",
+   "from": 318,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/t2.mp3",
+   "from": 546,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/n4.mp3",
+   "from": 609,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/m2.mp3",
+   "from": 741,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/n5.mp3",
+   "from": 882,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/t3.mp3",
+   "from": 1058,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/piloto/audio/n6.mp3",
+   "from": 1134,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 15,
+   "volume": 0.43688052909835484,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 50,
+   "volume": 0.43688052909835484,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 90,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft_in.wav",
+   "from": 215,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 228,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/transition.wav",
+   "from": 300,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 366,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 405,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 420,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 429,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 465,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 455,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/splash.wav",
+   "from": 512,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 636,
+   "volume": 0.3893701814112759,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 672,
+   "volume": 0.3893701814112759,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/hiss.wav",
+   "from": 687,
+   "volume": 0.1739252713092609,
+   "durationInFrames": 15,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/loading_soft.wav",
+   "from": 759,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 822,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 870,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 981,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/money.wav",
+   "from": 1053,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 1080,
+   "volume": 0.19514736407846653,
+   "durationInFrames": 105,
+   "kind": "efecto"
+  }
+ ]
+}

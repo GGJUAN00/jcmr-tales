@@ -1,0 +1,48 @@
+{
+  "title": "¡Don Bruma se robó los colores! 🌫️ | Isla Guacamaya",
+  "duration": 42,
+  "names": ["Tico", "Mora", "Chigüi", "Don", "Bruma", "Isla", "Guacamaya"],
+  "sound_words": ["achís"],
+  "caption_y": [
+    { "from": 3.0, "to": 6.5, "y": 0.72 },
+    { "from": 17.0, "to": 22.0, "y": 0.76 },
+    { "from": 35.0, "to": 42.0, "y": 0.36 }
+  ],
+  "lines": [
+    { "id": "n1", "speaker": "narrador", "at": 0.3, "text": "¡El mercado se está volviendo gris!" },
+    { "id": "b1", "speaker": "bruma", "at": 3.3, "text": "¡Je, je, jeee! ¡Todos los colores son míos!" },
+    { "id": "m1", "speaker": "mora", "at": 7.05, "text": "¡Rápido, el ventilador!" },
+    { "id": "n2", "speaker": "narrador", "at": 12.7, "text": "Nada funcionaba..." },
+    { "id": "n3", "speaker": "narrador", "at": 14.5, "text": "Hasta que Tico le lanzó un mango." },
+    { "id": "n4", "speaker": "narrador", "at": 17.4, "text": "Don Bruma nunca había probado un mango." },
+    { "id": "b2", "speaker": "bruma", "at": 20.6, "text": "Mmm... ¡A... a... ACHÍS!" },
+    { "id": "n5", "speaker": "narrador", "at": 25.8, "text": "Y como estaba tan contento... no vio la cáscara." },
+    { "id": "b3", "speaker": "bruma", "at": 30.6, "text": "¡Je, je... jeeeeee!" },
+    { "id": "n6", "speaker": "narrador", "at": 35.2, "text": "Volverá. Siempre vuelve. Por eso en Isla Guacamaya... siempre guardamos un mango." }
+  ],
+  "sfx": [
+    { "name": "riser_fear", "at": 3.0, "lead": true, "gain": -6 },
+    { "name": "whoosh_air", "at": 0.9, "gain": -4 },
+    { "name": "pop_b", "at": 7.6 },
+    { "name": "loading_anim", "at": 9.2, "gain": -6 },
+    { "name": "whoosh_air", "at": 9.6 },
+    { "name": "whoosh_quick", "at": 10.4 },
+    { "name": "whoosh_short", "at": 11.1 },
+    { "name": "bell_pop", "at": 12.4 },
+    { "name": "whoosh_quick", "at": 15.2 },
+    { "name": "pop_c", "at": 16.2 },
+    { "name": "pop_soft", "at": 17.8, "gain": -4 },
+    { "name": "pop_soft", "at": 18.6, "gain": -4 },
+    { "name": "riser", "at": 22.3, "lead": true },
+    { "name": "riser_burst", "at": 22.4, "lead": true, "gain": -4 },
+    { "name": "pop", "at": 22.4 },
+    { "name": "bell_pop", "at": 22.5 },
+    { "name": "crowd_cheer", "at": 22.9, "gain": -10, "dur": 3.0 },
+    { "name": "drip", "at": 19.6, "gain": -2 },
+    { "name": "click", "at": 29.6 },
+    { "name": "whoosh_air", "at": 29.8 },
+    { "name": "whoosh_air", "at": 31.4, "gain": -3 },
+    { "name": "transition", "at": 35.0, "gain": -4 },
+    { "name": "money", "at": 40.4, "gain": -2 }
+  ]
+}

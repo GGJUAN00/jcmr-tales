@@ -1,0 +1,693 @@
+{
+ "title": "Mi mascota crece con cada mentira",
+ "names": [
+  "Chispa",
+  "Leo",
+  "Martín"
+ ],
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "[excited] Este es mi dragón. Es más grande que mi colegio. Y quedan cuatro minutos de recreo.",
+   "at": 0.4
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "[sighs] Bueno… eso creía yo.",
+   "at": 6.65
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "Hace una semana me cambiaron de colegio. Cero amigos. De vuelta a casa encontré una tienda que solo abre a las tres y treinta y tres.",
+   "at": 10.24
+  },
+  {
+   "id": "s01",
+   "speaker": "senora",
+   "text": "[whispers] Mascotas que no existen. Gratis. Una sola regla: no mientas. Y si mientes… la mentira se devuelve en voz alta.",
+   "at": 19.11
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Me dio un dragón del tamaño de una goma de borrar. Le puse Chispa.",
+   "at": 29.77
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Esa noche se lo mostré a mi mamá. Sonrió… y apretó su bolso. Nunca lo abre. Nunca.",
+   "at": 34.8
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "Al otro día, Leo, el más popular, me preguntó de dónde venía.",
+   "at": 42.7
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "De una ciudad enorme.",
+   "at": 47.47
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "¡Pop! Chispa, tamaño gato.",
+   "at": 50
+  },
+  {
+   "id": "l01",
+   "speaker": "leo",
+   "text": "¿Y juegas fútbol?",
+   "at": 53.2
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Soy el capitán. ¡Pop! Tamaño perro.",
+   "at": 55.36
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Mi papá es piloto. Y tengo un tío famoso. ¡Pop, pop!",
+   "at": 58.8
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Hoy, en el recreo, había un dragón sentado en la cancha. Tamaño edificio.",
+   "at": 65.15
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Corrí al patio a confesar. Y entonces lo vi bien.",
+   "at": 70.92
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "[whispers] El dragón gigante era azul. Chispa estaba detrás… tamaño perro, temblando.",
+   "at": 76.01
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "Y debajo, con la mochila abierta, estaba Leo.",
+   "at": 82.88
+  },
+  {
+   "id": "l02",
+   "speaker": "leo",
+   "text": "[sad] Yo tampoco soy tan popular. Mi tienda también abre a las tres y treinta y tres.",
+   "at": 86.58
+  },
+  {
+   "id": "n18",
+   "speaker": "narrador",
+   "text": "Tres minutos. Si nadie decía la verdad, iba a aplastar el colegio.",
+   "at": 92.65
+  },
+  {
+   "id": "n19",
+   "speaker": "narrador",
+   "text": "Así que me subí a una banca. Yo primero.",
+   "at": 97.74
+  },
+  {
+   "id": "n20",
+   "speaker": "narrador",
+   "text": "No vengo de una ciudad. No sé jugar fútbol. Mi papá hace pan.",
+   "at": 101.15
+  },
+  {
+   "id": "n21",
+   "speaker": "narrador",
+   "text": "Chispa se encogió hasta caber en mi mano. Leo respiró hondo.",
+   "at": 106.89
+  },
+  {
+   "id": "l03",
+   "speaker": "leo",
+   "text": "No tengo piscina con tobogán. Ni caballo. Y el año pasado… tampoco tenía amigos.",
+   "at": 111.76
+  },
+  {
+   "id": "n22",
+   "speaker": "narrador",
+   "text": "[excited] ¡El dragón azul cayó del cielo, tamaño llavero! Y sonó el timbre.",
+   "at": 119.31
+  },
+  {
+   "id": "n23",
+   "speaker": "narrador",
+   "text": "Ese recreo, medio colegio confesó algo.",
+   "at": 124.47
+  },
+  {
+   "id": "n24",
+   "speaker": "narrador",
+   "text": "Esa noche le conté todo a mi mamá.",
+   "at": 128.92
+  },
+  {
+   "id": "m01",
+   "speaker": "mama",
+   "text": "[warmly] Mentir para que te quieran es la forma más rápida de quedarte solo.",
+   "at": 131.9
+  },
+  {
+   "id": "n25",
+   "speaker": "narrador",
+   "text": "¿Y tú nunca has mentido?",
+   "at": 136.8
+  },
+  {
+   "id": "m02",
+   "speaker": "mama",
+   "text": "[laughs] ¿Yo? Nunca.",
+   "at": 139.25
+  },
+  {
+   "id": "n26",
+   "speaker": "narrador",
+   "text": "[whispers] Y su bolso… se movió.",
+   "at": 142.36
+  }
+ ],
+ "duration": 146.31,
+ "music": {
+  "file": "audio/musica.mp3",
+  "gain": -17,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -8,
+  "sections": [
+   {
+    "name": "Gancho: el gigante",
+    "from": 0,
+    "to": 6.4,
+    "emocion": "tension"
+   },
+   {
+    "name": "Eso creía",
+    "from": 6.4,
+    "to": 10,
+    "emocion": "comedia"
+   },
+   {
+    "name": "Colegio nuevo",
+    "from": 10,
+    "to": 16.3,
+    "emocion": "triste"
+   },
+   {
+    "name": "La tienda de las 3:33",
+    "from": 16.3,
+    "to": 29.8,
+    "emocion": "intriga"
+   },
+   {
+    "name": "Chispa",
+    "from": 29.8,
+    "to": 34.6,
+    "emocion": "asombro"
+   },
+   {
+    "name": "El bolso",
+    "from": 34.6,
+    "to": 42.5,
+    "emocion": "intriga"
+   },
+   {
+    "name": "Las mentiras",
+    "from": 42.5,
+    "to": 65.2,
+    "emocion": "comedia",
+    "extra": [
+     "pop sound accents",
+     "cartoon"
+    ]
+   },
+   {
+    "name": "El patio grita",
+    "from": 65.2,
+    "to": 70.9,
+    "emocion": "persecucion"
+   },
+   {
+    "name": "Lo vi bien",
+    "from": 70.9,
+    "to": 82.6,
+    "emocion": "miedo",
+    "extra": [
+     "reveal"
+    ]
+   },
+   {
+    "name": "Leo",
+    "from": 82.6,
+    "to": 92.4,
+    "emocion": "triste"
+   },
+   {
+    "name": "Tres minutos",
+    "from": 92.4,
+    "to": 100.9,
+    "emocion": "tension"
+   },
+   {
+    "name": "La verdad",
+    "from": 100.9,
+    "to": 118.9,
+    "emocion": "emotivo"
+   },
+   {
+    "name": "El dragón cae",
+    "from": 118.9,
+    "to": 124.5,
+    "emocion": "climax"
+   },
+   {
+    "name": "Recreo",
+    "from": 124.5,
+    "to": 128.6,
+    "emocion": "alegria"
+   },
+   {
+    "name": "Mamá",
+    "from": 128.6,
+    "to": 139.1,
+    "emocion": "calma"
+   },
+   {
+    "name": "El bolso se movió",
+    "from": 139.1,
+    "to": 146.31,
+    "emocion": "remate"
+   }
+  ]
+ },
+ "sfx": [
+  {
+   "name": "amb_patio",
+   "at": 0,
+   "dur": 10,
+   "gain": -16
+  },
+  {
+   "name": "amb_salon",
+   "at": 10,
+   "dur": 4.1,
+   "gain": -16
+  },
+  {
+   "name": "amb_calle",
+   "at": 14.1,
+   "dur": 2.2,
+   "gain": -14
+  },
+  {
+   "name": "amb_callejon",
+   "at": 16.3,
+   "dur": 2.7,
+   "gain": -12
+  },
+  {
+   "name": "amb_tienda",
+   "at": 19,
+   "dur": 10.8,
+   "gain": -13
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 34.6,
+   "dur": 7.9,
+   "gain": -20
+  },
+  {
+   "name": "amb_salon",
+   "at": 42.5,
+   "dur": 15,
+   "gain": -18
+  },
+  {
+   "name": "amb_salon",
+   "at": 57.5,
+   "dur": 7.7,
+   "gain": -18
+  },
+  {
+   "name": "amb_patio",
+   "at": 65.2,
+   "dur": 15,
+   "gain": -17
+  },
+  {
+   "name": "amb_patio",
+   "at": 80.2,
+   "dur": 15,
+   "gain": -19
+  },
+  {
+   "name": "amb_patio",
+   "at": 95.2,
+   "dur": 15,
+   "gain": -19
+  },
+  {
+   "name": "amb_patio",
+   "at": 110.2,
+   "dur": 14.3,
+   "gain": -19
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 128.6,
+   "dur": 15,
+   "gain": -15
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 143.6,
+   "dur": 2.7,
+   "gain": -15
+  },
+  {
+   "name": "latido",
+   "at": 0,
+   "gain": -6
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 0.3,
+   "gain": -4
+  },
+  {
+   "name": "clock_tick",
+   "at": 3.8,
+   "gain": -8
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 6.35,
+   "gain": -8
+  },
+  {
+   "name": "whoosh_short",
+   "at": 9.95,
+   "gain": -10
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 14.2,
+   "gain": -8
+  },
+  {
+   "name": "campanita_puerta",
+   "at": 19,
+   "gain": -6
+  },
+  {
+   "name": "caja_abre",
+   "at": 28.1,
+   "gain": -4
+  },
+  {
+   "name": "pop_soft",
+   "at": 28.3,
+   "gain": -6
+  },
+  {
+   "name": "aleteo",
+   "at": 30.8,
+   "gain": -8
+  },
+  {
+   "name": "aleteo",
+   "at": 33,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft_in",
+   "at": 41.3,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 50,
+   "gain": -2
+  },
+  {
+   "name": "pop_b",
+   "at": 56.5,
+   "gain": -2
+  },
+  {
+   "name": "pop_c",
+   "at": 61.9,
+   "gain": -2
+  },
+  {
+   "name": "pop",
+   "at": 62.4,
+   "gain": -2
+  },
+  {
+   "name": "estornudo_dragon",
+   "at": 63.6,
+   "gain": -2
+  },
+  {
+   "name": "mordisco",
+   "at": 64.6,
+   "gain": -3
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 65.2,
+   "gain": -4
+  },
+  {
+   "name": "pasos_correr",
+   "at": 65.4,
+   "gain": -8
+  },
+  {
+   "name": "crowd_panic",
+   "at": 66,
+   "gain": -12
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 68,
+   "gain": -3
+  },
+  {
+   "name": "pasos_correr",
+   "at": 71,
+   "gain": -8
+  },
+  {
+   "name": "riser_fear",
+   "at": 71.6,
+   "gain": -6
+  },
+  {
+   "name": "whoosh_air",
+   "at": 73.6,
+   "gain": -8
+  },
+  {
+   "name": "latido",
+   "at": 76,
+   "gain": -8
+  },
+  {
+   "name": "gemido_dragon",
+   "at": 82.8,
+   "gain": -6
+  },
+  {
+   "name": "clock_tick_fuerte",
+   "at": 92.4,
+   "gain": -8
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 95.6,
+   "gain": -3
+  },
+  {
+   "name": "salto_banca",
+   "at": 98.8,
+   "gain": -4
+  },
+  {
+   "name": "desinflar",
+   "at": 102,
+   "gain": -3
+  },
+  {
+   "name": "desinflar",
+   "at": 103.7,
+   "gain": -3
+  },
+  {
+   "name": "desinflar",
+   "at": 105.6,
+   "gain": -3
+  },
+  {
+   "name": "aleteo",
+   "at": 107.4,
+   "gain": -8
+  },
+  {
+   "name": "riser_burst",
+   "at": 117.6,
+   "gain": -6
+  },
+  {
+   "name": "desinflar",
+   "at": 119.6,
+   "gain": -2
+  },
+  {
+   "name": "whoosh_air",
+   "at": 120.2,
+   "gain": -6
+  },
+  {
+   "name": "llavero_cae",
+   "at": 121.8,
+   "gain": -4
+  },
+  {
+   "name": "timbre_escuela",
+   "at": 122.9,
+   "gain": -2
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 123.7,
+   "gain": -10
+  },
+  {
+   "name": "risas_ninos",
+   "at": 124.6,
+   "gain": -8
+  },
+  {
+   "name": "desinflar",
+   "at": 125,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 125.4,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 125.8,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 126.2,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 126.6,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_short",
+   "at": 128.55,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 141,
+   "gain": -2
+  },
+  {
+   "name": "pop_soft",
+   "at": 143.85,
+   "gain": -4
+  },
+  {
+   "name": "bell_pop",
+   "at": 145,
+   "gain": -10
+  }
+ ],
+ "sound_words": [
+  "pop",
+  "fsss"
+ ],
+ "yellow": [
+  "Chispa",
+  "Leo",
+  "azul",
+  "dragón",
+  "mentiras",
+  "3:33",
+  "nunca"
+ ],
+ "caption_y": [
+  {
+   "from": 3.7,
+   "to": 6.4,
+   "y": 0.77
+  },
+  {
+   "from": 12.6,
+   "to": 14.1,
+   "y": 0.77
+  },
+  {
+   "from": 21.6,
+   "to": 27.4,
+   "y": 0.77
+  },
+  {
+   "from": 29.8,
+   "to": 34.6,
+   "y": 0.77
+  },
+  {
+   "from": 47.3,
+   "to": 58.7,
+   "y": 0.77
+  },
+  {
+   "from": 77.9,
+   "to": 82.6,
+   "y": 0.77
+  },
+  {
+   "from": 92.4,
+   "to": 95.5,
+   "y": 0.77
+  },
+  {
+   "from": 122.6,
+   "to": 124.5,
+   "y": 0.77
+  },
+  {
+   "from": 131.8,
+   "to": 142.3,
+   "y": 0.77
+  }
+ ]
+}

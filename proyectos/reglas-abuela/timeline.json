@@ -1,0 +1,2067 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 2671,
+ "framesDir": "isla/reglas-abuela/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "f0": 14,
+   "f1": 165
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "f0": 185,
+   "f1": 298
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "f0": 308,
+   "f1": 442
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "f0": 454,
+   "f1": 596
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "f0": 607,
+   "f1": 756
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "f0": 772,
+   "f1": 810
+  },
+  {
+   "id": "v01",
+   "speaker": "afuera",
+   "f0": 879,
+   "f1": 992
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "f0": 1026,
+   "f1": 1165
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "f0": 1176,
+   "f1": 1322
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "f0": 1347,
+   "f1": 1500
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "f0": 1511,
+   "f1": 1715
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "f0": 1740,
+   "f1": 1815
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "f0": 1826,
+   "f1": 1922
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "f0": 1938,
+   "f1": 2113
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "f0": 2132,
+   "f1": 2358
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "f0": 2381,
+   "f1": 2489
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "f0": 2522,
+   "f1": 2621
+  }
+ ],
+ "captions": [
+  {
+   "w": "mi",
+   "f": 14
+  },
+  {
+   "w": "abuela",
+   "f": 19
+  },
+  {
+   "w": "tiene",
+   "f": 31
+  },
+  {
+   "w": "tres",
+   "f": 43
+  },
+  {
+   "w": "reglas",
+   "f": 52
+  },
+  {
+   "w": "esta",
+   "f": 88
+  },
+  {
+   "w": "noche",
+   "f": 98
+  },
+  {
+   "w": "rompí",
+   "f": 129
+  },
+  {
+   "w": "las",
+   "f": 142
+  },
+  {
+   "w": "tres",
+   "f": 151
+  },
+  {
+   "w": "regla",
+   "f": 185
+  },
+  {
+   "w": "uno",
+   "f": 199
+  },
+  {
+   "w": "no",
+   "f": 223
+  },
+  {
+   "w": "abras",
+   "f": 231
+  },
+  {
+   "w": "la",
+   "f": 241
+  },
+  {
+   "w": "puerta",
+   "f": 245
+  },
+  {
+   "w": "del",
+   "f": 257
+  },
+  {
+   "w": "final",
+   "f": 262
+  },
+  {
+   "w": "del",
+   "f": 271
+  },
+  {
+   "w": "pasillo",
+   "f": 277
+  },
+  {
+   "w": "regla",
+   "f": 308
+  },
+  {
+   "w": "dos",
+   "f": 320
+  },
+  {
+   "w": "si",
+   "f": 344
+  },
+  {
+   "w": "alguien",
+   "f": 349
+  },
+  {
+   "w": "toca",
+   "f": 361
+  },
+  {
+   "w": "tres",
+   "f": 373
+  },
+  {
+   "w": "veces",
+   "f": 380
+  },
+  {
+   "w": "no",
+   "f": 414
+  },
+  {
+   "w": "es",
+   "f": 421
+  },
+  {
+   "w": "ella",
+   "f": 426
+  },
+  {
+   "w": "regla",
+   "f": 454
+  },
+  {
+   "w": "tres",
+   "f": 468
+  },
+  {
+   "w": "a",
+   "f": 492
+  },
+  {
+   "w": "las",
+   "f": 497
+  },
+  {
+   "w": "nueve",
+   "f": 502
+  },
+  {
+   "w": "todos",
+   "f": 521
+  },
+  {
+   "w": "a",
+   "f": 532
+  },
+  {
+   "w": "dormir",
+   "f": 534
+  },
+  {
+   "w": "sin",
+   "f": 560
+  },
+  {
+   "w": "excepciones",
+   "f": 567
+  },
+  {
+   "w": "la",
+   "f": 607
+  },
+  {
+   "w": "abuela",
+   "f": 614
+  },
+  {
+   "w": "salió",
+   "f": 625
+  },
+  {
+   "w": "por",
+   "f": 633
+  },
+  {
+   "w": "pan",
+   "f": 638
+  },
+  {
+   "w": "con",
+   "f": 657
+  },
+  {
+   "w": "las",
+   "f": 662
+  },
+  {
+   "w": "llaves",
+   "f": 666
+  },
+  {
+   "w": "colgadas",
+   "f": 677
+  },
+  {
+   "w": "del",
+   "f": 691
+  },
+  {
+   "w": "cuello",
+   "f": 695
+  },
+  {
+   "w": "ocho",
+   "f": 722
+  },
+  {
+   "w": "y",
+   "f": 729
+  },
+  {
+   "w": "cincuenta",
+   "f": 733
+  },
+  {
+   "w": "y",
+   "f": 772
+  },
+  {
+   "w": "entonces",
+   "f": 774
+  },
+  {
+   "w": "cariño",
+   "f": 879
+  },
+  {
+   "w": "ábreme",
+   "f": 906
+  },
+  {
+   "w": "se",
+   "f": 937
+  },
+  {
+   "w": "me",
+   "f": 942
+  },
+  {
+   "w": "olvidaron",
+   "f": 945
+  },
+  {
+   "w": "las",
+   "f": 962
+  },
+  {
+   "w": "llaves",
+   "f": 968
+  },
+  {
+   "w": "regla",
+   "f": 1026
+  },
+  {
+   "w": "dos",
+   "f": 1035
+  },
+  {
+   "w": "no",
+   "f": 1062
+  },
+  {
+   "w": "abrí",
+   "f": 1067
+  },
+  {
+   "w": "la",
+   "f": 1093
+  },
+  {
+   "w": "abuela",
+   "f": 1098
+  },
+  {
+   "w": "lleva",
+   "f": 1109
+  },
+  {
+   "w": "las",
+   "f": 1115
+  },
+  {
+   "w": "llaves",
+   "f": 1119
+  },
+  {
+   "w": "colgadas",
+   "f": 1129
+  },
+  {
+   "w": "del",
+   "f": 1143
+  },
+  {
+   "w": "cuello",
+   "f": 1148
+  },
+  {
+   "w": "y",
+   "f": 1176
+  },
+  {
+   "w": "en",
+   "f": 1182
+  },
+  {
+   "w": "ese",
+   "f": 1186
+  },
+  {
+   "w": "momento",
+   "f": 1198
+  },
+  {
+   "w": "la",
+   "f": 1217
+  },
+  {
+   "w": "puerta",
+   "f": 1224
+  },
+  {
+   "w": "del",
+   "f": 1236
+  },
+  {
+   "w": "final",
+   "f": 1241
+  },
+  {
+   "w": "del",
+   "f": 1250
+  },
+  {
+   "w": "pasillo",
+   "f": 1255
+  },
+  {
+   "w": "se",
+   "f": 1290
+  },
+  {
+   "w": "abrió",
+   "f": 1294
+  },
+  {
+   "w": "sola",
+   "f": 1304
+  },
+  {
+   "w": "adentro",
+   "f": 1347
+  },
+  {
+   "w": "había",
+   "f": 1359
+  },
+  {
+   "w": "luz",
+   "f": 1371
+  },
+  {
+   "w": "música",
+   "f": 1395
+  },
+  {
+   "w": "y",
+   "f": 1428
+  },
+  {
+   "w": "una",
+   "f": 1436
+  },
+  {
+   "w": "fila",
+   "f": 1443
+  },
+  {
+   "w": "de",
+   "f": 1452
+  },
+  {
+   "w": "pantuflas",
+   "f": 1459
+  },
+  {
+   "w": "bailando",
+   "f": 1476
+  },
+  {
+   "w": "regla",
+   "f": 1511
+  },
+  {
+   "w": "uno",
+   "f": 1525
+  },
+  {
+   "w": "rota",
+   "f": 1547
+  },
+  {
+   "w": "corrí",
+   "f": 1576
+  },
+  {
+   "w": "a",
+   "f": 1584
+  },
+  {
+   "w": "esconderme",
+   "f": 1587
+  },
+  {
+   "w": "bajo",
+   "f": 1602
+  },
+  {
+   "w": "la",
+   "f": 1609
+  },
+  {
+   "w": "cama",
+   "f": 1612
+  },
+  {
+   "w": "y",
+   "f": 1643
+  },
+  {
+   "w": "ahí",
+   "f": 1648
+  },
+  {
+   "w": "había",
+   "f": 1669
+  },
+  {
+   "w": "alguien",
+   "f": 1684
+  },
+  {
+   "w": "más",
+   "f": 1696
+  },
+  {
+   "w": "tú",
+   "f": 1740
+  },
+  {
+   "w": "tampoco",
+   "f": 1745
+  },
+  {
+   "w": "te",
+   "f": 1760
+  },
+  {
+   "w": "acuerdas",
+   "f": 1764
+  },
+  {
+   "w": "de",
+   "f": 1778
+  },
+  {
+   "w": "las",
+   "f": 1781
+  },
+  {
+   "w": "reglas",
+   "f": 1788
+  },
+  {
+   "w": "era",
+   "f": 1826
+  },
+  {
+   "w": "mi",
+   "f": 1834
+  },
+  {
+   "w": "abuela",
+   "f": 1838
+  },
+  {
+   "w": "la",
+   "f": 1862
+  },
+  {
+   "w": "de",
+   "f": 1867
+  },
+  {
+   "w": "verdad",
+   "f": 1872
+  },
+  {
+   "w": "con",
+   "f": 1893
+  },
+  {
+   "w": "el",
+   "f": 1900
+  },
+  {
+   "w": "pan",
+   "f": 1905
+  },
+  {
+   "w": "las",
+   "f": 1938
+  },
+  {
+   "w": "reglas",
+   "f": 1945
+  },
+  {
+   "w": "no",
+   "f": 1962
+  },
+  {
+   "w": "son",
+   "f": 1969
+  },
+  {
+   "w": "para",
+   "f": 1979
+  },
+  {
+   "w": "que",
+   "f": 1983
+  },
+  {
+   "w": "no",
+   "f": 1988
+  },
+  {
+   "w": "veas",
+   "f": 1993
+  },
+  {
+   "w": "cosas",
+   "f": 2003
+  },
+  {
+   "w": "son",
+   "f": 2036
+  },
+  {
+   "w": "para",
+   "f": 2043
+  },
+  {
+   "w": "que",
+   "f": 2051
+  },
+  {
+   "w": "ellas",
+   "f": 2058
+  },
+  {
+   "w": "no",
+   "f": 2075
+  },
+  {
+   "w": "te",
+   "f": 2082
+  },
+  {
+   "w": "vean",
+   "f": 2087
+  },
+  {
+   "w": "a",
+   "f": 2096
+  },
+  {
+   "w": "ti",
+   "f": 2102
+  },
+  {
+   "w": "las",
+   "f": 2132
+  },
+  {
+   "w": "nueve",
+   "f": 2139
+  },
+  {
+   "w": "las",
+   "f": 2154
+  },
+  {
+   "w": "pantuflas",
+   "f": 2175
+  },
+  {
+   "w": "se",
+   "f": 2192
+  },
+  {
+   "w": "fueron",
+   "f": 2196
+  },
+  {
+   "w": "a",
+   "f": 2204
+  },
+  {
+   "w": "dormir",
+   "f": 2206
+  },
+  {
+   "w": "una",
+   "f": 2233
+  },
+  {
+   "w": "por",
+   "f": 2245
+  },
+  {
+   "w": "una",
+   "f": 2250
+  },
+  {
+   "w": "menos",
+   "f": 2278
+  },
+  {
+   "w": "un",
+   "f": 2288
+  },
+  {
+   "w": "par",
+   "f": 2293
+  },
+  {
+   "w": "que",
+   "f": 2317
+  },
+  {
+   "w": "se",
+   "f": 2322
+  },
+  {
+   "w": "quedó",
+   "f": 2325
+  },
+  {
+   "w": "mirándome",
+   "f": 2334
+  },
+  {
+   "w": "regla",
+   "f": 2381
+  },
+  {
+   "w": "cuatro",
+   "f": 2398
+  },
+  {
+   "w": "nunca",
+   "f": 2431
+  },
+  {
+   "w": "te",
+   "f": 2446
+  },
+  {
+   "w": "pongas",
+   "f": 2454
+  },
+  {
+   "w": "esas",
+   "f": 2469
+  },
+  {
+   "w": "esta",
+   "f": 2522
+  },
+  {
+   "w": "mañana",
+   "f": 2532
+  },
+  {
+   "w": "me",
+   "f": 2544
+  },
+  {
+   "w": "desperté",
+   "f": 2550
+  },
+  {
+   "w": "con",
+   "f": 2582
+  },
+  {
+   "w": "ellas",
+   "f": 2592
+  },
+  {
+   "w": "puestas",
+   "f": 2599
+  }
+ ],
+ "groups": [
+  {
+   "t": "Mi",
+   "f": 14,
+   "end": 19
+  },
+  {
+   "t": "abuela",
+   "f": 19,
+   "end": 31,
+   "yellow": true
+  },
+  {
+   "t": "tiene",
+   "f": 31,
+   "end": 43
+  },
+  {
+   "t": "tres",
+   "f": 43,
+   "end": 52,
+   "yellow": true
+  },
+  {
+   "t": "reglas",
+   "f": 52,
+   "end": 88,
+   "yellow": true
+  },
+  {
+   "t": "Esta",
+   "f": 88,
+   "end": 98
+  },
+  {
+   "t": "noche...",
+   "f": 98,
+   "end": 129
+  },
+  {
+   "t": "rompí",
+   "f": 129,
+   "end": 142
+  },
+  {
+   "t": "las",
+   "f": 142,
+   "end": 151
+  },
+  {
+   "t": "tres",
+   "f": 151,
+   "end": 185,
+   "yellow": true
+  },
+  {
+   "t": "Regla",
+   "f": 185,
+   "end": 199,
+   "yellow": true
+  },
+  {
+   "t": "uno no",
+   "f": 199,
+   "end": 230,
+   "yellow": true
+  },
+  {
+   "t": "abras",
+   "f": 230,
+   "end": 241
+  },
+  {
+   "t": "la",
+   "f": 241,
+   "end": 245
+  },
+  {
+   "t": "puerta",
+   "f": 245,
+   "end": 257
+  },
+  {
+   "t": "del final",
+   "f": 257,
+   "end": 271
+  },
+  {
+   "t": "del",
+   "f": 271,
+   "end": 277
+  },
+  {
+   "t": "pasillo",
+   "f": 277,
+   "end": 308
+  },
+  {
+   "t": "Regla",
+   "f": 308,
+   "end": 320,
+   "yellow": true
+  },
+  {
+   "t": "dos si",
+   "f": 320,
+   "end": 349,
+   "yellow": true
+  },
+  {
+   "t": "alguien",
+   "f": 349,
+   "end": 361
+  },
+  {
+   "t": "toca",
+   "f": 361,
+   "end": 373
+  },
+  {
+   "t": "tres",
+   "f": 373,
+   "end": 380,
+   "yellow": true
+  },
+  {
+   "t": "veces...",
+   "f": 380,
+   "end": 414
+  },
+  {
+   "t": "no es",
+   "f": 414,
+   "end": 426
+  },
+  {
+   "t": "ella",
+   "f": 426,
+   "end": 454
+  },
+  {
+   "t": "Regla",
+   "f": 454,
+   "end": 468,
+   "yellow": true
+  },
+  {
+   "t": "tres",
+   "f": 468,
+   "end": 492,
+   "yellow": true
+  },
+  {
+   "t": "a las",
+   "f": 492,
+   "end": 502
+  },
+  {
+   "t": "nueve",
+   "f": 502,
+   "end": 521,
+   "yellow": true
+  },
+  {
+   "t": "todos",
+   "f": 521,
+   "end": 532
+  },
+  {
+   "t": "a",
+   "f": 532,
+   "end": 534
+  },
+  {
+   "t": "dormir",
+   "f": 534,
+   "end": 560
+  },
+  {
+   "t": "Sin",
+   "f": 560,
+   "end": 567
+  },
+  {
+   "t": "excepciones",
+   "f": 567,
+   "end": 607
+  },
+  {
+   "t": "La",
+   "f": 607,
+   "end": 614
+  },
+  {
+   "t": "abuela",
+   "f": 614,
+   "end": 625,
+   "yellow": true
+  },
+  {
+   "t": "salió",
+   "f": 625,
+   "end": 633
+  },
+  {
+   "t": "por pan",
+   "f": 633,
+   "end": 657
+  },
+  {
+   "t": "con las",
+   "f": 657,
+   "end": 665
+  },
+  {
+   "t": "llaves",
+   "f": 665,
+   "end": 676,
+   "yellow": true
+  },
+  {
+   "t": "colgadas",
+   "f": 676,
+   "end": 691
+  },
+  {
+   "t": "del",
+   "f": 691,
+   "end": 694
+  },
+  {
+   "t": "cuello",
+   "f": 694,
+   "end": 722
+  },
+  {
+   "t": "Ocho",
+   "f": 722,
+   "end": 729
+  },
+  {
+   "t": "y",
+   "f": 729,
+   "end": 733
+  },
+  {
+   "t": "cincuenta",
+   "f": 733,
+   "end": 771
+  },
+  {
+   "t": "Y",
+   "f": 771,
+   "end": 774
+  },
+  {
+   "t": "entonces...",
+   "f": 774,
+   "end": 819
+  },
+  {
+   "t": "Cariño",
+   "f": 880,
+   "end": 906
+  },
+  {
+   "t": "ábreme...",
+   "f": 906,
+   "end": 937
+  },
+  {
+   "t": "se me",
+   "f": 937,
+   "end": 946
+  },
+  {
+   "t": "olvidaron",
+   "f": 946,
+   "end": 962
+  },
+  {
+   "t": "las",
+   "f": 962,
+   "end": 968
+  },
+  {
+   "t": "llaves",
+   "f": 968,
+   "end": 1013,
+   "yellow": true
+  },
+  {
+   "t": "Regla",
+   "f": 1026,
+   "end": 1035,
+   "yellow": true
+  },
+  {
+   "t": "dos",
+   "f": 1035,
+   "end": 1062,
+   "yellow": true
+  },
+  {
+   "t": "No abrí",
+   "f": 1062,
+   "end": 1093
+  },
+  {
+   "t": "La",
+   "f": 1093,
+   "end": 1098
+  },
+  {
+   "t": "abuela",
+   "f": 1098,
+   "end": 1109,
+   "yellow": true
+  },
+  {
+   "t": "lleva",
+   "f": 1109,
+   "end": 1115
+  },
+  {
+   "t": "las",
+   "f": 1115,
+   "end": 1119
+  },
+  {
+   "t": "llaves",
+   "f": 1119,
+   "end": 1129,
+   "yellow": true
+  },
+  {
+   "t": "colgadas",
+   "f": 1129,
+   "end": 1143
+  },
+  {
+   "t": "del",
+   "f": 1143,
+   "end": 1148
+  },
+  {
+   "t": "cuello",
+   "f": 1148,
+   "end": 1176
+  },
+  {
+   "t": "Y en",
+   "f": 1176,
+   "end": 1186
+  },
+  {
+   "t": "ese",
+   "f": 1186,
+   "end": 1198
+  },
+  {
+   "t": "momento",
+   "f": 1198,
+   "end": 1217
+  },
+  {
+   "t": "la",
+   "f": 1217,
+   "end": 1224
+  },
+  {
+   "t": "puerta",
+   "f": 1224,
+   "end": 1236
+  },
+  {
+   "t": "del final",
+   "f": 1236,
+   "end": 1250
+  },
+  {
+   "t": "del",
+   "f": 1250,
+   "end": 1255
+  },
+  {
+   "t": "pasillo...",
+   "f": 1255,
+   "end": 1290
+  },
+  {
+   "t": "se abrió",
+   "f": 1290,
+   "end": 1304
+  },
+  {
+   "t": "sola",
+   "f": 1304,
+   "end": 1347
+  },
+  {
+   "t": "Adentro",
+   "f": 1347,
+   "end": 1359
+  },
+  {
+   "t": "había",
+   "f": 1359,
+   "end": 1371
+  },
+  {
+   "t": "luz",
+   "f": 1371,
+   "end": 1395
+  },
+  {
+   "t": "música...",
+   "f": 1395,
+   "end": 1428
+  },
+  {
+   "t": "y",
+   "f": 1428,
+   "end": 1435
+  },
+  {
+   "t": "una fila",
+   "f": 1435,
+   "end": 1452
+  },
+  {
+   "t": "de",
+   "f": 1452,
+   "end": 1459
+  },
+  {
+   "t": "pantuflas",
+   "f": 1459,
+   "end": 1476,
+   "yellow": true
+  },
+  {
+   "t": "bailando",
+   "f": 1476,
+   "end": 1511
+  },
+  {
+   "t": "Regla",
+   "f": 1511,
+   "end": 1526,
+   "yellow": true
+  },
+  {
+   "t": "uno",
+   "f": 1526,
+   "end": 1547,
+   "yellow": true
+  },
+  {
+   "t": "rota",
+   "f": 1547,
+   "end": 1576
+  },
+  {
+   "t": "Corrí",
+   "f": 1576,
+   "end": 1585
+  },
+  {
+   "t": "a",
+   "f": 1585,
+   "end": 1587
+  },
+  {
+   "t": "esconderme",
+   "f": 1587,
+   "end": 1603
+  },
+  {
+   "t": "bajo",
+   "f": 1603,
+   "end": 1610
+  },
+  {
+   "t": "la",
+   "f": 1610,
+   "end": 1612
+  },
+  {
+   "t": "cama...",
+   "f": 1612,
+   "end": 1643
+  },
+  {
+   "t": "y ahí",
+   "f": 1643,
+   "end": 1670
+  },
+  {
+   "t": "había",
+   "f": 1670,
+   "end": 1684
+  },
+  {
+   "t": "alguien",
+   "f": 1684,
+   "end": 1696
+  },
+  {
+   "t": "más",
+   "f": 1696,
+   "end": 1740
+  },
+  {
+   "t": "Tú",
+   "f": 1740,
+   "end": 1745,
+   "y": 0.77
+  },
+  {
+   "t": "tampoco",
+   "f": 1745,
+   "end": 1760,
+   "y": 0.77
+  },
+  {
+   "t": "te",
+   "f": 1760,
+   "end": 1764,
+   "y": 0.77
+  },
+  {
+   "t": "acuerdas",
+   "f": 1764,
+   "end": 1778,
+   "y": 0.77
+  },
+  {
+   "t": "de las",
+   "f": 1778,
+   "end": 1788,
+   "y": 0.77
+  },
+  {
+   "t": "reglas",
+   "f": 1788,
+   "end": 1826,
+   "yellow": true,
+   "y": 0.77
+  },
+  {
+   "t": "Era mi",
+   "f": 1826,
+   "end": 1838
+  },
+  {
+   "t": "abuela",
+   "f": 1838,
+   "end": 1862,
+   "yellow": true
+  },
+  {
+   "t": "La de",
+   "f": 1862,
+   "end": 1871
+  },
+  {
+   "t": "verdad",
+   "f": 1871,
+   "end": 1893
+  },
+  {
+   "t": "Con el",
+   "f": 1893,
+   "end": 1905
+  },
+  {
+   "t": "pan",
+   "f": 1905,
+   "end": 1938
+  },
+  {
+   "t": "Las",
+   "f": 1938,
+   "end": 1945
+  },
+  {
+   "t": "reglas",
+   "f": 1945,
+   "end": 1962,
+   "yellow": true
+  },
+  {
+   "t": "no",
+   "f": 1962,
+   "end": 1969
+  },
+  {
+   "t": "son para",
+   "f": 1969,
+   "end": 1983
+  },
+  {
+   "t": "que no",
+   "f": 1983,
+   "end": 1993
+  },
+  {
+   "t": "veas",
+   "f": 1993,
+   "end": 2003
+  },
+  {
+   "t": "cosas",
+   "f": 2003,
+   "end": 2036
+  },
+  {
+   "t": "Son para",
+   "f": 2036,
+   "end": 2051
+  },
+  {
+   "t": "que ellas",
+   "f": 2051,
+   "end": 2075
+  },
+  {
+   "t": "no",
+   "f": 2075,
+   "end": 2082
+  },
+  {
+   "t": "te vean",
+   "f": 2082,
+   "end": 2096
+  },
+  {
+   "t": "a ti",
+   "f": 2096,
+   "end": 2132
+  },
+  {
+   "t": "Las nueve",
+   "f": 2132,
+   "end": 2154,
+   "yellow": true
+  },
+  {
+   "t": "Las",
+   "f": 2154,
+   "end": 2176
+  },
+  {
+   "t": "pantuflas",
+   "f": 2176,
+   "end": 2192,
+   "yellow": true
+  },
+  {
+   "t": "se",
+   "f": 2192,
+   "end": 2196
+  },
+  {
+   "t": "fueron",
+   "f": 2196,
+   "end": 2204
+  },
+  {
+   "t": "a",
+   "f": 2204,
+   "end": 2207
+  },
+  {
+   "t": "dormir",
+   "f": 2207,
+   "end": 2233
+  },
+  {
+   "t": "una",
+   "f": 2233,
+   "end": 2245
+  },
+  {
+   "t": "por una",
+   "f": 2245,
+   "end": 2279
+  },
+  {
+   "t": "Menos",
+   "f": 2279,
+   "end": 2288
+  },
+  {
+   "t": "un",
+   "f": 2288,
+   "end": 2293
+  },
+  {
+   "t": "par...",
+   "f": 2293,
+   "end": 2317
+  },
+  {
+   "t": "que se",
+   "f": 2317,
+   "end": 2326
+  },
+  {
+   "t": "quedó",
+   "f": 2326,
+   "end": 2334
+  },
+  {
+   "t": "mirándome",
+   "f": 2334,
+   "end": 2379
+  },
+  {
+   "t": "Regla",
+   "f": 2381,
+   "end": 2397,
+   "yellow": true,
+   "y": 0.77
+  },
+  {
+   "t": "cuatro",
+   "f": 2397,
+   "end": 2431,
+   "yellow": true,
+   "y": 0.77
+  },
+  {
+   "t": "nunca",
+   "f": 2431,
+   "end": 2445,
+   "y": 0.77
+  },
+  {
+   "t": "te",
+   "f": 2445,
+   "end": 2454,
+   "y": 0.77
+  },
+  {
+   "t": "pongas",
+   "f": 2454,
+   "end": 2468,
+   "y": 0.77
+  },
+  {
+   "t": "esas",
+   "f": 2468,
+   "end": 2513,
+   "y": 0.77
+  },
+  {
+   "t": "Esta",
+   "f": 2522,
+   "end": 2532
+  },
+  {
+   "t": "mañana",
+   "f": 2532,
+   "end": 2544
+  },
+  {
+   "t": "me",
+   "f": 2544,
+   "end": 2550
+  },
+  {
+   "t": "desperté...",
+   "f": 2550,
+   "end": 2582
+  },
+  {
+   "t": "con",
+   "f": 2582,
+   "end": 2592
+  },
+  {
+   "t": "ellas",
+   "f": 2592,
+   "end": 2599
+  },
+  {
+   "t": "puestas",
+   "f": 2599,
+   "end": 2629
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/reglas-abuela/audio/n01.mp3",
+   "from": 9,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n02.mp3",
+   "from": 185,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n03.mp3",
+   "from": 308,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n04.mp3",
+   "from": 454,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n05.mp3",
+   "from": 607,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n06.mp3",
+   "from": 767,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/v01.mp3",
+   "from": 877,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n07.mp3",
+   "from": 1009,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n08.mp3",
+   "from": 1176,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n09.mp3",
+   "from": 1342,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n10.mp3",
+   "from": 1511,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/a01.mp3",
+   "from": 1738,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n11.mp3",
+   "from": 1826,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/a02.mp3",
+   "from": 1933,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n12.mp3",
+   "from": 2132,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/a03.mp3",
+   "from": 2381,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/reglas-abuela/audio/n13.mp3",
+   "from": 2520,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/amb_casa_noche.mp3",
+   "from": 0,
+   "volume": 0.0692408976486792,
+   "durationInFrames": 1173,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/linterna_click.mp3",
+   "from": 5,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 12,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 165,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 83,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 456,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 144,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/llaves_cuello.mp3",
+   "from": 612,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/puerta_cierra.mp3",
+   "from": 672,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 684,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 78,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/latido.mp3",
+   "from": 762,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 114,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/toc_toc_toc.mp3",
+   "from": 813,
+   "volume": 0.3893701814112759,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_fear.wav",
+   "from": 858,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/llaves_cuello.mp3",
+   "from": 1083,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 1075,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/puerta_cruje.mp3",
+   "from": 1230,
+   "volume": 0.309287728854692,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/susto_golpe.mp3",
+   "from": 1302,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/vinilo_inicio.mp3",
+   "from": 1338,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 1410,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 1470,
+   "volume": 0.1739252713092609,
+   "durationInFrames": 39,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 1509,
+   "volume": 0.1739252713092609,
+   "durationInFrames": 102,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/deslizar_cama.mp3",
+   "from": 1608,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/linterna_click.mp3",
+   "from": 1650,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/susto_golpe.mp3",
+   "from": 1701,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crujido_pan.mp3",
+   "from": 1884,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 1995,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/reloj_nueve.mp3",
+   "from": 2130,
+   "volume": 0.24567597568302976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 2196,
+   "volume": 0.1381537537330269,
+   "durationInFrames": 90,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/parpadeo_cartoon.mp3",
+   "from": 2328,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/latido.mp3",
+   "from": 2376,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 132,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 2485,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pajaros_manana.mp3",
+   "from": 2514,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 156,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/parpadeo_cartoon.mp3",
+   "from": 2631,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/reglas-abuela/musica.mp3",
+   "from": 0,
+   "volume": 0.22387211385683395,
+   "fadeIn": 15,
+   "fadeOut": 45,
+   "durationInFrames": 2671,
+   "kind": "musica",
+   "duck": [
+    [
+     14,
+     165
+    ],
+    [
+     185,
+     298
+    ],
+    [
+     308,
+     442
+    ],
+    [
+     454,
+     596
+    ],
+    [
+     607,
+     756
+    ],
+    [
+     772,
+     810
+    ],
+    [
+     879,
+     992
+    ],
+    [
+     1026,
+     1165
+    ],
+    [
+     1176,
+     1322
+    ],
+    [
+     1347,
+     1500
+    ],
+    [
+     1511,
+     1715
+    ],
+    [
+     1740,
+     1815
+    ],
+    [
+     1826,
+     1922
+    ],
+    [
+     1938,
+     2113
+    ],
+    [
+     2132,
+     2358
+    ],
+    [
+     2381,
+     2489
+    ],
+    [
+     2522,
+     2621
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 174,
+   "text": "MI ABUELA TIENE 3 REGLAS",
+   "sub": "…y esta noche rompí las 3 😳",
+   "tone": "title"
+  },
+  {
+   "f0": 185,
+   "f1": 303,
+   "text": "REGLA 1",
+   "sub": "No abras la puerta del final",
+   "tone": "rule"
+  },
+  {
+   "f0": 308,
+   "f1": 450,
+   "text": "REGLA 2",
+   "sub": "Si tocan 3 veces… no es ella",
+   "tone": "rule"
+  },
+  {
+   "f0": 454,
+   "f1": 603,
+   "text": "REGLA 3",
+   "sub": "A las 9, todos a dormir",
+   "tone": "rule"
+  },
+  {
+   "f0": 813,
+   "f1": 879,
+   "text": "TOC · TOC · TOC",
+   "tone": "info"
+  },
+  {
+   "f0": 1009,
+   "f1": 1080,
+   "text": "REGLA 2",
+   "sub": "No abrí ✓",
+   "tone": "rule"
+  },
+  {
+   "f0": 1511,
+   "f1": 1611,
+   "text": "REGLA 1 ✕ ROTA",
+   "tone": "broken"
+  },
+  {
+   "f0": 2132,
+   "f1": 2190,
+   "text": "9:00",
+   "sub": "Regla 3",
+   "tone": "info"
+  },
+  {
+   "f0": 2381,
+   "f1": 2505,
+   "text": "REGLA 4",
+   "sub": "Nunca te pongas esas",
+   "tone": "broken"
+  },
+  {
+   "f0": 2520,
+   "f1": 2671,
+   "text": "¿QUIÉN TOCABA LA PUERTA? 👀",
+   "tone": "title"
+  }
+ ]
+}

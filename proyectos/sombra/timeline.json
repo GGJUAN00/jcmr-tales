@@ -1,0 +1,3220 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 2665,
+ "framesDir": "isla/sombra/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "f0": 10,
+   "f1": 185
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "f0": 198,
+   "f1": 344
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "f0": 380,
+   "f1": 507
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "f0": 520,
+   "f1": 683
+  },
+  {
+   "id": "p01",
+   "speaker": "pili",
+   "f0": 697,
+   "f1": 738
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "f0": 754,
+   "f1": 857
+  },
+  {
+   "id": "p02",
+   "speaker": "pili",
+   "f0": 870,
+   "f1": 964
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "f0": 976,
+   "f1": 1149
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "f0": 1180,
+   "f1": 1391
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "f0": 1405,
+   "f1": 1563
+  },
+  {
+   "id": "p03",
+   "speaker": "pili",
+   "f0": 1576,
+   "f1": 1644
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "f0": 1657,
+   "f1": 1885
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "f0": 1910,
+   "f1": 2150
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "f0": 2165,
+   "f1": 2319
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "f0": 2333,
+   "f1": 2527
+  },
+  {
+   "id": "s01",
+   "speaker": "sombra",
+   "f0": 2549,
+   "f1": 2619
+  }
+ ],
+ "captions": [
+  {
+   "w": "mi",
+   "f": 10
+  },
+  {
+   "w": "sombra",
+   "f": 17
+  },
+  {
+   "w": "se",
+   "f": 29
+  },
+  {
+   "w": "fue",
+   "f": 35
+  },
+  {
+   "w": "de",
+   "f": 39
+  },
+  {
+   "w": "vacaciones",
+   "f": 43
+  },
+  {
+   "w": "y",
+   "f": 86
+  },
+  {
+   "w": "si",
+   "f": 89
+  },
+  {
+   "w": "no",
+   "f": 94
+  },
+  {
+   "w": "vuelve",
+   "f": 101
+  },
+  {
+   "w": "antes",
+   "f": 109
+  },
+  {
+   "w": "de",
+   "f": 114
+  },
+  {
+   "w": "las",
+   "f": 118
+  },
+  {
+   "w": "seis",
+   "f": 123
+  },
+  {
+   "w": "no",
+   "f": 151
+  },
+  {
+   "w": "vuelve",
+   "f": 159
+  },
+  {
+   "w": "nunca",
+   "f": 166
+  },
+  {
+   "w": "esta",
+   "f": 198
+  },
+  {
+   "w": "mañana",
+   "f": 208
+  },
+  {
+   "w": "me",
+   "f": 220
+  },
+  {
+   "w": "dejó",
+   "f": 224
+  },
+  {
+   "w": "una",
+   "f": 232
+  },
+  {
+   "w": "nota",
+   "f": 241
+  },
+  {
+   "w": "ir",
+   "f": 271
+  },
+  {
+   "w": "siempre",
+   "f": 275
+  },
+  {
+   "w": "detrás",
+   "f": 289
+  },
+  {
+   "w": "de",
+   "f": 298
+  },
+  {
+   "w": "ti",
+   "f": 304
+  },
+  {
+   "w": "es",
+   "f": 313
+  },
+  {
+   "w": "aburrido",
+   "f": 320
+  },
+  {
+   "w": "al",
+   "f": 380
+  },
+  {
+   "w": "principio",
+   "f": 386
+  },
+  {
+   "w": "fue",
+   "f": 400
+  },
+  {
+   "w": "genial",
+   "f": 406
+  },
+  {
+   "w": "en",
+   "f": 436
+  },
+  {
+   "w": "las",
+   "f": 440
+  },
+  {
+   "w": "escondidas",
+   "f": 444
+  },
+  {
+   "w": "nadie",
+   "f": 466
+  },
+  {
+   "w": "me",
+   "f": 478
+  },
+  {
+   "w": "encontraba",
+   "f": 480
+  },
+  {
+   "w": "pero",
+   "f": 520
+  },
+  {
+   "w": "el",
+   "f": 530
+  },
+  {
+   "w": "profe",
+   "f": 534
+  },
+  {
+   "w": "tampoco",
+   "f": 543
+  },
+  {
+   "w": "tenía",
+   "f": 561
+  },
+  {
+   "w": "sombra",
+   "f": 570
+  },
+  {
+   "w": "ni",
+   "f": 597
+  },
+  {
+   "w": "la",
+   "f": 602
+  },
+  {
+   "w": "directora",
+   "f": 609
+  },
+  {
+   "w": "ni",
+   "f": 638
+  },
+  {
+   "w": "el",
+   "f": 642
+  },
+  {
+   "w": "perro",
+   "f": 647
+  },
+  {
+   "w": "del",
+   "f": 654
+  },
+  {
+   "w": "vecino",
+   "f": 659
+  },
+  {
+   "w": "te",
+   "f": 697
+  },
+  {
+   "w": "ayudo",
+   "f": 700
+  },
+  {
+   "w": "a",
+   "f": 708
+  },
+  {
+   "w": "buscarla",
+   "f": 717
+  },
+  {
+   "w": "no",
+   "f": 754
+  },
+  {
+   "w": "Pili",
+   "f": 763
+  },
+  {
+   "w": "tú",
+   "f": 787
+  },
+  {
+   "w": "siempre",
+   "f": 795
+  },
+  {
+   "w": "me",
+   "f": 807
+  },
+  {
+   "w": "sigues",
+   "f": 811
+  },
+  {
+   "w": "a",
+   "f": 819
+  },
+  {
+   "w": "todas",
+   "f": 823
+  },
+  {
+   "w": "partes",
+   "f": 835
+  },
+  {
+   "w": "exacto",
+   "f": 870
+  },
+  {
+   "w": "soy",
+   "f": 904
+  },
+  {
+   "w": "experta",
+   "f": 914
+  },
+  {
+   "w": "en",
+   "f": 938
+  },
+  {
+   "w": "seguir",
+   "f": 942
+  },
+  {
+   "w": "y",
+   "f": 976
+  },
+  {
+   "w": "lo",
+   "f": 981
+  },
+  {
+   "w": "era",
+   "f": 986
+  },
+  {
+   "w": "siguió",
+   "f": 1012
+  },
+  {
+   "w": "huellas",
+   "f": 1023
+  },
+  {
+   "w": "de",
+   "f": 1032
+  },
+  {
+   "w": "sombra",
+   "f": 1036
+  },
+  {
+   "w": "por",
+   "f": 1047
+  },
+  {
+   "w": "el",
+   "f": 1050
+  },
+  {
+   "w": "parque",
+   "f": 1055
+  },
+  {
+   "w": "por",
+   "f": 1077
+  },
+  {
+   "w": "los",
+   "f": 1082
+  },
+  {
+   "w": "techos",
+   "f": 1089
+  },
+  {
+   "w": "y",
+   "f": 1108
+  },
+  {
+   "w": "debajo",
+   "f": 1114
+  },
+  {
+   "w": "del",
+   "f": 1125
+  },
+  {
+   "w": "puente",
+   "f": 1130
+  },
+  {
+   "w": "cinco",
+   "f": 1180
+  },
+  {
+   "w": "y",
+   "f": 1190
+  },
+  {
+   "w": "cuarenta",
+   "f": 1193
+  },
+  {
+   "w": "la",
+   "f": 1228
+  },
+  {
+   "w": "estación",
+   "f": 1233
+  },
+  {
+   "w": "todas",
+   "f": 1271
+  },
+  {
+   "w": "las",
+   "f": 1281
+  },
+  {
+   "w": "sombras",
+   "f": 1286
+  },
+  {
+   "w": "del",
+   "f": 1298
+  },
+  {
+   "w": "pueblo",
+   "f": 1302
+  },
+  {
+   "w": "con",
+   "f": 1331
+  },
+  {
+   "w": "maletas",
+   "f": 1336
+  },
+  {
+   "w": "y",
+   "f": 1358
+  },
+  {
+   "w": "gafas",
+   "f": 1362
+  },
+  {
+   "w": "de",
+   "f": 1372
+  },
+  {
+   "w": "sol",
+   "f": 1377
+  },
+  {
+   "w": "la",
+   "f": 1405
+  },
+  {
+   "w": "mía",
+   "f": 1411
+  },
+  {
+   "w": "al",
+   "f": 1427
+  },
+  {
+   "w": "frente",
+   "f": 1430
+  },
+  {
+   "w": "y",
+   "f": 1457
+  },
+  {
+   "w": "a",
+   "f": 1459
+  },
+  {
+   "w": "su",
+   "f": 1463
+  },
+  {
+   "w": "lado",
+   "f": 1467
+  },
+  {
+   "w": "una",
+   "f": 1495
+  },
+  {
+   "w": "sombrita",
+   "f": 1501
+  },
+  {
+   "w": "con",
+   "f": 1518
+  },
+  {
+   "w": "flotador",
+   "f": 1523
+  },
+  {
+   "w": "de",
+   "f": 1537
+  },
+  {
+   "w": "patito",
+   "f": 1543
+  },
+  {
+   "w": "ey",
+   "f": 1576
+  },
+  {
+   "w": "tú",
+   "f": 1598
+  },
+  {
+   "w": "también",
+   "f": 1603
+  },
+  {
+   "w": "te",
+   "f": 1617
+  },
+  {
+   "w": "ibas",
+   "f": 1622
+  },
+  {
+   "w": "era",
+   "f": 1657
+  },
+  {
+   "w": "la",
+   "f": 1667
+  },
+  {
+   "w": "sombra",
+   "f": 1671
+  },
+  {
+   "w": "de",
+   "f": 1683
+  },
+  {
+   "w": "Pili",
+   "f": 1688
+  },
+  {
+   "w": "ahí",
+   "f": 1719
+  },
+  {
+   "w": "lo",
+   "f": 1727
+  },
+  {
+   "w": "entendí",
+   "f": 1731
+  },
+  {
+   "w": "yo",
+   "f": 1765
+  },
+  {
+   "w": "nunca",
+   "f": 1772
+  },
+  {
+   "w": "hacía",
+   "f": 1783
+  },
+  {
+   "w": "nada",
+   "f": 1794
+  },
+  {
+   "w": "divertido",
+   "f": 1803
+  },
+  {
+   "w": "y",
+   "f": 1836
+  },
+  {
+   "w": "nunca",
+   "f": 1842
+  },
+  {
+   "w": "jugaba",
+   "f": 1851
+  },
+  {
+   "w": "con",
+   "f": 1863
+  },
+  {
+   "w": "ella",
+   "f": 1872
+  },
+  {
+   "w": "cinco",
+   "f": 1910
+  },
+  {
+   "w": "y",
+   "f": 1920
+  },
+  {
+   "w": "cincuenta",
+   "f": 1923
+  },
+  {
+   "w": "y",
+   "f": 1935
+  },
+  {
+   "w": "ocho",
+   "f": 1939
+  },
+  {
+   "w": "el",
+   "f": 1968
+  },
+  {
+   "w": "autobús",
+   "f": 1973
+  },
+  {
+   "w": "arrancó",
+   "f": 1985
+  },
+  {
+   "w": "hice",
+   "f": 2011
+  },
+  {
+   "w": "lo",
+   "f": 2022
+  },
+  {
+   "w": "único",
+   "f": 2028
+  },
+  {
+   "w": "que",
+   "f": 2039
+  },
+  {
+   "w": "se",
+   "f": 2042
+  },
+  {
+   "w": "me",
+   "f": 2046
+  },
+  {
+   "w": "ocurrió",
+   "f": 2049
+  },
+  {
+   "w": "bailé",
+   "f": 2091
+  },
+  {
+   "w": "feísimo",
+   "f": 2120
+  },
+  {
+   "w": "Pili",
+   "f": 2165
+  },
+  {
+   "w": "bailó",
+   "f": 2174
+  },
+  {
+   "w": "conmigo",
+   "f": 2185
+  },
+  {
+   "w": "y",
+   "f": 2221
+  },
+  {
+   "w": "una",
+   "f": 2225
+  },
+  {
+   "w": "por",
+   "f": 2233
+  },
+  {
+   "w": "una",
+   "f": 2241
+  },
+  {
+   "w": "las",
+   "f": 2257
+  },
+  {
+   "w": "sombras",
+   "f": 2264
+  },
+  {
+   "w": "se",
+   "f": 2278
+  },
+  {
+   "w": "bajaron",
+   "f": 2282
+  },
+  {
+   "w": "a",
+   "f": 2297
+  },
+  {
+   "w": "bailar",
+   "f": 2300
+  },
+  {
+   "w": "a",
+   "f": 2333
+  },
+  {
+   "w": "las",
+   "f": 2338
+  },
+  {
+   "w": "seis",
+   "f": 2343
+  },
+  {
+   "w": "volvieron",
+   "f": 2352
+  },
+  {
+   "w": "todas",
+   "f": 2367
+  },
+  {
+   "w": "pero",
+   "f": 2391
+  },
+  {
+   "w": "ahora",
+   "f": 2398
+  },
+  {
+   "w": "cuando",
+   "f": 2416
+  },
+  {
+   "w": "caminamos",
+   "f": 2424
+  },
+  {
+   "w": "la",
+   "f": 2467
+  },
+  {
+   "w": "sombra",
+   "f": 2472
+  },
+  {
+   "w": "de",
+   "f": 2482
+  },
+  {
+   "w": "Pili",
+   "f": 2487
+  },
+  {
+   "w": "va",
+   "f": 2499
+  },
+  {
+   "w": "adelante",
+   "f": 2506
+  },
+  {
+   "w": "por",
+   "f": 2549
+  },
+  {
+   "w": "fin",
+   "f": 2559
+  },
+  {
+   "w": "hacemos",
+   "f": 2566
+  },
+  {
+   "w": "algo",
+   "f": 2581
+  },
+  {
+   "w": "divertido",
+   "f": 2588
+  }
+ ],
+ "groups": [
+  {
+   "t": "Mi",
+   "f": 9,
+   "end": 17
+  },
+  {
+   "t": "sombra",
+   "f": 17,
+   "end": 29,
+   "yellow": true
+  },
+  {
+   "t": "se fue",
+   "f": 29,
+   "end": 38
+  },
+  {
+   "t": "de",
+   "f": 38,
+   "end": 43
+  },
+  {
+   "t": "vacaciones",
+   "f": 43,
+   "end": 85,
+   "yellow": true
+  },
+  {
+   "t": "Y si",
+   "f": 85,
+   "end": 93
+  },
+  {
+   "t": "no",
+   "f": 93,
+   "end": 101
+  },
+  {
+   "t": "vuelve",
+   "f": 101,
+   "end": 109
+  },
+  {
+   "t": "antes",
+   "f": 109,
+   "end": 114
+  },
+  {
+   "t": "de las",
+   "f": 114,
+   "end": 122
+  },
+  {
+   "t": "seis...",
+   "f": 122,
+   "end": 151,
+   "yellow": true
+  },
+  {
+   "t": "no",
+   "f": 151,
+   "end": 158
+  },
+  {
+   "t": "vuelve",
+   "f": 158,
+   "end": 165
+  },
+  {
+   "t": "nunca",
+   "f": 165,
+   "end": 198,
+   "yellow": true
+  },
+  {
+   "t": "Esta",
+   "f": 198,
+   "end": 208
+  },
+  {
+   "t": "mañana",
+   "f": 208,
+   "end": 220
+  },
+  {
+   "t": "me dejó",
+   "f": 220,
+   "end": 232
+  },
+  {
+   "t": "una",
+   "f": 232,
+   "end": 241
+  },
+  {
+   "t": "nota",
+   "f": 241,
+   "end": 271,
+   "yellow": true
+  },
+  {
+   "t": "«Ir",
+   "f": 271,
+   "end": 275
+  },
+  {
+   "t": "siempre",
+   "f": 275,
+   "end": 289
+  },
+  {
+   "t": "detrás",
+   "f": 289,
+   "end": 298
+  },
+  {
+   "t": "de",
+   "f": 298,
+   "end": 304
+  },
+  {
+   "t": "ti",
+   "f": 304,
+   "end": 313
+  },
+  {
+   "t": "es",
+   "f": 313,
+   "end": 320
+  },
+  {
+   "t": "aburrido»",
+   "f": 320,
+   "end": 365,
+   "yellow": true
+  },
+  {
+   "t": "Al",
+   "f": 380,
+   "end": 386
+  },
+  {
+   "t": "principio",
+   "f": 386,
+   "end": 400
+  },
+  {
+   "t": "fue",
+   "f": 400,
+   "end": 406
+  },
+  {
+   "t": "genial",
+   "f": 406,
+   "end": 436
+  },
+  {
+   "t": "en las",
+   "f": 436,
+   "end": 444
+  },
+  {
+   "t": "escondidas",
+   "f": 444,
+   "end": 466
+  },
+  {
+   "t": "nadie",
+   "f": 466,
+   "end": 478
+  },
+  {
+   "t": "me",
+   "f": 478,
+   "end": 480
+  },
+  {
+   "t": "encontraba",
+   "f": 480,
+   "end": 520
+  },
+  {
+   "t": "Pero",
+   "f": 520,
+   "end": 530
+  },
+  {
+   "t": "el profe",
+   "f": 530,
+   "end": 543
+  },
+  {
+   "t": "tampoco",
+   "f": 543,
+   "end": 561
+  },
+  {
+   "t": "tenía",
+   "f": 561,
+   "end": 571
+  },
+  {
+   "t": "sombra",
+   "f": 571,
+   "end": 597,
+   "yellow": true
+  },
+  {
+   "t": "Ni la",
+   "f": 597,
+   "end": 609
+  },
+  {
+   "t": "directora",
+   "f": 609,
+   "end": 638
+  },
+  {
+   "t": "Ni el",
+   "f": 638,
+   "end": 647
+  },
+  {
+   "t": "perro",
+   "f": 647,
+   "end": 655
+  },
+  {
+   "t": "del",
+   "f": 655,
+   "end": 659
+  },
+  {
+   "t": "vecino",
+   "f": 659,
+   "end": 697
+  },
+  {
+   "t": "Te ayudo",
+   "f": 697,
+   "end": 709
+  },
+  {
+   "t": "a",
+   "f": 709,
+   "end": 717
+  },
+  {
+   "t": "buscarla",
+   "f": 717,
+   "end": 754
+  },
+  {
+   "t": "No",
+   "f": 754,
+   "end": 764
+  },
+  {
+   "t": "Pili",
+   "f": 764,
+   "end": 788,
+   "yellow": true
+  },
+  {
+   "t": "Tú",
+   "f": 788,
+   "end": 795
+  },
+  {
+   "t": "siempre",
+   "f": 795,
+   "end": 807
+  },
+  {
+   "t": "me",
+   "f": 807,
+   "end": 811
+  },
+  {
+   "t": "sigues",
+   "f": 811,
+   "end": 819
+  },
+  {
+   "t": "a todas",
+   "f": 819,
+   "end": 835
+  },
+  {
+   "t": "partes",
+   "f": 835,
+   "end": 870
+  },
+  {
+   "t": "Exacto",
+   "f": 870,
+   "end": 904
+  },
+  {
+   "t": "Soy",
+   "f": 904,
+   "end": 913
+  },
+  {
+   "t": "experta",
+   "f": 913,
+   "end": 937,
+   "yellow": true
+  },
+  {
+   "t": "en",
+   "f": 937,
+   "end": 942
+  },
+  {
+   "t": "seguir",
+   "f": 942,
+   "end": 976
+  },
+  {
+   "t": "Y lo",
+   "f": 976,
+   "end": 985
+  },
+  {
+   "t": "era",
+   "f": 985,
+   "end": 1012
+  },
+  {
+   "t": "Siguió",
+   "f": 1012,
+   "end": 1022
+  },
+  {
+   "t": "huellas",
+   "f": 1022,
+   "end": 1032
+  },
+  {
+   "t": "de",
+   "f": 1032,
+   "end": 1036
+  },
+  {
+   "t": "sombra",
+   "f": 1036,
+   "end": 1046,
+   "yellow": true
+  },
+  {
+   "t": "por el",
+   "f": 1046,
+   "end": 1055
+  },
+  {
+   "t": "parque",
+   "f": 1055,
+   "end": 1076
+  },
+  {
+   "t": "por los",
+   "f": 1076,
+   "end": 1088
+  },
+  {
+   "t": "techos",
+   "f": 1088,
+   "end": 1108
+  },
+  {
+   "t": "y",
+   "f": 1108,
+   "end": 1114
+  },
+  {
+   "t": "debajo",
+   "f": 1114,
+   "end": 1124
+  },
+  {
+   "t": "del",
+   "f": 1124,
+   "end": 1129
+  },
+  {
+   "t": "puente",
+   "f": 1129,
+   "end": 1174
+  },
+  {
+   "t": "Cinco",
+   "f": 1180,
+   "end": 1190
+  },
+  {
+   "t": "y",
+   "f": 1190,
+   "end": 1193
+  },
+  {
+   "t": "cuarenta",
+   "f": 1193,
+   "end": 1228
+  },
+  {
+   "t": "La",
+   "f": 1228,
+   "end": 1233
+  },
+  {
+   "t": "estación",
+   "f": 1233,
+   "end": 1271,
+   "yellow": true
+  },
+  {
+   "t": "Todas",
+   "f": 1271,
+   "end": 1281
+  },
+  {
+   "t": "las",
+   "f": 1281,
+   "end": 1286
+  },
+  {
+   "t": "sombras",
+   "f": 1286,
+   "end": 1298,
+   "yellow": true
+  },
+  {
+   "t": "del",
+   "f": 1298,
+   "end": 1302
+  },
+  {
+   "t": "pueblo...",
+   "f": 1302,
+   "end": 1331
+  },
+  {
+   "t": "con",
+   "f": 1331,
+   "end": 1336
+  },
+  {
+   "t": "maletas",
+   "f": 1336,
+   "end": 1358
+  },
+  {
+   "t": "y gafas",
+   "f": 1358,
+   "end": 1372
+  },
+  {
+   "t": "de sol",
+   "f": 1372,
+   "end": 1405
+  },
+  {
+   "t": "La mía",
+   "f": 1405,
+   "end": 1426
+  },
+  {
+   "t": "al",
+   "f": 1426,
+   "end": 1430
+  },
+  {
+   "t": "frente",
+   "f": 1430,
+   "end": 1457
+  },
+  {
+   "t": "Y a",
+   "f": 1457,
+   "end": 1462
+  },
+  {
+   "t": "su",
+   "f": 1462,
+   "end": 1467
+  },
+  {
+   "t": "lado...",
+   "f": 1467,
+   "end": 1495
+  },
+  {
+   "t": "una",
+   "f": 1495,
+   "end": 1501
+  },
+  {
+   "t": "sombrita",
+   "f": 1501,
+   "end": 1517,
+   "yellow": true
+  },
+  {
+   "t": "con",
+   "f": 1517,
+   "end": 1522
+  },
+  {
+   "t": "flotador",
+   "f": 1522,
+   "end": 1537
+  },
+  {
+   "t": "de",
+   "f": 1537,
+   "end": 1543
+  },
+  {
+   "t": "patito",
+   "f": 1543,
+   "end": 1576,
+   "yellow": true
+  },
+  {
+   "t": "Ey",
+   "f": 1576,
+   "end": 1598
+  },
+  {
+   "t": "Tú",
+   "f": 1598,
+   "end": 1602
+  },
+  {
+   "t": "también",
+   "f": 1602,
+   "end": 1617
+  },
+  {
+   "t": "te ibas",
+   "f": 1617,
+   "end": 1657
+  },
+  {
+   "t": "Era la",
+   "f": 1657,
+   "end": 1671
+  },
+  {
+   "t": "sombra",
+   "f": 1671,
+   "end": 1683,
+   "yellow": true
+  },
+  {
+   "t": "de Pili",
+   "f": 1683,
+   "end": 1719,
+   "yellow": true
+  },
+  {
+   "t": "Ahí lo",
+   "f": 1719,
+   "end": 1731
+  },
+  {
+   "t": "entendí",
+   "f": 1731,
+   "end": 1765
+  },
+  {
+   "t": "yo nunca",
+   "f": 1765,
+   "end": 1783,
+   "yellow": true
+  },
+  {
+   "t": "hacía",
+   "f": 1783,
+   "end": 1793
+  },
+  {
+   "t": "nada",
+   "f": 1793,
+   "end": 1803
+  },
+  {
+   "t": "divertido",
+   "f": 1803,
+   "end": 1835,
+   "yellow": true
+  },
+  {
+   "t": "Y",
+   "f": 1835,
+   "end": 1841
+  },
+  {
+   "t": "nunca",
+   "f": 1841,
+   "end": 1851,
+   "yellow": true
+  },
+  {
+   "t": "jugaba",
+   "f": 1851,
+   "end": 1863
+  },
+  {
+   "t": "con ella",
+   "f": 1863,
+   "end": 1908
+  },
+  {
+   "t": "Cinco",
+   "f": 1910,
+   "end": 1919
+  },
+  {
+   "t": "y",
+   "f": 1919,
+   "end": 1923
+  },
+  {
+   "t": "cincuenta",
+   "f": 1923,
+   "end": 1935
+  },
+  {
+   "t": "y ocho",
+   "f": 1935,
+   "end": 1967
+  },
+  {
+   "t": "El",
+   "f": 1967,
+   "end": 1972
+  },
+  {
+   "t": "autobús",
+   "f": 1972,
+   "end": 1984
+  },
+  {
+   "t": "arrancó",
+   "f": 1984,
+   "end": 2011
+  },
+  {
+   "t": "Hice",
+   "f": 2011,
+   "end": 2021
+  },
+  {
+   "t": "lo único",
+   "f": 2021,
+   "end": 2038
+  },
+  {
+   "t": "que se",
+   "f": 2038,
+   "end": 2045
+  },
+  {
+   "t": "me",
+   "f": 2045,
+   "end": 2049
+  },
+  {
+   "t": "ocurrió...",
+   "f": 2049,
+   "end": 2091
+  },
+  {
+   "t": "bailé",
+   "f": 2091,
+   "end": 2120,
+   "yellow": true
+  },
+  {
+   "t": "Feísimo",
+   "f": 2120,
+   "end": 2165
+  },
+  {
+   "t": "Pili",
+   "f": 2165,
+   "end": 2174,
+   "yellow": true
+  },
+  {
+   "t": "bailó",
+   "f": 2174,
+   "end": 2185
+  },
+  {
+   "t": "conmigo",
+   "f": 2185,
+   "end": 2221
+  },
+  {
+   "t": "Y una",
+   "f": 2221,
+   "end": 2233
+  },
+  {
+   "t": "por",
+   "f": 2233,
+   "end": 2241
+  },
+  {
+   "t": "una...",
+   "f": 2241,
+   "end": 2257
+  },
+  {
+   "t": "las",
+   "f": 2257,
+   "end": 2264
+  },
+  {
+   "t": "sombras",
+   "f": 2264,
+   "end": 2279,
+   "yellow": true
+  },
+  {
+   "t": "se",
+   "f": 2279,
+   "end": 2282
+  },
+  {
+   "t": "bajaron",
+   "f": 2282,
+   "end": 2298
+  },
+  {
+   "t": "a",
+   "f": 2298,
+   "end": 2300
+  },
+  {
+   "t": "bailar",
+   "f": 2300,
+   "end": 2333,
+   "yellow": true
+  },
+  {
+   "t": "A las",
+   "f": 2333,
+   "end": 2342
+  },
+  {
+   "t": "seis",
+   "f": 2342,
+   "end": 2352,
+   "yellow": true
+  },
+  {
+   "t": "volvieron",
+   "f": 2352,
+   "end": 2366
+  },
+  {
+   "t": "todas",
+   "f": 2366,
+   "end": 2390
+  },
+  {
+   "t": "Pero",
+   "f": 2390,
+   "end": 2398
+  },
+  {
+   "t": "ahora",
+   "f": 2398,
+   "end": 2416
+  },
+  {
+   "t": "cuando",
+   "f": 2416,
+   "end": 2424
+  },
+  {
+   "t": "caminamos...",
+   "f": 2424,
+   "end": 2467
+  },
+  {
+   "t": "la",
+   "f": 2467,
+   "end": 2472
+  },
+  {
+   "t": "sombra",
+   "f": 2472,
+   "end": 2482,
+   "yellow": true
+  },
+  {
+   "t": "de Pili",
+   "f": 2482,
+   "end": 2498,
+   "yellow": true
+  },
+  {
+   "t": "va",
+   "f": 2498,
+   "end": 2506
+  },
+  {
+   "t": "adelante",
+   "f": 2506,
+   "end": 2549
+  },
+  {
+   "t": "Por",
+   "f": 2549,
+   "end": 2559
+  },
+  {
+   "t": "fin",
+   "f": 2559,
+   "end": 2566
+  },
+  {
+   "t": "hacemos",
+   "f": 2566,
+   "end": 2580
+  },
+  {
+   "t": "algo",
+   "f": 2580,
+   "end": 2588
+  },
+  {
+   "t": "divertido",
+   "f": 2588,
+   "end": 2618,
+   "yellow": true
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/sombra/audio/n01.mp3",
+   "from": 5,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n02.mp3",
+   "from": 198,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n03.mp3",
+   "from": 358,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n04.mp3",
+   "from": 520,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/p01.mp3",
+   "from": 695,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n05.mp3",
+   "from": 749,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/p02.mp3",
+   "from": 868,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n06.mp3",
+   "from": 976,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n07.mp3",
+   "from": 1168,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n08.mp3",
+   "from": 1405,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/p03.mp3",
+   "from": 1574,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n09.mp3",
+   "from": 1657,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n10.mp3",
+   "from": 1903,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n11.mp3",
+   "from": 2163,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/n12.mp3",
+   "from": 2333,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sombra/audio/s01.mp3",
+   "from": 2547,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/amb_estacion.mp3",
+   "from": 0,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 195,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/motor_bus.mp3",
+   "from": 3,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 77,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 81,
+   "volume": 0.2189589438044235,
+   "durationInFrames": 48,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 131,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pajaros_manana.mp3",
+   "from": 195,
+   "volume": 0.03470265394641064,
+   "durationInFrames": 162,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_nota.mp3",
+   "from": 240,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 266,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_patio.mp3",
+   "from": 357,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 336,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 366,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 420,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/parpadeo_cartoon.mp3",
+   "from": 489,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pito.mp3",
+   "from": 528,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 573,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 615,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 636,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 339,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ladrido.mp3",
+   "from": 642,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 678,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/salto_banca.mp3",
+   "from": 702,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 720,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_caminar.mp3",
+   "from": 750,
+   "volume": 0.0692408976486792,
+   "durationInFrames": 108,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 870,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pajaros_manana.mp3",
+   "from": 975,
+   "volume": 0.03470265394641064,
+   "durationInFrames": 192,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 978,
+   "volume": 0.0692408976486792,
+   "durationInFrames": 96,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 1002,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 1073,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/salto_banca.mp3",
+   "from": 1089,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 1109,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/splash.wav",
+   "from": 1122,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_estacion.mp3",
+   "from": 1167,
+   "volume": 0.03470265394641064,
+   "durationInFrames": 732,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 1169,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 60,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 1170,
+   "volume": 0.1381537537330269,
+   "durationInFrames": 60,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 1338,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 1404,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 1488,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/campanita_puerta.mp3",
+   "from": 1512,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/susto_golpe.mp3",
+   "from": 1572,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 1653,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 1899,
+   "volume": 0.2189589438044235,
+   "durationInFrames": 69,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/hiss.wav",
+   "from": 1938,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/puerta_cierra.mp3",
+   "from": 1940,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/motor_bus.mp3",
+   "from": 1968,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/vinilo_inicio.mp3",
+   "from": 2085,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 2112,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 2232,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 2256,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 2274,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 2292,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 2328,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 2364,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 2370,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 2400,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 264,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_caminar.mp3",
+   "from": 2403,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 132,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 2538,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tarareo.mp3",
+   "from": 2598,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 0,
+   "volume": 0.22387211385683395,
+   "trimBefore": 1038,
+   "durationInFrames": 206,
+   "fadeIn": 15,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 185,
+   "volume": 0.22387211385683395,
+   "trimBefore": 1328,
+   "durationInFrames": 183,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 347,
+   "volume": 0.22387211385683395,
+   "trimBefore": 170,
+   "durationInFrames": 357,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 683,
+   "volume": 0.22387211385683395,
+   "trimBefore": 3566,
+   "durationInFrames": 303,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 965,
+   "volume": 0.22387211385683395,
+   "trimBefore": 1498,
+   "durationInFrames": 213,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 1157,
+   "volume": 0.22387211385683395,
+   "trimBefore": 2120,
+   "durationInFrames": 255,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 1391,
+   "volume": 0.22387211385683395,
+   "trimBefore": 1076,
+   "durationInFrames": 273,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 1643,
+   "volume": 0.22387211385683395,
+   "trimBefore": 3017,
+   "durationInFrames": 267,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 1888,
+   "volume": 0.22387211385683395,
+   "trimBefore": 0,
+   "durationInFrames": 210,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 2078,
+   "volume": 0.22387211385683395,
+   "trimBefore": 1265,
+   "durationInFrames": 261,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_dragon-mentiras.mp3",
+   "from": 2318,
+   "volume": 0.22387211385683395,
+   "trimBefore": 3638,
+   "durationInFrames": 231,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/sombra/lib_reglas-abuela.mp3",
+   "from": 2528,
+   "volume": 0.22387211385683395,
+   "trimBefore": 2504,
+   "durationInFrames": 138,
+   "fadeIn": 21,
+   "fadeOut": 45,
+   "kind": "musica",
+   "duck": [
+    [
+     10,
+     185
+    ],
+    [
+     198,
+     344
+    ],
+    [
+     380,
+     507
+    ],
+    [
+     520,
+     683
+    ],
+    [
+     697,
+     738
+    ],
+    [
+     754,
+     857
+    ],
+    [
+     870,
+     964
+    ],
+    [
+     976,
+     1149
+    ],
+    [
+     1180,
+     1391
+    ],
+    [
+     1405,
+     1563
+    ],
+    [
+     1576,
+     1644
+    ],
+    [
+     1657,
+     1885
+    ],
+    [
+     1910,
+     2150
+    ],
+    [
+     2165,
+     2319
+    ],
+    [
+     2333,
+     2527
+    ],
+    [
+     2549,
+     2619
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 192,
+   "text": "MI SOMBRA SE FUE DE VACACIONES",
+   "sub": "…y vuelve a las 6:00 ⏰",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "f0": 240,
+   "f1": 354,
+   "text": "LA NOTA 📝",
+   "sub": "«ir detrás de ti es aburrido»",
+   "tone": "info"
+  },
+  {
+   "f0": 438,
+   "f1": 516,
+   "text": "PILI · 6 AÑOS",
+   "sub": "me copia TODO 👀",
+   "tone": "rule"
+  },
+  {
+   "f0": 519,
+   "f1": 591,
+   "text": "EL PROFE",
+   "sub": "✕ sin sombra",
+   "tone": "broken"
+  },
+  {
+   "f0": 594,
+   "f1": 633,
+   "text": "LA DIRECTORA",
+   "sub": "✕ sin sombra",
+   "tone": "broken"
+  },
+  {
+   "f0": 636,
+   "f1": 690,
+   "text": "EL PERRO",
+   "sub": "✕ sin sombra 🐶",
+   "tone": "broken"
+  },
+  {
+   "f0": 867,
+   "f1": 972,
+   "text": "«EXPERTA EN SEGUIR»",
+   "sub": "🕵️‍♀️",
+   "tone": "rule"
+  },
+  {
+   "f0": 978,
+   "f1": 1164,
+   "text": "PISTA: HUELLAS DE SOMBRA 👣",
+   "tone": "info"
+  },
+  {
+   "f0": 1167,
+   "f1": 1230,
+   "text": "5:40 PM",
+   "sub": "quedan 20 minutos ⏳",
+   "tone": "rule"
+  },
+  {
+   "f0": 1233,
+   "f1": 1398,
+   "text": "LA ESTACIÓN 🚌",
+   "sub": "todas las sombras se van",
+   "tone": "info"
+  },
+  {
+   "f0": 1404,
+   "f1": 1452,
+   "text": "LA MÍA 😎",
+   "tone": "rule"
+  },
+  {
+   "f0": 1494,
+   "f1": 1569,
+   "text": "¿¿UNA SOMBRITA??",
+   "sub": "🦆",
+   "tone": "broken"
+  },
+  {
+   "f0": 1656,
+   "f1": 1713,
+   "text": "ERA LA SOMBRA DE PILI 😳",
+   "tone": "broken"
+  },
+  {
+   "f0": 1902,
+   "f1": 2010,
+   "text": "5:58 PM",
+   "sub": "¡2 minutos!",
+   "tone": "broken"
+  },
+  {
+   "f0": 2091,
+   "f1": 2160,
+   "text": "PLAN: BAILAR 🕺",
+   "sub": "(feísimo)",
+   "tone": "rule"
+  },
+  {
+   "f0": 2331,
+   "f1": 2400,
+   "text": "6:00 ✓",
+   "sub": "volvieron todas",
+   "tone": "rule"
+  },
+  {
+   "f0": 2541,
+   "f1": 2665,
+   "text": "¿QUÉ HARÍAS TÚ SIN SOMBRA? 👀",
+   "tone": "title"
+  }
+ ],
+ "fx": []
+}

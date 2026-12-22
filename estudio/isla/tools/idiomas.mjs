@@ -1,0 +1,8 @@
+// Español contra inglés, mismo formato: node isla/tools/idiomas.mjs <salida de mercado con nichos "formato|ES" y "formato|EN">
+import fs from 'node:fs';const d=JSON.parse(fs.readFileSync(process.argv[2]));
+const q=(a,p)=>{a=[...a].sort((x,y)=>x-y);return a.length?a[Math.min(a.length-1,Math.floor(a.length*p))]:0};
+const ES=/[áéíóúñ¿¡]|\b(el|la|los|las|mi|que|de|en|un|una|con|por|si|tu|este|todos)\b/i,EN=/\b(the|this|my|if|you|your|in|and|is|when|what|everyone|town|to|a|of|i)\b/i,OT=/[ãõç]|\b(você|minha|nesta|não|uma|cidade)\b|[\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u0E00-\u0E7F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]/i;
+const g={};for(const[id,v]of Object.entries(d.videos)){if(v.s>182||OT.test(v.t))continue;const l=ES.test(v.t)?'ES':EN.test(v.t)?'EN':0;if(!l)continue;const subs=d.canales[v.c]?.subs??0;
+for(const n of new Set(v.nichos.map(k=>k.replace(/:date$/,'')))){const[f,i]=n.split('|');if(i!==l)continue;for(const k of[f,'TODOS']){const G=g[k+' '+l]??=new Map();G.set(id,{...v,subs})}}}
+const row=(k,V)=>({grupo:k,n:V.length,canales:new Set(V.map(v=>v.c)).size,p25:q(V.map(v=>v.v),.25),mediana:q(V.map(v=>v.v),.5),p75:q(V.map(v=>v.v),.75),'>2K%':Math.round(100*V.filter(v=>v.v>2e3).length/(V.length||1)),'>10K%':Math.round(100*V.filter(v=>v.v>1e4).length/(V.length||1)),'>100K%':Math.round(100*V.filter(v=>v.v>1e5).length/(V.length||1)),'like%':+q(V.map(v=>100*v.l/Math.max(1,v.v)),.5).toFixed(1)});
+for(const[t,max]of[['Canales < 10.000 subs',1e4],['Canales < 1.000 subs',1e3]]){console.log('\n'+t);console.table(Object.entries(g).sort().map(([k,m])=>row(k,[...m.values()].filter(v=>v.subs<max))))}

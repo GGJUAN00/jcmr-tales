@@ -1,0 +1,87 @@
+{
+  "_uso": "Paleta de emociones para la música por escena. plan_musica.mjs la usa para escribir el plan de ElevenLabs Music. Cada emoción: tempo, modo, instrumentos y palabras que entiende el modelo; 'evitar' va a negative_local_styles. 'sfx' son ideas de efectos que acompañan esa emoción.",
+  "intriga": {
+    "tempo": "slow to medium, around 80 bpm",
+    "positivo": ["mysterious", "curious", "pizzicato strings", "soft celesta", "sneaky", "minor key", "quiet under narration"],
+    "evitar": ["happy", "loud", "big drums"],
+    "sfx": ["tic-tac suave", "viento", "crujido de puerta"]
+  },
+  "miedo": {
+    "tempo": "slow, irregular pulse",
+    "positivo": ["scary", "suspenseful", "low drone", "dissonant high strings", "tritone", "heartbeat pulse", "sparse", "creepy music box"],
+    "evitar": ["happy", "major key", "cheerful", "melodic"],
+    "sfx": ["latido", "golpe grave", "susurro", "chirrido metálico"]
+  },
+  "tension": {
+    "tempo": "medium-fast, 110 bpm, rising",
+    "positivo": ["tense", "ticking clock", "staccato strings ostinato", "rising", "minor key", "building"],
+    "evitar": ["calm", "happy"],
+    "sfx": ["reloj", "respiración agitada", "riser"]
+  },
+  "persecucion": {
+    "tempo": "fast, 140 bpm",
+    "positivo": ["urgent", "chase", "driving percussion", "fast string ostinato", "brass stabs", "adventurous", "energetic"],
+    "evitar": ["slow", "calm", "sad"],
+    "sfx": ["pasos corriendo", "whoosh", "golpes", "derrape"]
+  },
+  "triste": {
+    "tempo": "slow, 60-70 bpm",
+    "positivo": ["sad", "tender", "solo piano", "soft cello", "minor key", "sparse", "gentle", "melancholic"],
+    "evitar": ["drums", "fast", "happy", "loud"],
+    "sfx": ["lluvia suave", "silencio", "suspiro"]
+  },
+  "emotivo": {
+    "tempo": "slow, 70 bpm, swelling",
+    "positivo": ["heartfelt", "warm", "piano and strings", "swelling", "bittersweet", "hopeful undertone"],
+    "evitar": ["drums", "dark", "fast"],
+    "sfx": ["campanitas suaves"]
+  },
+  "asombro": {
+    "tempo": "medium, 90 bpm",
+    "positivo": ["wonder", "magical", "awe", "shimmering celesta", "harp glissando", "sweeping strings", "major key", "bright"],
+    "evitar": ["sad", "dark", "scary"],
+    "sfx": ["brillo mágico", "campanas", "whoosh suave"]
+  },
+  "comedia": {
+    "tempo": "bouncy, 120 bpm",
+    "positivo": ["playful", "comedic", "bouncy pizzicato", "bassoon", "woodblock", "staccato woodwinds", "cartoon", "light"],
+    "evitar": ["sad", "dark", "epic"],
+    "sfx": ["boing", "pop", "resbalón", "trombón triste (wah-wah)"]
+  },
+  "aventura": {
+    "tempo": "medium-fast, 120 bpm",
+    "positivo": ["adventurous", "heroic", "brass melody", "driving strings", "major key", "uplifting", "energetic percussion"],
+    "evitar": ["sad", "scary"],
+    "sfx": ["whoosh", "salto", "viento"]
+  },
+  "climax": {
+    "tempo": "fast, building to a hit",
+    "positivo": ["epic", "climax", "full orchestra swell", "big drums", "dramatic hit", "ends abruptly"],
+    "evitar": ["calm", "quiet"],
+    "sfx": ["impacto", "riser", "golpe final"]
+  },
+  "alegria": {
+    "tempo": "medium, 110 bpm",
+    "positivo": ["happy", "warm", "uplifting", "major key", "acoustic guitar", "light percussion", "glockenspiel", "joyful"],
+    "evitar": ["sad", "dark", "minor key"],
+    "sfx": ["risas", "aplausos suaves"]
+  },
+  "calma": {
+    "tempo": "slow, 75 bpm",
+    "positivo": ["calm", "peaceful", "soft pads", "gentle piano", "warm", "ambient"],
+    "evitar": ["drums", "tense", "loud"],
+    "sfx": ["pájaros", "brisa"]
+  },
+  "remate": {
+    "tempo": "short sting",
+    "positivo": ["playful mysterious sting", "celesta", "pizzicato", "ends on a clear final note"],
+    "evitar": ["long fade"],
+    "sfx": ["ding", "pop"]
+  },
+  "silencio": {
+    "tempo": "none",
+    "positivo": ["near silence", "very soft low drone", "minimal", "barely audible"],
+    "evitar": ["melody", "drums", "loud"],
+    "sfx": ["un solo sonido clave"]
+  }
+}

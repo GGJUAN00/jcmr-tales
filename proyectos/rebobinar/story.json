@@ -1,0 +1,788 @@
+{
+  "title": "Mi superpoder es rebobinar 3 segundos",
+  "names": [
+    "Mateo",
+    "Sofi",
+    "Dani"
+  ],
+  "style": "pro",
+  "lines": [
+    {
+      "id": "n01",
+      "speaker": "narrador",
+      "text": "[excited] Mi superpoder es rebobinar tres segundos. [sighs] Sí… solo tres.",
+      "at": 0.25
+    },
+    {
+      "id": "n02",
+      "speaker": "narrador",
+      "text": "En mi ciudad, a los doce años a todos les sale un poder. Sofi vuela. Mi primo Dani levanta autos.",
+      "at": 6.45
+    },
+    {
+      "id": "d01",
+      "speaker": "dani",
+      "text": "[laughs] ¿Tres segundos? Eso no sirve ni para estornudar.",
+      "at": 13.81
+    },
+    {
+      "id": "n03",
+      "speaker": "narrador",
+      "text": "Y tenía razón. Lo usaba para no derramar el jugo. Para atrapar el control antes de que cayera. Para repetir un chiste… que tampoco daba risa.",
+      "at": 18.52
+    },
+    {
+      "id": "n04",
+      "speaker": "narrador",
+      "text": "[serious] Hasta el sábado de la feria.",
+      "at": 28.85
+    },
+    {
+      "id": "n05",
+      "speaker": "narrador",
+      "text": "La rueda gigante se trabó. Arriba de todo, una canasta crujió… y se soltó. Adentro estaba Dani.",
+      "at": 31.43
+    },
+    {
+      "id": "s01",
+      "speaker": "sofi",
+      "text": "[shouting] ¡Voy!",
+      "at": 39.73
+    },
+    {
+      "id": "n06",
+      "speaker": "narrador",
+      "text": "Sofi voló con todo. Pero no llegaba. Le faltaban tres segundos.",
+      "at": 41.12
+    },
+    {
+      "id": "n07",
+      "speaker": "narrador",
+      "text": "[determined] Así que rebobiné. Le grité un poquito antes. Rebobiné otra vez. Y otra. Y cada vez, Sofi salía antes.",
+      "at": 47.06
+    },
+    {
+      "id": "n08",
+      "speaker": "narrador",
+      "text": "Diez veces. Veinte. Me zumbaban los oídos. Treinta y nueve… cuarenta…",
+      "at": 55.67
+    },
+    {
+      "id": "n09",
+      "speaker": "narrador",
+      "text": "[excited] Y a la vez cuarenta y uno… ¡Sofi lo atrapó!",
+      "at": 62.87
+    },
+    {
+      "id": "d02",
+      "speaker": "dani",
+      "text": "Oye… ¿cuántas veces lo hiciste?",
+      "at": 66.4
+    },
+    {
+      "id": "n10",
+      "speaker": "narrador",
+      "text": "Cuarenta y una.",
+      "at": 69.41
+    },
+    {
+      "id": "d03",
+      "speaker": "dani",
+      "text": "[laughs] Entonces te debo cuarenta y un chistes malos.",
+      "at": 71.03
+    },
+    {
+      "id": "n11",
+      "speaker": "narrador",
+      "text": "Y todavía me los está pagando. Ayer iba por el número tres… [laughs] y lo rebobiné.",
+      "at": 76.05
+    }
+  ],
+  "sound_words": [],
+  "yellow": [
+    "rebobinar",
+    "rebobiné",
+    "tres",
+    "segundos",
+    "poder",
+    "superpoder",
+    "cuarenta",
+    "uno",
+    "vuela",
+    "autos",
+    "feria"
+  ],
+  "caption_y": [],
+  "banners": [
+    {
+      "from": 0,
+      "to": 6.2,
+      "text": "MI SUPERPODER: REBOBINAR 3 SEGUNDOS",
+      "sub": "…sí, solo 3 😅",
+      "tone": "title",
+      "y": 0.03,
+      "scale": 0.82
+    },
+    {
+      "from": 10.2,
+      "to": 11.5,
+      "text": "SOFI",
+      "sub": "vuela ✈️",
+      "tone": "rule"
+    },
+    {
+      "from": 11.6,
+      "to": 14,
+      "text": "DANI",
+      "sub": "levanta autos 💪",
+      "tone": "rule"
+    },
+    {
+      "from": 14.1,
+      "to": 18.3,
+      "text": "MATEO",
+      "sub": "rebobina 3 segundos… ⏪",
+      "tone": "rule"
+    },
+    {
+      "from": 28.9,
+      "to": 31.3,
+      "text": "SÁBADO · LA FERIA 🎡",
+      "tone": "info"
+    },
+    {
+      "from": 36.5,
+      "to": 39.6,
+      "text": "¡LA CANASTA SE SOLTÓ!",
+      "tone": "broken"
+    },
+    {
+      "from": 44.6,
+      "to": 47,
+      "text": "LE FALTAN 3 SEGUNDOS",
+      "tone": "broken"
+    },
+    {
+      "from": 47.7,
+      "to": 50.5,
+      "text": "⏪ x1",
+      "tone": "info"
+    },
+    {
+      "from": 50.5,
+      "to": 51.6,
+      "text": "⏪ x2",
+      "tone": "info"
+    },
+    {
+      "from": 51.6,
+      "to": 52.7,
+      "text": "⏪ x3",
+      "tone": "info"
+    },
+    {
+      "from": 52.7,
+      "to": 55.6,
+      "text": "⏪ x4",
+      "tone": "info"
+    },
+    {
+      "from": 55.7,
+      "to": 57.1,
+      "text": "⏪ x10",
+      "tone": "info"
+    },
+    {
+      "from": 57.1,
+      "to": 59.9,
+      "text": "⏪ x20",
+      "tone": "info"
+    },
+    {
+      "from": 59.9,
+      "to": 61.3,
+      "text": "⏪ x39",
+      "tone": "broken"
+    },
+    {
+      "from": 61.3,
+      "to": 62.9,
+      "text": "⏪ x40",
+      "tone": "broken"
+    },
+    {
+      "from": 63.9,
+      "to": 66.3,
+      "text": "⏪ x41 ✓",
+      "sub": "¡LO ATRAPÓ!",
+      "tone": "title"
+    },
+    {
+      "from": 69.3,
+      "to": 71.6,
+      "text": "41 VECES",
+      "tone": "rule"
+    },
+    {
+      "from": 78.6,
+      "to": 83.76,
+      "text": "¿QUÉ PODER QUERRÍAS TÚ? 👀",
+      "tone": "title"
+    }
+  ],
+  "sfx": [
+    {
+      "name": "amb_casa_noche",
+      "at": 0,
+      "dur": 6.4,
+      "gain": -30
+    },
+    {
+      "name": "vaso_cae",
+      "at": 0,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 1.25,
+      "gain": -4
+    },
+    {
+      "name": "pop_soft",
+      "at": 2.3,
+      "gain": -10
+    },
+    {
+      "name": "whoosh_short",
+      "at": 4.1,
+      "gain": -14
+    },
+    {
+      "name": "amb_calle",
+      "at": 6.4,
+      "dur": 11.9,
+      "gain": -20
+    },
+    {
+      "name": "pasos_caminar",
+      "at": 6.6,
+      "dur": 3.4,
+      "gain": -18
+    },
+    {
+      "name": "whoosh_air",
+      "at": 8.6,
+      "gain": -8
+    },
+    {
+      "name": "whoosh_air",
+      "at": 10.3,
+      "gain": -5
+    },
+    {
+      "name": "auto_levanta",
+      "at": 11.8,
+      "gain": -6
+    },
+    {
+      "name": "clang",
+      "at": 15,
+      "gain": -12
+    },
+    {
+      "name": "risas_ninos",
+      "at": 14.1,
+      "dur": 2.5,
+      "gain": -22
+    },
+    {
+      "name": "amb_casa_noche",
+      "at": 18.4,
+      "dur": 10.4,
+      "gain": -30
+    },
+    {
+      "name": "vaso_cae",
+      "at": 20.85,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 21.25,
+      "gain": -5
+    },
+    {
+      "name": "control_cae",
+      "at": 23.2,
+      "gain": -6
+    },
+    {
+      "name": "rebobinar",
+      "at": 23.5,
+      "gain": -5
+    },
+    {
+      "name": "control_cae",
+      "at": 24.2,
+      "gain": -12
+    },
+    {
+      "name": "rebobinar",
+      "at": 26.25,
+      "gain": -6
+    },
+    {
+      "name": "pito",
+      "at": 27.8,
+      "gain": -18
+    },
+    {
+      "name": "amb_feria",
+      "at": 28.8,
+      "dur": 12,
+      "gain": -14
+    },
+    {
+      "name": "amb_feria",
+      "at": 40.6,
+      "dur": 12,
+      "gain": -18
+    },
+    {
+      "name": "amb_feria",
+      "at": 52.4,
+      "dur": 12,
+      "gain": -22
+    },
+    {
+      "name": "amb_feria",
+      "at": 64.2,
+      "dur": 11.7,
+      "gain": -16
+    },
+    {
+      "name": "noria_cruje",
+      "at": 31.6,
+      "gain": -6
+    },
+    {
+      "name": "clang_fuerte",
+      "at": 32.6,
+      "gain": -10
+    },
+    {
+      "name": "noria_cruje",
+      "at": 34.9,
+      "gain": -8
+    },
+    {
+      "name": "metal_suelta",
+      "at": 36.4,
+      "gain": -4
+    },
+    {
+      "name": "crowd_panic",
+      "at": 36.8,
+      "dur": 3,
+      "gain": -16
+    },
+    {
+      "name": "gritos_ninos",
+      "at": 37.6,
+      "dur": 2,
+      "gain": -18
+    },
+    {
+      "name": "whoosh_quick",
+      "at": 40.5,
+      "gain": -6
+    },
+    {
+      "name": "whoosh_air",
+      "at": 41.1,
+      "gain": -6
+    },
+    {
+      "name": "riser_fear",
+      "at": 43.6,
+      "gain": -10
+    },
+    {
+      "name": "latido",
+      "at": 45,
+      "dur": 2,
+      "gain": -12
+    },
+    {
+      "name": "rebobinar",
+      "at": 47.6,
+      "gain": -3
+    },
+    {
+      "name": "rebobinar",
+      "at": 51.1,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 52.2,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 53.3,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 54.4,
+      "gain": -8
+    },
+    {
+      "name": "rebobinar",
+      "at": 55.6,
+      "gain": -7
+    },
+    {
+      "name": "rebobinar",
+      "at": 57,
+      "gain": -7
+    },
+    {
+      "name": "rebobinar",
+      "at": 58.2,
+      "gain": -9
+    },
+    {
+      "name": "zumbido_oidos",
+      "at": 58,
+      "gain": -14
+    },
+    {
+      "name": "rebobinar",
+      "at": 58.9,
+      "gain": -9
+    },
+    {
+      "name": "rebobinar",
+      "at": 60.3,
+      "gain": -6
+    },
+    {
+      "name": "rebobinar",
+      "at": 61.2,
+      "gain": -6
+    },
+    {
+      "name": "riser",
+      "at": 61.6,
+      "gain": -10
+    },
+    {
+      "name": "rebobinar",
+      "at": 62.1,
+      "gain": -8
+    },
+    {
+      "name": "atrapar",
+      "at": 64.75,
+      "gain": -3
+    },
+    {
+      "name": "crowd_cheer",
+      "at": 65,
+      "dur": 4,
+      "gain": -10
+    },
+    {
+      "name": "pop_b",
+      "at": 65,
+      "gain": -12
+    },
+    {
+      "name": "risas_ninos",
+      "at": 72,
+      "dur": 3,
+      "gain": -20
+    },
+    {
+      "name": "amb_casa_noche",
+      "at": 75.9,
+      "dur": 7.9,
+      "gain": -30
+    },
+    {
+      "name": "whoosh_short",
+      "at": 75.9,
+      "gain": -14
+    },
+    {
+      "name": "rebobinar",
+      "at": 80.95,
+      "gain": -5
+    },
+    {
+      "name": "pop_soft",
+      "at": 82,
+      "gain": -12
+    }
+  ],
+  "duration": 83.76,
+  "music": {
+    "gain": -17,
+    "duck": true,
+    "boost": 4,
+    "duckDb": -8,
+    "sections": [
+      {
+        "name": "Gancho: el poder",
+        "from": 0,
+        "to": 6.2,
+        "emocion": "comedia"
+      },
+      {
+        "name": "Los poderes de todos",
+        "from": 6.2,
+        "to": 18.3,
+        "emocion": "alegria"
+      },
+      {
+        "name": "Usos inútiles",
+        "from": 18.3,
+        "to": 28.6,
+        "emocion": "comedia"
+      },
+      {
+        "name": "La feria",
+        "from": 28.6,
+        "to": 31.2,
+        "emocion": "intriga"
+      },
+      {
+        "name": "La rueda se traba",
+        "from": 31.2,
+        "to": 39.5,
+        "emocion": "tension"
+      },
+      {
+        "name": "Sofi vuela",
+        "from": 39.5,
+        "to": 47,
+        "emocion": "persecucion"
+      },
+      {
+        "name": "Rebobinar x41",
+        "from": 47,
+        "to": 62.7,
+        "emocion": "climax"
+      },
+      {
+        "name": "¡Lo atrapó!",
+        "from": 62.7,
+        "to": 66.2,
+        "emocion": "asombro"
+      },
+      {
+        "name": "Cuántas veces",
+        "from": 66.2,
+        "to": 76,
+        "emocion": "emotivo"
+      },
+      {
+        "name": "Remate",
+        "from": 76,
+        "to": 83.76,
+        "emocion": "remate"
+      }
+    ],
+    "pieces": [
+      {
+        "seccion": "Gancho: el poder",
+        "emocion": "comedia",
+        "tramo": "reglas-abuela#9",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+        "at": 0,
+        "dur": 6.2,
+        "src": 57.8
+      },
+      {
+        "seccion": "Los poderes de todos",
+        "emocion": "alegria",
+        "tramo": "dragon-mentiras#14",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 6.2,
+        "dur": 12.1,
+        "src": 116.5
+      },
+      {
+        "seccion": "Usos inútiles",
+        "emocion": "comedia",
+        "tramo": "reglas-abuela#2",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+        "at": 18.3,
+        "dur": 10.3,
+        "src": 6
+      },
+      {
+        "seccion": "La feria",
+        "emocion": "intriga",
+        "tramo": "reglas-abuela#3",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+        "at": 28.6,
+        "dur": 2.6,
+        "src": 20.1
+      },
+      {
+        "seccion": "La rueda se traba",
+        "emocion": "tension",
+        "tramo": "dragon-mentiras#11",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 31.2,
+        "dur": 8.3,
+        "src": 92.4
+      },
+      {
+        "seccion": "Sofi vuela",
+        "emocion": "persecucion",
+        "tramo": "reglas-abuela#8",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+        "at": 39.5,
+        "dur": 7.5,
+        "src": 50.3
+      },
+      {
+        "seccion": "Rebobinar x41",
+        "emocion": "climax",
+        "tramo": "dragon-mentiras#13",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 47,
+        "dur": 15.7,
+        "src": 108.8
+      },
+      {
+        "seccion": "¡Lo atrapó!",
+        "emocion": "asombro",
+        "tramo": "dragon-mentiras#5",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 62.7,
+        "dur": 3.5,
+        "src": 29.8
+      },
+      {
+        "seccion": "Cuántas veces",
+        "emocion": "emotivo",
+        "tramo": "dragon-mentiras#12",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 66.2,
+        "dur": 9.8,
+        "src": 100.9
+      },
+      {
+        "seccion": "Remate",
+        "emocion": "remate",
+        "tramo": "dragon-mentiras#16",
+        "exacta": true,
+        "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+        "at": 76,
+        "dur": 7.76,
+        "src": 138.55
+      }
+    ]
+  },
+  "fx": [
+    {
+      "from": 1.3,
+      "to": 1.85,
+      "type": "rewind"
+    },
+    {
+      "from": 21.3,
+      "to": 21.75,
+      "type": "rewind"
+    },
+    {
+      "from": 23.55,
+      "to": 23.95,
+      "type": "rewind"
+    },
+    {
+      "from": 26.3,
+      "to": 26.65,
+      "type": "rewind"
+    },
+    {
+      "from": 47.65,
+      "to": 48.55,
+      "type": "rewind"
+    },
+    {
+      "from": 51.2,
+      "to": 51.4,
+      "type": "rewind"
+    },
+    {
+      "from": 52.3,
+      "to": 52.5,
+      "type": "rewind"
+    },
+    {
+      "from": 53.4,
+      "to": 53.6,
+      "type": "rewind"
+    },
+    {
+      "from": 54.5,
+      "to": 54.7,
+      "type": "rewind"
+    },
+    {
+      "from": 55.7,
+      "to": 55.95,
+      "type": "rewind"
+    },
+    {
+      "from": 57.1,
+      "to": 57.35,
+      "type": "rewind"
+    },
+    {
+      "from": 58.3,
+      "to": 58.5,
+      "type": "rewind"
+    },
+    {
+      "from": 59,
+      "to": 59.2,
+      "type": "rewind"
+    },
+    {
+      "from": 60.4,
+      "to": 60.6,
+      "type": "rewind"
+    },
+    {
+      "from": 61.3,
+      "to": 61.5,
+      "type": "rewind"
+    },
+    {
+      "from": 62.2,
+      "to": 62.4,
+      "type": "rewind"
+    },
+    {
+      "from": 81,
+      "to": 81.7,
+      "type": "rewind"
+    }
+  ]
+}

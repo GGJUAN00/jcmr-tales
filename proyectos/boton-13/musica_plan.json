@@ -1,0 +1,17 @@
+{
+  "positive_global_styles": ["instrumental", "cinematic animated film score", "orchestral", "piano", "strings", "celesta", "emotional storytelling", "modern family animation"],
+  "negative_global_styles": ["vocals", "singing", "choir", "lyrics", "EDM", "heavy drums", "electric guitar", "horror", "distortion"],
+  "sections": [
+    {"section_name": "Diez segundos", "positive_local_styles": ["suspenseful", "ticking clock pulse", "staccato strings", "minor key", "tense", "cinematic"], "negative_local_styles": ["happy", "calm"], "duration_ms": 12500, "lines": []},
+    {"section_name": "El edificio y la regla", "positive_local_styles": ["mysterious", "curious", "light pizzicato", "celesta melody", "gentle", "quiet under narration"], "negative_local_styles": ["loud", "dark"], "duration_ms": 24900, "lines": []},
+    {"section_name": "Coco perdido", "positive_local_styles": ["tender", "sad", "solo piano", "soft", "slow"], "negative_local_styles": ["percussion", "fast"], "duration_ms": 11600, "lines": []},
+    {"section_name": "El boton", "positive_local_styles": ["eerie", "low strings drone", "building tension", "mysterious harp"], "negative_local_styles": ["cheerful"], "duration_ms": 7200, "lines": []},
+    {"section_name": "El almacen de lo perdido", "positive_local_styles": ["wonder", "magical", "sweeping strings", "awe", "major key", "bright celesta"], "negative_local_styles": ["sad", "dark"], "duration_ms": 14900, "lines": []},
+    {"section_name": "Sesenta segundos", "positive_local_styles": ["urgent", "adventurous", "driving string ostinato", "ticking percussion", "rising tension", "softer in the middle for dialogue"], "negative_local_styles": ["slow", "calm"], "duration_ms": 36000, "lines": []},
+    {"section_name": "Efrain", "positive_local_styles": ["emotional reveal", "sparse piano", "heartbeat-like low pulse", "quiet", "bittersweet"], "negative_local_styles": ["loud", "fast"], "duration_ms": 13900, "lines": []},
+    {"section_name": "El salto", "positive_local_styles": ["climax", "fast strings", "big swell", "dramatic hit", "ends abruptly"], "negative_local_styles": ["calm"], "duration_ms": 5800, "lines": []},
+    {"section_name": "La foto", "positive_local_styles": ["tender", "emotional", "piano and cello", "slow", "heartfelt"], "negative_local_styles": ["percussion", "fast"], "duration_ms": 22100, "lines": []},
+    {"section_name": "El reencuentro", "positive_local_styles": ["hopeful", "warm", "gentle rising strings", "major key", "uplifting"], "negative_local_styles": ["sad", "dark"], "duration_ms": 21000, "lines": []},
+    {"section_name": "Catorce y medio", "positive_local_styles": ["playful mysterious sting", "celesta", "pizzicato", "ends on a clear final note"], "negative_local_styles": ["long fade"], "duration_ms": 7300, "lines": []}
+  ]
+}

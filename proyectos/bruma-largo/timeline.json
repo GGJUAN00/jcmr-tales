@@ -1,0 +1,2867 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 4466,
+ "framesDir": "isla/bruma-largo/frames",
+ "ext": "jpg",
+ "captions": [],
+ "groups": [
+  {
+   "t": "En Isla",
+   "f": 12,
+   "end": 25
+  },
+  {
+   "t": "Guacamaya",
+   "f": 25,
+   "end": 44
+  },
+  {
+   "t": "una vez",
+   "f": 44,
+   "end": 55
+  },
+  {
+   "t": "al año",
+   "f": 55,
+   "end": 74
+  },
+  {
+   "t": "llega",
+   "f": 74,
+   "end": 84
+  },
+  {
+   "t": "Don Bruma",
+   "f": 84,
+   "end": 109,
+   "yellow": true
+  },
+  {
+   "t": "Una nube",
+   "f": 109,
+   "end": 125
+  },
+  {
+   "t": "gris",
+   "f": 125,
+   "end": 137,
+   "yellow": true
+  },
+  {
+   "t": "que sale",
+   "f": 137,
+   "end": 149
+  },
+  {
+   "t": "del mar",
+   "f": 149,
+   "end": 174
+  },
+  {
+   "t": "y se",
+   "f": 174,
+   "end": 185
+  },
+  {
+   "t": "come",
+   "f": 185,
+   "end": 194
+  },
+  {
+   "t": "los",
+   "f": 194,
+   "end": 199
+  },
+  {
+   "t": "colores",
+   "f": 199,
+   "end": 224,
+   "yellow": true
+  },
+  {
+   "t": "Verás",
+   "f": 224,
+   "end": 244
+  },
+  {
+   "t": "toca",
+   "f": 244,
+   "end": 251
+  },
+  {
+   "t": "un mango",
+   "f": 251,
+   "end": 273
+  },
+  {
+   "t": "y el",
+   "f": 273,
+   "end": 279
+  },
+  {
+   "t": "mango",
+   "f": 279,
+   "end": 290
+  },
+  {
+   "t": "queda",
+   "f": 290,
+   "end": 295
+  },
+  {
+   "t": "gris",
+   "f": 295,
+   "end": 313,
+   "yellow": true
+  },
+  {
+   "t": "Toca",
+   "f": 313,
+   "end": 323
+  },
+  {
+   "t": "una",
+   "f": 323,
+   "end": 326
+  },
+  {
+   "t": "guacamaya",
+   "f": 326,
+   "end": 355
+  },
+  {
+   "t": "y la",
+   "f": 355,
+   "end": 362
+  },
+  {
+   "t": "guacamaya",
+   "f": 362,
+   "end": 382
+  },
+  {
+   "t": "queda",
+   "f": 382,
+   "end": 388
+  },
+  {
+   "t": "gris",
+   "f": 388,
+   "end": 408,
+   "yellow": true
+  },
+  {
+   "t": "Toca",
+   "f": 408,
+   "end": 416
+  },
+  {
+   "t": "a mi",
+   "f": 416,
+   "end": 422
+  },
+  {
+   "t": "abuela",
+   "f": 422,
+   "end": 445
+  },
+  {
+   "t": "y mi",
+   "f": 445,
+   "end": 451
+  },
+  {
+   "t": "abuela",
+   "f": 451,
+   "end": 468
+  },
+  {
+   "t": "ni se",
+   "f": 468,
+   "end": 480
+  },
+  {
+   "t": "da",
+   "f": 480,
+   "end": 485
+  },
+  {
+   "t": "cuenta",
+   "f": 485,
+   "end": 505
+  },
+  {
+   "t": "Y solo",
+   "f": 505,
+   "end": 522
+  },
+  {
+   "t": "hay",
+   "f": 522,
+   "end": 534
+  },
+  {
+   "t": "una regla",
+   "f": 534,
+   "end": 561,
+   "yellow": true
+  },
+  {
+   "t": "Cuando",
+   "f": 561,
+   "end": 571
+  },
+  {
+   "t": "llega",
+   "f": 571,
+   "end": 578
+  },
+  {
+   "t": "Don Bruma",
+   "f": 578,
+   "end": 600,
+   "yellow": true
+  },
+  {
+   "t": "nadie",
+   "f": 600,
+   "end": 617
+  },
+  {
+   "t": "hace",
+   "f": 617,
+   "end": 627
+  },
+  {
+   "t": "ruido",
+   "f": 627,
+   "end": 644,
+   "yellow": true
+  },
+  {
+   "t": "Ni un",
+   "f": 644,
+   "end": 653
+  },
+  {
+   "t": "grito",
+   "f": 653,
+   "end": 674
+  },
+  {
+   "t": "Ni un",
+   "f": 674,
+   "end": 683
+  },
+  {
+   "t": "pito",
+   "f": 683,
+   "end": 701
+  },
+  {
+   "t": "Nada",
+   "f": 701,
+   "end": 720,
+   "yellow": true
+  },
+  {
+   "t": "Dicen",
+   "f": 720,
+   "end": 730
+  },
+  {
+   "t": "que el",
+   "f": 730,
+   "end": 735
+  },
+  {
+   "t": "ruido",
+   "f": 735,
+   "end": 746,
+   "yellow": true
+  },
+  {
+   "t": "lo pone",
+   "f": 746,
+   "end": 756
+  },
+  {
+   "t": "bravo",
+   "f": 756,
+   "end": 776
+  },
+  {
+   "t": "Pero",
+   "f": 776,
+   "end": 783
+  },
+  {
+   "t": "aquí",
+   "f": 783,
+   "end": 788
+  },
+  {
+   "t": "viene",
+   "f": 788,
+   "end": 795
+  },
+  {
+   "t": "lo raro",
+   "f": 795,
+   "end": 818
+  },
+  {
+   "t": "Don Bruma",
+   "f": 818,
+   "end": 842,
+   "yellow": true
+  },
+  {
+   "t": "siempre",
+   "f": 842,
+   "end": 857
+  },
+  {
+   "t": "llega",
+   "f": 857,
+   "end": 866
+  },
+  {
+   "t": "tarareando",
+   "f": 866,
+   "end": 895
+  },
+  {
+   "t": "Bajito",
+   "f": 895,
+   "end": 920
+  },
+  {
+   "t": "Como",
+   "f": 920,
+   "end": 927
+  },
+  {
+   "t": "alguien",
+   "f": 927,
+   "end": 936
+  },
+  {
+   "t": "que no",
+   "f": 936,
+   "end": 948
+  },
+  {
+   "t": "se sabe",
+   "f": 948,
+   "end": 959
+  },
+  {
+   "t": "la",
+   "f": 959,
+   "end": 963
+  },
+  {
+   "t": "canción",
+   "f": 963,
+   "end": 993
+  },
+  {
+   "t": "Yo me",
+   "f": 993,
+   "end": 999
+  },
+  {
+   "t": "llamo",
+   "f": 999,
+   "end": 1007
+  },
+  {
+   "t": "Tico",
+   "f": 1007,
+   "end": 1027,
+   "yellow": true
+  },
+  {
+   "t": "Y tengo",
+   "f": 1027,
+   "end": 1037
+  },
+  {
+   "t": "el",
+   "f": 1037,
+   "end": 1040
+  },
+  {
+   "t": "morral",
+   "f": 1040,
+   "end": 1060
+  },
+  {
+   "t": "más",
+   "f": 1060,
+   "end": 1070
+  },
+  {
+   "t": "ruidoso",
+   "f": 1070,
+   "end": 1083
+  },
+  {
+   "t": "de la",
+   "f": 1083,
+   "end": 1091
+  },
+  {
+   "t": "isla",
+   "f": 1091,
+   "end": 1109
+  },
+  {
+   "t": "Tres",
+   "f": 1109,
+   "end": 1116
+  },
+  {
+   "t": "cascabeles",
+   "f": 1116,
+   "end": 1148
+  },
+  {
+   "t": "una tapa",
+   "f": 1148,
+   "end": 1160
+  },
+  {
+   "t": "de olla",
+   "f": 1160,
+   "end": 1182
+  },
+  {
+   "t": "un",
+   "f": 1182,
+   "end": 1188
+  },
+  {
+   "t": "pito",
+   "f": 1188,
+   "end": 1196
+  },
+  {
+   "t": "de",
+   "f": 1196,
+   "end": 1200
+  },
+  {
+   "t": "árbitro",
+   "f": 1200,
+   "end": 1217
+  },
+  {
+   "t": "y una",
+   "f": 1217,
+   "end": 1226
+  },
+  {
+   "t": "armónica",
+   "f": 1226,
+   "end": 1251
+  },
+  {
+   "t": "Cuando",
+   "f": 1251,
+   "end": 1260
+  },
+  {
+   "t": "camino",
+   "f": 1260,
+   "end": 1283
+  },
+  {
+   "t": "sueno",
+   "f": 1283,
+   "end": 1305
+  },
+  {
+   "t": "Cuando",
+   "f": 1305,
+   "end": 1313
+  },
+  {
+   "t": "corro",
+   "f": 1313,
+   "end": 1333
+  },
+  {
+   "t": "sueno",
+   "f": 1333,
+   "end": 1341
+  },
+  {
+   "t": "más",
+   "f": 1341,
+   "end": 1360
+  },
+  {
+   "t": "Cuando",
+   "f": 1360,
+   "end": 1367
+  },
+  {
+   "t": "me",
+   "f": 1367,
+   "end": 1371
+  },
+  {
+   "t": "escondo",
+   "f": 1371,
+   "end": 1395
+  },
+  {
+   "t": "también",
+   "f": 1395,
+   "end": 1410
+  },
+  {
+   "t": "sueno",
+   "f": 1410,
+   "end": 1438
+  },
+  {
+   "t": "Por eso",
+   "f": 1438,
+   "end": 1448
+  },
+  {
+   "t": "Pacho",
+   "f": 1448,
+   "end": 1457,
+   "yellow": true
+  },
+  {
+   "t": "me puso",
+   "f": 1457,
+   "end": 1468
+  },
+  {
+   "t": "Cascabel",
+   "f": 1468,
+   "end": 1494,
+   "yellow": true
+  },
+  {
+   "t": "Ahora",
+   "f": 1494,
+   "end": 1506
+  },
+  {
+   "t": "todo",
+   "f": 1506,
+   "end": 1513
+  },
+  {
+   "t": "el",
+   "f": 1513,
+   "end": 1517
+  },
+  {
+   "t": "colegio",
+   "f": 1517,
+   "end": 1530
+  },
+  {
+   "t": "me dice",
+   "f": 1530,
+   "end": 1542
+  },
+  {
+   "t": "Cascabel",
+   "f": 1542,
+   "end": 1566,
+   "yellow": true
+  },
+  {
+   "t": "Mi",
+   "f": 1566,
+   "end": 1570
+  },
+  {
+   "t": "abuela",
+   "f": 1570,
+   "end": 1582
+  },
+  {
+   "t": "siempre",
+   "f": 1582,
+   "end": 1595
+  },
+  {
+   "t": "dice",
+   "f": 1595,
+   "end": 1602
+  },
+  {
+   "t": "una cosa",
+   "f": 1602,
+   "end": 1623
+  },
+  {
+   "t": "Lo que",
+   "f": 1623,
+   "end": 1631
+  },
+  {
+   "t": "suena",
+   "f": 1631,
+   "end": 1651
+  },
+  {
+   "t": "encuentra",
+   "f": 1651,
+   "end": 1664
+  },
+  {
+   "t": "el",
+   "f": 1664,
+   "end": 1668
+  },
+  {
+   "t": "camino",
+   "f": 1668,
+   "end": 1688
+  },
+  {
+   "t": "Yo",
+   "f": 1688,
+   "end": 1691
+  },
+  {
+   "t": "pensaba",
+   "f": 1691,
+   "end": 1703
+  },
+  {
+   "t": "que",
+   "f": 1703,
+   "end": 1707
+  },
+  {
+   "t": "hablaba",
+   "f": 1707,
+   "end": 1717
+  },
+  {
+   "t": "de la",
+   "f": 1717,
+   "end": 1725
+  },
+  {
+   "t": "olla",
+   "f": 1725,
+   "end": 1730
+  },
+  {
+   "t": "de los",
+   "f": 1730,
+   "end": 1736
+  },
+  {
+   "t": "frijoles",
+   "f": 1736,
+   "end": 1768
+  },
+  {
+   "t": "Entonces",
+   "f": 1768,
+   "end": 1795
+  },
+  {
+   "t": "este",
+   "f": 1795,
+   "end": 1802
+  },
+  {
+   "t": "año",
+   "f": 1802,
+   "end": 1820
+  },
+  {
+   "t": "Don Bruma",
+   "f": 1820,
+   "end": 1834,
+   "yellow": true
+  },
+  {
+   "t": "llegó",
+   "f": 1834,
+   "end": 1854
+  },
+  {
+   "t": "y no",
+   "f": 1854,
+   "end": 1862
+  },
+  {
+   "t": "se fue",
+   "f": 1862,
+   "end": 1882
+  },
+  {
+   "t": "Un día",
+   "f": 1882,
+   "end": 1907
+  },
+  {
+   "t": "Dos días",
+   "f": 1907,
+   "end": 1936
+  },
+  {
+   "t": "Tres",
+   "f": 1936,
+   "end": 1948
+  },
+  {
+   "t": "días",
+   "f": 1948,
+   "end": 1970
+  },
+  {
+   "t": "Gris",
+   "f": 1970,
+   "end": 1981,
+   "yellow": true
+  },
+  {
+   "t": "el",
+   "f": 1981,
+   "end": 1985
+  },
+  {
+   "t": "mercado",
+   "f": 1985,
+   "end": 2009
+  },
+  {
+   "t": "Gris",
+   "f": 2009,
+   "end": 2021,
+   "yellow": true
+  },
+  {
+   "t": "el río",
+   "f": 2021,
+   "end": 2044
+  },
+  {
+   "t": "Grises",
+   "f": 2044,
+   "end": 2057,
+   "yellow": true
+  },
+  {
+   "t": "hasta",
+   "f": 2057,
+   "end": 2065
+  },
+  {
+   "t": "las",
+   "f": 2065,
+   "end": 2070
+  },
+  {
+   "t": "arepas",
+   "f": 2070,
+   "end": 2095
+  },
+  {
+   "t": "Las",
+   "f": 2095,
+   "end": 2099
+  },
+  {
+   "t": "guacamayas",
+   "f": 2099,
+   "end": 2115
+  },
+  {
+   "t": "daban",
+   "f": 2115,
+   "end": 2126
+  },
+  {
+   "t": "vueltas",
+   "f": 2126,
+   "end": 2145
+  },
+  {
+   "t": "y",
+   "f": 2145,
+   "end": 2147
+  },
+  {
+   "t": "vueltas",
+   "f": 2147,
+   "end": 2172
+  },
+  {
+   "t": "sin",
+   "f": 2172,
+   "end": 2177
+  },
+  {
+   "t": "encontrar",
+   "f": 2177,
+   "end": 2191
+  },
+  {
+   "t": "la Ceiba",
+   "f": 2191,
+   "end": 2216
+  },
+  {
+   "t": "Mora",
+   "f": 2216,
+   "end": 2225,
+   "yellow": true
+  },
+  {
+   "t": "sacó",
+   "f": 2225,
+   "end": 2234
+  },
+  {
+   "t": "su",
+   "f": 2234,
+   "end": 2240
+  },
+  {
+   "t": "ventilador",
+   "f": 2240,
+   "end": 2255
+  },
+  {
+   "t": "gigante",
+   "f": 2255,
+   "end": 2280
+  },
+  {
+   "t": "Don Bruma",
+   "f": 2280,
+   "end": 2296,
+   "yellow": true
+  },
+  {
+   "t": "se le",
+   "f": 2296,
+   "end": 2302
+  },
+  {
+   "t": "enredó",
+   "f": 2302,
+   "end": 2313
+  },
+  {
+   "t": "en las",
+   "f": 2313,
+   "end": 2324
+  },
+  {
+   "t": "aspas",
+   "f": 2324,
+   "end": 2343
+  },
+  {
+   "t": "Los",
+   "f": 2343,
+   "end": 2350
+  },
+  {
+   "t": "pescadores",
+   "f": 2350,
+   "end": 2367
+  },
+  {
+   "t": "prendieron",
+   "f": 2367,
+   "end": 2383
+  },
+  {
+   "t": "antorchas",
+   "f": 2383,
+   "end": 2408
+  },
+  {
+   "t": "Don Bruma",
+   "f": 2408,
+   "end": 2428,
+   "yellow": true
+  },
+  {
+   "t": "se tragó",
+   "f": 2428,
+   "end": 2443
+  },
+  {
+   "t": "la luz",
+   "f": 2443,
+   "end": 2467
+  },
+  {
+   "t": "Pacho",
+   "f": 2467,
+   "end": 2476,
+   "yellow": true
+  },
+  {
+   "t": "se subió",
+   "f": 2476,
+   "end": 2487
+  },
+  {
+   "t": "a una",
+   "f": 2487,
+   "end": 2495
+  },
+  {
+   "t": "palma",
+   "f": 2495,
+   "end": 2504
+  },
+  {
+   "t": "y le",
+   "f": 2504,
+   "end": 2509
+  },
+  {
+   "t": "gritó",
+   "f": 2509,
+   "end": 2527
+  },
+  {
+   "t": "Vete",
+   "f": 2527,
+   "end": 2550,
+   "sfx": true
+  },
+  {
+   "t": "Y Don",
+   "f": 2550,
+   "end": 2559,
+   "yellow": true
+  },
+  {
+   "t": "Bruma",
+   "f": 2559,
+   "end": 2580,
+   "yellow": true
+  },
+  {
+   "t": "se",
+   "f": 2580,
+   "end": 2586
+  },
+  {
+   "t": "puso",
+   "f": 2586,
+   "end": 2592
+  },
+  {
+   "t": "a",
+   "f": 2592,
+   "end": 2594
+  },
+  {
+   "t": "llover",
+   "f": 2594,
+   "end": 2615
+  },
+  {
+   "t": "Despacito",
+   "f": 2615,
+   "end": 2644
+  },
+  {
+   "t": "Como",
+   "f": 2644,
+   "end": 2652
+  },
+  {
+   "t": "cuando",
+   "f": 2652,
+   "end": 2659
+  },
+  {
+   "t": "uno",
+   "f": 2659,
+   "end": 2668
+  },
+  {
+   "t": "llora",
+   "f": 2668,
+   "end": 2678
+  },
+  {
+   "t": "sin hacer",
+   "f": 2678,
+   "end": 2690
+  },
+  {
+   "t": "ruido",
+   "f": 2690,
+   "end": 2715,
+   "yellow": true
+  },
+  {
+   "t": "Ahí",
+   "f": 2715,
+   "end": 2725
+  },
+  {
+   "t": "entendí",
+   "f": 2725,
+   "end": 2749
+  },
+  {
+   "t": "Don Bruma",
+   "f": 2749,
+   "end": 2769,
+   "yellow": true
+  },
+  {
+   "t": "no",
+   "f": 2769,
+   "end": 2776
+  },
+  {
+   "t": "tarareaba",
+   "f": 2776,
+   "end": 2790
+  },
+  {
+   "t": "para",
+   "f": 2790,
+   "end": 2796
+  },
+  {
+   "t": "asustar",
+   "f": 2796,
+   "end": 2820
+  },
+  {
+   "t": "Tarareaba",
+   "f": 2820,
+   "end": 2841
+  },
+  {
+   "t": "para",
+   "f": 2841,
+   "end": 2848
+  },
+  {
+   "t": "llamar",
+   "f": 2848,
+   "end": 2871
+  },
+  {
+   "t": "Estaba",
+   "f": 2871,
+   "end": 2883
+  },
+  {
+   "t": "perdido",
+   "f": 2883,
+   "end": 2907,
+   "yellow": true
+  },
+  {
+   "t": "Y",
+   "f": 2907,
+   "end": 2914
+  },
+  {
+   "t": "toda",
+   "f": 2914,
+   "end": 2924
+  },
+  {
+   "t": "la isla",
+   "f": 2924,
+   "end": 2937
+  },
+  {
+   "t": "le había",
+   "f": 2937,
+   "end": 2948
+  },
+  {
+   "t": "hecho",
+   "f": 2948,
+   "end": 2955
+  },
+  {
+   "t": "silencio",
+   "f": 2955,
+   "end": 2980,
+   "yellow": true
+  },
+  {
+   "t": "Lo que",
+   "f": 2980,
+   "end": 2989
+  },
+  {
+   "t": "suena",
+   "f": 2989,
+   "end": 3009
+  },
+  {
+   "t": "encuentra",
+   "f": 3009,
+   "end": 3022
+  },
+  {
+   "t": "el",
+   "f": 3022,
+   "end": 3026
+  },
+  {
+   "t": "camino",
+   "f": 3026,
+   "end": 3048
+  },
+  {
+   "t": "Me puse",
+   "f": 3048,
+   "end": 3060
+  },
+  {
+   "t": "el",
+   "f": 3060,
+   "end": 3065
+  },
+  {
+   "t": "morral",
+   "f": 3065,
+   "end": 3077
+  },
+  {
+   "t": "y",
+   "f": 3077,
+   "end": 3082
+  },
+  {
+   "t": "caminé",
+   "f": 3082,
+   "end": 3093
+  },
+  {
+   "t": "hacia",
+   "f": 3093,
+   "end": 3099
+  },
+  {
+   "t": "la playa",
+   "f": 3099,
+   "end": 3121
+  },
+  {
+   "t": "Clin",
+   "f": 3121,
+   "end": 3143,
+   "sfx": true
+  },
+  {
+   "t": "Nada",
+   "f": 3143,
+   "end": 3163,
+   "yellow": true
+  },
+  {
+   "t": "Saqué",
+   "f": 3163,
+   "end": 3171
+  },
+  {
+   "t": "la tapa",
+   "f": 3171,
+   "end": 3182
+  },
+  {
+   "t": "de olla",
+   "f": 3182,
+   "end": 3202
+  },
+  {
+   "t": "Clang",
+   "f": 3202,
+   "end": 3226,
+   "sfx": true
+  },
+  {
+   "t": "Clang",
+   "f": 3226,
+   "end": 3248,
+   "sfx": true
+  },
+  {
+   "t": "Clang",
+   "f": 3248,
+   "end": 3272,
+   "sfx": true
+  },
+  {
+   "t": "Don Bruma",
+   "f": 3272,
+   "end": 3289,
+   "yellow": true
+  },
+  {
+   "t": "se movió",
+   "f": 3289,
+   "end": 3311
+  },
+  {
+   "t": "Un",
+   "f": 3311,
+   "end": 3316
+  },
+  {
+   "t": "poquito",
+   "f": 3316,
+   "end": 3338
+  },
+  {
+   "t": "Soplé",
+   "f": 3338,
+   "end": 3348
+  },
+  {
+   "t": "el pito",
+   "f": 3348,
+   "end": 3364
+  },
+  {
+   "t": "con",
+   "f": 3364,
+   "end": 3372
+  },
+  {
+   "t": "todas",
+   "f": 3372,
+   "end": 3384
+  },
+  {
+   "t": "mis",
+   "f": 3384,
+   "end": 3388
+  },
+  {
+   "t": "fuerzas",
+   "f": 3388,
+   "end": 3411
+  },
+  {
+   "t": "Priiiii",
+   "f": 3411,
+   "end": 3444,
+   "sfx": true
+  },
+  {
+   "t": "Y Don",
+   "f": 3444,
+   "end": 3454,
+   "yellow": true
+  },
+  {
+   "t": "Bruma",
+   "f": 3454,
+   "end": 3463,
+   "yellow": true
+  },
+  {
+   "t": "me",
+   "f": 3463,
+   "end": 3468
+  },
+  {
+   "t": "siguió",
+   "f": 3468,
+   "end": 3488
+  },
+  {
+   "t": "Paso",
+   "f": 3488,
+   "end": 3510
+  },
+  {
+   "t": "a paso",
+   "f": 3510,
+   "end": 3535
+  },
+  {
+   "t": "Hasta",
+   "f": 3535,
+   "end": 3543
+  },
+  {
+   "t": "el mar",
+   "f": 3543,
+   "end": 3564
+  },
+  {
+   "t": "Y por",
+   "f": 3564,
+   "end": 3571
+  },
+  {
+   "t": "donde",
+   "f": 3571,
+   "end": 3581
+  },
+  {
+   "t": "pasaba",
+   "f": 3581,
+   "end": 3601
+  },
+  {
+   "t": "los",
+   "f": 3601,
+   "end": 3605
+  },
+  {
+   "t": "colores",
+   "f": 3605,
+   "end": 3619,
+   "yellow": true
+  },
+  {
+   "t": "volvían",
+   "f": 3619,
+   "end": 3631
+  },
+  {
+   "t": "a caer",
+   "f": 3631,
+   "end": 3644
+  },
+  {
+   "t": "como",
+   "f": 3644,
+   "end": 3651
+  },
+  {
+   "t": "gotas",
+   "f": 3651,
+   "end": 3673
+  },
+  {
+   "t": "Rojo",
+   "f": 3673,
+   "end": 3684,
+   "yellow": true
+  },
+  {
+   "t": "en las",
+   "f": 3684,
+   "end": 3690
+  },
+  {
+   "t": "guacamayas",
+   "f": 3690,
+   "end": 3722
+  },
+  {
+   "t": "Amarillo",
+   "f": 3722,
+   "end": 3739,
+   "yellow": true
+  },
+  {
+   "t": "en los",
+   "f": 3739,
+   "end": 3746
+  },
+  {
+   "t": "mangos",
+   "f": 3746,
+   "end": 3770
+  },
+  {
+   "t": "Verde",
+   "f": 3770,
+   "end": 3781,
+   "yellow": true
+  },
+  {
+   "t": "en la",
+   "f": 3781,
+   "end": 3790
+  },
+  {
+   "t": "Ceiba",
+   "f": 3790,
+   "end": 3809
+  },
+  {
+   "t": "En la",
+   "f": 3809,
+   "end": 3817
+  },
+  {
+   "t": "orilla",
+   "f": 3817,
+   "end": 3836
+  },
+  {
+   "t": "Don Bruma",
+   "f": 3836,
+   "end": 3851,
+   "yellow": true
+  },
+  {
+   "t": "tarareó",
+   "f": 3851,
+   "end": 3864
+  },
+  {
+   "t": "su",
+   "f": 3864,
+   "end": 3868
+  },
+  {
+   "t": "canción",
+   "f": 3868,
+   "end": 3880
+  },
+  {
+   "t": "a",
+   "f": 3880,
+   "end": 3882
+  },
+  {
+   "t": "medias",
+   "f": 3882,
+   "end": 3907
+  },
+  {
+   "t": "Yo saqué",
+   "f": 3907,
+   "end": 3919
+  },
+  {
+   "t": "la",
+   "f": 3919,
+   "end": 3921
+  },
+  {
+   "t": "armónica",
+   "f": 3921,
+   "end": 3948
+  },
+  {
+   "t": "y toqué",
+   "f": 3948,
+   "end": 3960
+  },
+  {
+   "t": "el final",
+   "f": 3960,
+   "end": 3983
+  },
+  {
+   "t": "Don Bruma",
+   "f": 3983,
+   "end": 4000,
+   "yellow": true
+  },
+  {
+   "t": "la cantó",
+   "f": 4000,
+   "end": 4015
+  },
+  {
+   "t": "completa",
+   "f": 4015,
+   "end": 4039
+  },
+  {
+   "t": "Y se",
+   "f": 4039,
+   "end": 4046
+  },
+  {
+   "t": "fue",
+   "f": 4046,
+   "end": 4072
+  },
+  {
+   "t": "Ahora",
+   "f": 4072,
+   "end": 4091
+  },
+  {
+   "t": "cada",
+   "f": 4091,
+   "end": 4100
+  },
+  {
+   "t": "año",
+   "f": 4100,
+   "end": 4120
+  },
+  {
+   "t": "la isla",
+   "f": 4120,
+   "end": 4138
+  },
+  {
+   "t": "entera",
+   "f": 4138,
+   "end": 4148
+  },
+  {
+   "t": "hace",
+   "f": 4148,
+   "end": 4154
+  },
+  {
+   "t": "un",
+   "f": 4154,
+   "end": 4158
+  },
+  {
+   "t": "desfile",
+   "f": 4158,
+   "end": 4174
+  },
+  {
+   "t": "de ruido",
+   "f": 4174,
+   "end": 4189,
+   "yellow": true
+  },
+  {
+   "t": "para",
+   "f": 4189,
+   "end": 4194
+  },
+  {
+   "t": "llevarlo",
+   "f": 4194,
+   "end": 4205
+  },
+  {
+   "t": "a casa",
+   "f": 4205,
+   "end": 4226
+  },
+  {
+   "t": "Ollas",
+   "f": 4226,
+   "end": 4249
+  },
+  {
+   "t": "pitos",
+   "f": 4249,
+   "end": 4261
+  },
+  {
+   "t": "y",
+   "f": 4261,
+   "end": 4264
+  },
+  {
+   "t": "cascabeles",
+   "f": 4264,
+   "end": 4294
+  },
+  {
+   "t": "Ya nadie",
+   "f": 4294,
+   "end": 4307
+  },
+  {
+   "t": "me dice",
+   "f": 4307,
+   "end": 4316
+  },
+  {
+   "t": "Cascabel",
+   "f": 4316,
+   "end": 4342,
+   "yellow": true
+  },
+  {
+   "t": "Ahora",
+   "f": 4342,
+   "end": 4349
+  },
+  {
+   "t": "me dicen",
+   "f": 4349,
+   "end": 4374
+  },
+  {
+   "t": "Director",
+   "f": 4374,
+   "end": 4404,
+   "yellow": true
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 12,
+   "trimBefore": 0,
+   "trimAfter": 35,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 43,
+   "trimBefore": 43,
+   "trimAfter": 69,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 73,
+   "trimBefore": 73,
+   "trimAfter": 102,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 107,
+   "trimBefore": 118,
+   "trimAfter": 179,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 172,
+   "trimBefore": 196,
+   "trimAfter": 242,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 222,
+   "trimBefore": 260,
+   "trimAfter": 275,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 242,
+   "trimBefore": 286,
+   "trimAfter": 311,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 271,
+   "trimBefore": 316,
+   "trimAfter": 352,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 311,
+   "trimBefore": 363,
+   "trimAfter": 400,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 353,
+   "trimBefore": 404,
+   "trimAfter": 453,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 406,
+   "trimBefore": 466,
+   "trimAfter": 498,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 443,
+   "trimBefore": 513,
+   "trimAfter": 532,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 467,
+   "trimBefore": 533,
+   "trimAfter": 566,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 503,
+   "trimBefore": 584,
+   "trimAfter": 609,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 533,
+   "trimBefore": 610,
+   "trimAfter": 633,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 560,
+   "trimBefore": 644,
+   "trimAfter": 678,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 599,
+   "trimBefore": 687,
+   "trimAfter": 726,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 642,
+   "trimBefore": 737,
+   "trimAfter": 762,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 672,
+   "trimBefore": 769,
+   "trimAfter": 791,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 699,
+   "trimBefore": 802,
+   "trimAfter": 818,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 719,
+   "trimBefore": 833,
+   "trimAfter": 885,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 774,
+   "trimBefore": 901,
+   "trimAfter": 938,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 816,
+   "trimBefore": 949,
+   "trimAfter": 1022,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 893,
+   "trimBefore": 1030,
+   "trimAfter": 1050,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 918,
+   "trimBefore": 1057,
+   "trimAfter": 1118,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 991,
+   "trimBefore": 1138,
+   "trimAfter": 1168,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1025,
+   "trimBefore": 1173,
+   "trimAfter": 1202,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1058,
+   "trimBefore": 1203,
+   "trimAfter": 1247,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1107,
+   "trimBefore": 1256,
+   "trimAfter": 1290,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1146,
+   "trimBefore": 1292,
+   "trimAfter": 1322,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1180,
+   "trimBefore": 1324,
+   "trimAfter": 1389,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1249,
+   "trimBefore": 1402,
+   "trimAfter": 1430,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1281,
+   "trimBefore": 1431,
+   "trimAfter": 1449,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1303,
+   "trimBefore": 1454,
+   "trimAfter": 1478,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1331,
+   "trimBefore": 1479,
+   "trimAfter": 1502,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1358,
+   "trimBefore": 1509,
+   "trimAfter": 1540,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1394,
+   "trimBefore": 1550,
+   "trimAfter": 1588,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1436,
+   "trimBefore": 1594,
+   "trimAfter": 1646,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1492,
+   "trimBefore": 1654,
+   "trimAfter": 1722,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1565,
+   "trimBefore": 1742,
+   "trimAfter": 1794,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1622,
+   "trimBefore": 1807,
+   "trimAfter": 1830,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1649,
+   "trimBefore": 1837,
+   "trimAfter": 1869,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1686,
+   "trimBefore": 1882,
+   "trimAfter": 1950,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1766,
+   "trimBefore": 1973,
+   "trimAfter": 1996,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1793,
+   "trimBefore": 2000,
+   "trimAfter": 2020,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1818,
+   "trimBefore": 2024,
+   "trimAfter": 2054,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1852,
+   "trimBefore": 2066,
+   "trimAfter": 2090,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1880,
+   "trimBefore": 2105,
+   "trimAfter": 2126,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1905,
+   "trimBefore": 2139,
+   "trimAfter": 2164,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1934,
+   "trimBefore": 2173,
+   "trimAfter": 2202,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 1969,
+   "trimBefore": 2216,
+   "trimAfter": 2250,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2008,
+   "trimBefore": 2257,
+   "trimAfter": 2286,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2042,
+   "trimBefore": 2297,
+   "trimAfter": 2344,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2093,
+   "trimBefore": 2357,
+   "trimAfter": 2430,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2170,
+   "trimBefore": 2432,
+   "trimAfter": 2471,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2214,
+   "trimBefore": 2486,
+   "trimAfter": 2546,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2278,
+   "trimBefore": 2554,
+   "trimAfter": 2613,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2341,
+   "trimBefore": 2624,
+   "trimAfter": 2685,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2407,
+   "trimBefore": 2693,
+   "trimAfter": 2747,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2465,
+   "trimBefore": 2758,
+   "trimAfter": 2814,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2525,
+   "trimBefore": 2822,
+   "trimAfter": 2841,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2548,
+   "trimBefore": 2857,
+   "trimAfter": 2882,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2578,
+   "trimBefore": 2889,
+   "trimAfter": 2920,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2613,
+   "trimBefore": 2933,
+   "trimAfter": 2958,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2643,
+   "trimBefore": 2967,
+   "trimAfter": 3026,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2713,
+   "trimBefore": 3049,
+   "trimAfter": 3078,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2748,
+   "trimBefore": 3089,
+   "trimAfter": 3155,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2818,
+   "trimBefore": 3166,
+   "trimAfter": 3213,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2869,
+   "trimBefore": 3224,
+   "trimAfter": 3256,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2905,
+   "trimBefore": 3262,
+   "trimAfter": 3330,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 2978,
+   "trimBefore": 3349,
+   "trimAfter": 3374,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3007,
+   "trimBefore": 3382,
+   "trimAfter": 3417,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3046,
+   "trimBefore": 3435,
+   "trimAfter": 3503,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3119,
+   "trimBefore": 3517,
+   "trimAfter": 3534,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3141,
+   "trimBefore": 3548,
+   "trimAfter": 3563,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3161,
+   "trimBefore": 3574,
+   "trimAfter": 3609,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3200,
+   "trimBefore": 3617,
+   "trimAfter": 3638,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3225,
+   "trimBefore": 3640,
+   "trimAfter": 3657,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3246,
+   "trimBefore": 3658,
+   "trimAfter": 3678,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3271,
+   "trimBefore": 3692,
+   "trimAfter": 3726,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3310,
+   "trimBefore": 3735,
+   "trimAfter": 3758,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3337,
+   "trimBefore": 3769,
+   "trimAfter": 3837,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3409,
+   "trimBefore": 3849,
+   "trimAfter": 3878,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3442,
+   "trimBefore": 3896,
+   "trimAfter": 3935,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3486,
+   "trimBefore": 3944,
+   "trimAfter": 3962,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3508,
+   "trimBefore": 3963,
+   "trimAfter": 3983,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3533,
+   "trimBefore": 3989,
+   "trimAfter": 4014,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3562,
+   "trimBefore": 4028,
+   "trimAfter": 4060,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3599,
+   "trimBefore": 4066,
+   "trimAfter": 4134,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3671,
+   "trimBefore": 4145,
+   "trimAfter": 4190,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3720,
+   "trimBefore": 4191,
+   "trimAfter": 4235,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3769,
+   "trimBefore": 4241,
+   "trimAfter": 4276,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3808,
+   "trimBefore": 4289,
+   "trimAfter": 4312,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3835,
+   "trimBefore": 4318,
+   "trimAfter": 4384,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3905,
+   "trimBefore": 4395,
+   "trimAfter": 4432,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3946,
+   "trimBefore": 4439,
+   "trimAfter": 4470,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 3982,
+   "trimBefore": 4484,
+   "trimAfter": 4535,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4037,
+   "trimBefore": 4546,
+   "trimAfter": 4566,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4070,
+   "trimBefore": 4585,
+   "trimAfter": 4600,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4090,
+   "trimBefore": 4605,
+   "trimAfter": 4629,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4118,
+   "trimBefore": 4630,
+   "trimAfter": 4732,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4224,
+   "trimBefore": 4743,
+   "trimAfter": 4806,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4292,
+   "trimBefore": 4817,
+   "trimAfter": 4862,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4340,
+   "trimBefore": 4870,
+   "trimAfter": 4898,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/narration_0.mp3",
+   "from": 4372,
+   "trimBefore": 4899,
+   "trimAfter": 4922,
+   "volume": 1.1220184543019633
+  },
+  {
+   "src": "isla/bruma-largo/audio/musica.mp3",
+   "from": 0,
+   "volume": 0.1333521432163324,
+   "fadeIn": 15,
+   "fadeOut": 45,
+   "durationInFrames": 4466,
+   "kind": "musica"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 12,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/splash.wav",
+   "from": 115,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/loading_soft.wav",
+   "from": 174,
+   "volume": 0.18973665961010275,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 230,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 286,
+   "volume": 0.33740479511420945,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 370,
+   "volume": 0.4765969408345689,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 463,
+   "volume": 0.42476747063048276,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/click.wav",
+   "from": 505,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 561,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 644,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 674,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_fear.wav",
+   "from": 562,
+   "volume": 0.16910297587586723,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tarareo.mp3",
+   "from": 821,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft_in.wav",
+   "from": 993,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1036,
+   "volume": 0.4765969408345689,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 1112,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 1151,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 1185,
+   "volume": 0.42476747063048276,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 1220,
+   "volume": 0.42476747063048276,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1260,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1311,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 1308,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1398,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1444,
+   "volume": 0.21288803354014527,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1497,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 1623,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/olla.mp3",
+   "from": 1694,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_fear.wav",
+   "from": 1640,
+   "volume": 0.18973665961010275,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/transition.wav",
+   "from": 1854,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 1882,
+   "volume": 0.4765969408345689,
+   "durationInFrames": 27,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 1907,
+   "volume": 0.4765969408345689,
+   "durationInFrames": 27,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 1936,
+   "volume": 0.4765969408345689,
+   "durationInFrames": 27,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 1970,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 2015,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 2050,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 2104,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ventilador.mp3",
+   "from": 2280,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/antorcha.mp3",
+   "from": 2349,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/antorcha.mp3",
+   "from": 2359,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/antorcha.mp3",
+   "from": 2370,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/fire.wav",
+   "from": 2352,
+   "volume": 0.33740479511420945,
+   "durationInFrames": 108,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/apagar.mp3",
+   "from": 2423,
+   "volume": 0.21288803354014527,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/apagar.mp3",
+   "from": 2431,
+   "volume": 0.16910297587586723,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 2467,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 2527,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/rain_heavy.wav",
+   "from": 2580,
+   "volume": 0.18973665961010275,
+   "durationInFrames": 285,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 2620,
+   "volume": 0.33740479511420945,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 2633,
+   "volume": 0.26801015529057787,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 2660,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 2715,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tarareo.mp3",
+   "from": 2752,
+   "volume": 0.18973665961010275,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tarareo.mp3",
+   "from": 2823,
+   "volume": 0.1507131858905748,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 3121,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clang_fuerte.mp3",
+   "from": 3202,
+   "volume": 0.9509359154766681,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clang_fuerte.mp3",
+   "from": 3226,
+   "volume": 0.9509359154766681,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clang_fuerte.mp3",
+   "from": 3248,
+   "volume": 0.9509359154766681,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 3278,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pito.mp3",
+   "from": 3411,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_arena.mp3",
+   "from": 3450,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_arena.mp3",
+   "from": 3488,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/splash.wav",
+   "from": 3544,
+   "volume": 0.1507131858905748,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 3564,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 3581,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 3619,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 3644,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 3688,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 3737,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 3716,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tarareo.mp3",
+   "from": 3821,
+   "volume": 0.21288803354014527,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft_in.wav",
+   "from": 3913,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/armonica.mp3",
+   "from": 3948,
+   "volume": 0.33740479511420945,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/canto_completo.mp3",
+   "from": 3983,
+   "volume": 0.33740479511420945,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 4039,
+   "volume": 0.30071234017636334,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/desfile.mp3",
+   "from": 4081,
+   "volume": 0.23886430233209832,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 4090,
+   "volume": 0.1507131858905748,
+   "durationInFrames": 135,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clang_fuerte.mp3",
+   "from": 4226,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pito.mp3",
+   "from": 4249,
+   "volume": 0.16910297587586723,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 4264,
+   "volume": 0.42476747063048276,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 4303,
+   "volume": 0.3785744066881159,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 4351,
+   "volume": 0.23886430233209832,
+   "durationInFrames": 120,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 4379,
+   "volume": 0.4765969408345689,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 3068,
+   "volume": 0.6,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_arena.mp3",
+   "from": 3083,
+   "volume": 0.3785744066881159,
+   "durationInFrames": 48,
+   "kind": "efecto"
+  }
+ ],
+ "style": "word"
+}

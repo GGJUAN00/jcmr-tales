@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio - Confident, Gentle and Clear", "stability": 0.45, "similarity_boost": 0.8, "style": 0.4, "speed": 1.1},
+  "efrain": {"voice_id": "Yb8JGzcZyW5YYzenhRCm", "_nombre": "El Abuelo Charlie - Wise-sounding, Calm", "stability": 0.5, "similarity_boost": 0.8, "style": 0.35, "speed": 0.95},
+  "tomas": {"voice_id": "la6RPabI2cxKM6nIEr7B", "_nombre": "Leo Timoteo - Storyteller for children", "stability": 0.45, "similarity_boost": 0.8, "style": 0.45, "speed": 1.0},
+  "lina": {"voice_id": "iFhPOZcajR7W3sDL39qJ", "_nombre": "Blackie - Girlish, Cute, and Cheerful", "stability": 0.35, "similarity_boost": 0.8, "style": 0.6, "speed": 1.0}
+ }
+}

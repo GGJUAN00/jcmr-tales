@@ -1,0 +1,490 @@
+{
+  "title": "Las 3 reglas de la casa de mi abuela",
+  "names": [
+    "Tomi"
+  ],
+  "style": "pro",
+  "lines": [
+    {
+      "id": "n01",
+      "speaker": "narrador",
+      "text": "[whispers] Mi abuela tiene tres reglas. Esta noche… rompí las tres.",
+      "at": 0.3
+    },
+    {
+      "id": "n02",
+      "speaker": "narrador",
+      "text": "Regla uno: no abras la puerta del final del pasillo.",
+      "at": 6.15
+    },
+    {
+      "id": "n03",
+      "speaker": "narrador",
+      "text": "Regla dos: si alguien toca tres veces… no es ella.",
+      "at": 10.28
+    },
+    {
+      "id": "n04",
+      "speaker": "narrador",
+      "text": "Regla tres: a las nueve, todos a dormir. Sin excepciones.",
+      "at": 15.13
+    },
+    {
+      "id": "n05",
+      "speaker": "narrador",
+      "text": "La abuela salió por pan, con las llaves colgadas del cuello. Ocho y cincuenta.",
+      "at": 20.22
+    },
+    {
+      "id": "n06",
+      "speaker": "narrador",
+      "text": "[whispers] Y entonces…",
+      "at": 25.55
+    },
+    {
+      "id": "v01",
+      "speaker": "afuera",
+      "text": "[sweetly] Cariño, ábreme… se me olvidaron las llaves.",
+      "at": 29.24
+    },
+    {
+      "id": "n07",
+      "speaker": "narrador",
+      "text": "[nervous] Regla dos. No abrí. La abuela lleva las llaves colgadas del cuello.",
+      "at": 33.63
+    },
+    {
+      "id": "n08",
+      "speaker": "narrador",
+      "text": "Y en ese momento, la puerta del final del pasillo… se abrió sola.",
+      "at": 39.2
+    },
+    {
+      "id": "n09",
+      "speaker": "narrador",
+      "text": "[amazed] Adentro había luz, música… y una fila de pantuflas bailando.",
+      "at": 44.73
+    },
+    {
+      "id": "n10",
+      "speaker": "narrador",
+      "text": "Regla uno, rota. Corrí a esconderme bajo la cama… y ahí había alguien más.",
+      "at": 50.38
+    },
+    {
+      "id": "a01",
+      "speaker": "abuela",
+      "text": "[whispers] ¿Tú tampoco te acuerdas de las reglas?",
+      "at": 57.93
+    },
+    {
+      "id": "n11",
+      "speaker": "narrador",
+      "text": "Era mi abuela. La de verdad. Con el pan.",
+      "at": 60.86
+    },
+    {
+      "id": "a02",
+      "speaker": "abuela",
+      "text": "[whispers] Las reglas no son para que no veas cosas. Son para que ellas no te vean a ti.",
+      "at": 64.43
+    },
+    {
+      "id": "n12",
+      "speaker": "narrador",
+      "text": "Las nueve. Las pantuflas se fueron a dormir, una por una. Menos un par… que se quedó mirándome.",
+      "at": 71.08
+    },
+    {
+      "id": "a03",
+      "speaker": "abuela",
+      "text": "Regla cuatro: nunca te pongas esas.",
+      "at": 79.35
+    },
+    {
+      "id": "n13",
+      "speaker": "narrador",
+      "text": "[whispers] Esta mañana me desperté… con ellas puestas.",
+      "at": 84
+    }
+  ],
+  "duration": 89.03,
+  "sound_words": [
+    "toc"
+  ],
+  "yellow": [
+    "reglas",
+    "regla",
+    "uno",
+    "dos",
+    "tres",
+    "cuatro",
+    "nueve",
+    "llaves",
+    "pantuflas",
+    "abuela"
+  ],
+  "music": {
+    "file": "audio/musica.mp3",
+    "gain": -17,
+    "duck": true,
+    "boost": 4,
+    "duckDb": -8,
+    "sections": [
+      {
+        "name": "Gancho: la linterna",
+        "from": 0,
+        "to": 6,
+        "emocion": "intriga",
+        "extra": [
+          "music box",
+          "whispery"
+        ]
+      },
+      {
+        "name": "Las tres reglas",
+        "from": 6,
+        "to": 20.1,
+        "emocion": "comedia",
+        "extra": [
+          "playful mysterious pizzicato",
+          "ticking clock"
+        ]
+      },
+      {
+        "name": "La abuela sale",
+        "from": 20.1,
+        "to": 25.4,
+        "emocion": "intriga"
+      },
+      {
+        "name": "Toc toc toc",
+        "from": 25.4,
+        "to": 33.4,
+        "emocion": "miedo",
+        "extra": [
+          "kid friendly"
+        ]
+      },
+      {
+        "name": "No abrí",
+        "from": 33.4,
+        "to": 39.1,
+        "emocion": "tension"
+      },
+      {
+        "name": "La puerta se abre sola",
+        "from": 39.1,
+        "to": 44.6,
+        "emocion": "asombro"
+      },
+      {
+        "name": "Pantuflas bailando",
+        "from": 44.6,
+        "to": 50.3,
+        "emocion": "comedia",
+        "extra": [
+          "vintage swing dance",
+          "record player"
+        ]
+      },
+      {
+        "name": "Corre a la cama",
+        "from": 50.3,
+        "to": 57.8,
+        "emocion": "persecucion",
+        "extra": [
+          "kid friendly"
+        ]
+      },
+      {
+        "name": "La abuela de verdad",
+        "from": 57.8,
+        "to": 64.3,
+        "emocion": "comedia"
+      },
+      {
+        "name": "El secreto",
+        "from": 64.3,
+        "to": 71,
+        "emocion": "emotivo",
+        "extra": [
+          "mysterious",
+          "warm"
+        ]
+      },
+      {
+        "name": "Las nueve",
+        "from": 71,
+        "to": 79.2,
+        "emocion": "intriga",
+        "extra": [
+          "music box lullaby"
+        ]
+      },
+      {
+        "name": "Regla cuatro",
+        "from": 79.2,
+        "to": 83.8,
+        "emocion": "tension"
+      },
+      {
+        "name": "Con ellas puestas",
+        "from": 83.8,
+        "to": 89.03,
+        "emocion": "remate"
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "name": "amb_casa_noche",
+      "at": 0,
+      "dur": 39.1,
+      "gain": -18
+    },
+    {
+      "name": "linterna_click",
+      "at": 0.15,
+      "gain": -6
+    },
+    {
+      "name": "clock_tick",
+      "at": 0.4,
+      "dur": 5.5,
+      "gain": -20
+    },
+    {
+      "name": "whoosh_quick",
+      "at": 3,
+      "gain": -14,
+      "lead": true
+    },
+    {
+      "name": "clock_tick",
+      "at": 15.2,
+      "dur": 4.8,
+      "gain": -14
+    },
+    {
+      "name": "llaves_cuello",
+      "at": 20.4,
+      "gain": -8
+    },
+    {
+      "name": "puerta_cierra",
+      "at": 22.4,
+      "gain": -8
+    },
+    {
+      "name": "clock_tick",
+      "at": 22.8,
+      "dur": 2.6,
+      "gain": -14
+    },
+    {
+      "name": "latido",
+      "at": 25.4,
+      "dur": 3.8,
+      "gain": -14
+    },
+    {
+      "name": "toc_toc_toc",
+      "at": 27.1,
+      "gain": -3
+    },
+    {
+      "name": "riser_fear",
+      "at": 28.6,
+      "gain": -16
+    },
+    {
+      "name": "llaves_cuello",
+      "at": 36.1,
+      "gain": -10
+    },
+    {
+      "name": "whoosh_short",
+      "at": 36,
+      "gain": -14,
+      "lead": true
+    },
+    {
+      "name": "puerta_cruje",
+      "at": 41,
+      "gain": -5
+    },
+    {
+      "name": "susto_golpe",
+      "at": 43.4,
+      "gain": -10
+    },
+    {
+      "name": "vinilo_inicio",
+      "at": 44.6,
+      "gain": -10
+    },
+    {
+      "name": "pasitos_pantuflas",
+      "at": 47,
+      "gain": -8
+    },
+    {
+      "name": "pasitos_pantuflas",
+      "at": 49,
+      "dur": 1.3,
+      "gain": -10
+    },
+    {
+      "name": "pasos_correr",
+      "at": 50.3,
+      "dur": 3.4,
+      "gain": -10
+    },
+    {
+      "name": "deslizar_cama",
+      "at": 53.6,
+      "gain": -6
+    },
+    {
+      "name": "linterna_click",
+      "at": 55,
+      "gain": -8
+    },
+    {
+      "name": "susto_golpe",
+      "at": 56.7,
+      "gain": -8
+    },
+    {
+      "name": "crujido_pan",
+      "at": 62.8,
+      "gain": -6
+    },
+    {
+      "name": "pasitos_pantuflas",
+      "at": 66.5,
+      "gain": -14
+    },
+    {
+      "name": "reloj_nueve",
+      "at": 71,
+      "gain": -7
+    },
+    {
+      "name": "pasitos_pantuflas",
+      "at": 73.2,
+      "dur": 3,
+      "gain": -12
+    },
+    {
+      "name": "parpadeo_cartoon",
+      "at": 77.6,
+      "gain": -6
+    },
+    {
+      "name": "latido",
+      "at": 79.2,
+      "dur": 4.4,
+      "gain": -16
+    },
+    {
+      "name": "whoosh_air",
+      "at": 83.8,
+      "gain": -12,
+      "lead": true
+    },
+    {
+      "name": "pajaros_manana",
+      "at": 83.8,
+      "dur": 5.2,
+      "gain": -14
+    },
+    {
+      "name": "parpadeo_cartoon",
+      "at": 87.7,
+      "gain": -4
+    }
+  ],
+  "caption_y": [
+    {
+      "from": 57.8,
+      "to": 60.8,
+      "y": 0.77
+    },
+    {
+      "from": 79.2,
+      "to": 83.8,
+      "y": 0.77
+    }
+  ],
+  "banners": [
+    {
+      "from": 0,
+      "to": 5.8,
+      "text": "MI ABUELA TIENE 3 REGLAS",
+      "sub": "…y esta noche rompí las 3 😳",
+      "tone": "title"
+    },
+    {
+      "from": 6.15,
+      "to": 10.1,
+      "text": "REGLA 1",
+      "sub": "No abras la puerta del final",
+      "tone": "rule"
+    },
+    {
+      "from": 10.28,
+      "to": 15,
+      "text": "REGLA 2",
+      "sub": "Si tocan 3 veces… no es ella",
+      "tone": "rule"
+    },
+    {
+      "from": 15.13,
+      "to": 20.1,
+      "text": "REGLA 3",
+      "sub": "A las 9, todos a dormir",
+      "tone": "rule"
+    },
+    {
+      "from": 27.1,
+      "to": 29.3,
+      "text": "TOC · TOC · TOC",
+      "tone": "info"
+    },
+    {
+      "from": 33.63,
+      "to": 36,
+      "text": "REGLA 2",
+      "sub": "No abrí ✓",
+      "tone": "rule"
+    },
+    {
+      "from": 50.38,
+      "to": 53.7,
+      "text": "REGLA 1 ✕ ROTA",
+      "tone": "broken"
+    },
+    {
+      "from": 71.08,
+      "to": 73,
+      "text": "9:00",
+      "sub": "Regla 3",
+      "tone": "info"
+    },
+    {
+      "from": 79.35,
+      "to": 83.5,
+      "text": "REGLA 4",
+      "sub": "Nunca te pongas esas",
+      "tone": "broken"
+    },
+    {
+      "from": 84,
+      "to": 89.03,
+      "text": "¿QUIÉN TOCABA LA PUERTA? 👀",
+      "tone": "title"
+    }
+  ]
+}

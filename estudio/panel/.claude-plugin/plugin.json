@@ -1,0 +1,6 @@
+{
+  "name": "estudio-isla",
+  "version": "0.1.1",
+  "description": "Panel junto al chat con el progreso en vivo de cada etapa de los videos de Isla Guacamaya, con una mascota trabajando",
+  "types": "./types/index.d.ts"
+}

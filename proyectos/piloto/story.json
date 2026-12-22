@@ -1,0 +1,48 @@
+{
+  "title": "¡Este cofre se mueve SOLO! 😱🔑 | Isla Guacamaya",
+  "duration": 41,
+  "names": ["Tico", "Mora", "Chigüi", "Isla", "Guacamaya"],
+  "caption_y": [
+    { "from": 18.0, "to": 20.0, "y": 0.75 },
+    { "from": 24.0, "to": 26.8, "y": 0.28 },
+    { "from": 35.0, "to": 41.0, "y": 0.4 }
+  ],
+  "lines": [
+    { "id": "n1", "speaker": "narrador", "at": 0.25, "text": "¡Ese cofre... se está moviendo solo!" },
+    { "id": "t1", "speaker": "tico", "at": 3.4, "text": "¡Yo lo abro!" },
+    { "id": "m1", "speaker": "mora", "at": 4.9, "text": "¡Tico, espera!" },
+    { "id": "n2", "speaker": "narrador", "at": 7.3, "text": "Pero el cofre tenía otros planes." },
+    { "id": "n3", "speaker": "narrador", "at": 10.6, "text": "Por el mercado, entre mangos y arepas..." },
+    { "id": "t2", "speaker": "tico", "at": 18.2, "text": "¡Noooo!" },
+    { "id": "n4", "speaker": "narrador", "at": 20.3, "text": "Por suerte... Chigüi nada como nadie." },
+    { "id": "m2", "speaker": "mora", "at": 24.7, "text": "Tranquilo... no te vamos a hacer daño." },
+    { "id": "n5", "speaker": "narrador", "at": 29.4, "text": "No era un cofre embrujado... ¡era un pichón que quería volver a casa!" },
+    { "id": "t3", "speaker": "tico", "at": 35.25, "text": "¡Nuestra primera pluma dorada!" },
+    { "id": "n6", "speaker": "narrador", "at": 37.8, "text": "¿Cuál será la próxima aventura en Isla Guacamaya?" }
+  ],
+  "sfx": [
+    { "name": "pop_b", "at": 0.5, "gain": -2 },
+    { "name": "pop_c", "at": 1.65, "gain": -2 },
+    { "name": "whoosh_quick", "at": 3.0 },
+    { "name": "pop_soft_in", "at": 7.15 },
+    { "name": "whoosh_air", "at": 7.6 },
+    { "name": "transition", "at": 10.0 },
+    { "name": "whoosh_short", "at": 12.2 },
+    { "name": "whoosh_quick", "at": 13.5 },
+    { "name": "pop", "at": 14.0, "gain": -4 },
+    { "name": "pop_soft", "at": 14.3, "gain": -4 },
+    { "name": "whoosh_short", "at": 15.5 },
+    { "name": "riser", "at": 17.0, "lead": true },
+    { "name": "splash", "at": 17.05 },
+    { "name": "drip", "at": 21.2, "gain": -3 },
+    { "name": "drip", "at": 22.4, "gain": -3 },
+    { "name": "hiss", "at": 22.9, "gain": -10, "dur": 0.5 },
+    { "name": "loading_soft", "at": 25.3, "gain": -6 },
+    { "name": "bell_pop", "at": 27.4 },
+    { "name": "whoosh_air", "at": 29.0 },
+    { "name": "riser_burst", "at": 35.0, "lead": true },
+    { "name": "money", "at": 35.1 },
+    { "name": "crowd_cheer", "at": 36.0, "gain": -9, "dur": 3.5 }
+  ],
+  "sfx_wanted": ["golpes de madera (toc-toc)", "pasos en arena", "aleteo de pájaro", "pío de pichón", "bisagra que chirría", "chapoteo suave"]
+}

@@ -1,0 +1,669 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 1260,
+ "framesDir": "isla/don-bruma/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "f0": 9,
+   "f1": 74
+  },
+  {
+   "id": "b1",
+   "speaker": "bruma",
+   "f0": 99,
+   "f1": 205
+  },
+  {
+   "id": "m1",
+   "speaker": "mora",
+   "f0": 212,
+   "f1": 254
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "f0": 381,
+   "f1": 428
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "f0": 435,
+   "f1": 496
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "f0": 522,
+   "f1": 585
+  },
+  {
+   "id": "b2",
+   "speaker": "bruma",
+   "f0": 618,
+   "f1": 709
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "f0": 774,
+   "f1": 863
+  },
+  {
+   "id": "b3",
+   "speaker": "bruma",
+   "f0": 918,
+   "f1": 986
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "f0": 1056,
+   "f1": 1226
+  }
+ ],
+ "captions": [
+  {
+   "w": "el",
+   "f": 9
+  },
+  {
+   "w": "mercado",
+   "f": 16
+  },
+  {
+   "w": "se",
+   "f": 29
+  },
+  {
+   "w": "está",
+   "f": 32
+  },
+  {
+   "w": "volviendo",
+   "f": 39
+  },
+  {
+   "w": "gris",
+   "f": 54
+  },
+  {
+   "w": "je",
+   "f": 99
+  },
+  {
+   "w": "je",
+   "f": 117
+  },
+  {
+   "w": "jeee",
+   "f": 122
+  },
+  {
+   "w": "todos",
+   "f": 134
+  },
+  {
+   "w": "los",
+   "f": 147
+  },
+  {
+   "w": "colores",
+   "f": 153
+  },
+  {
+   "w": "son",
+   "f": 167
+  },
+  {
+   "w": "míos",
+   "f": 175
+  },
+  {
+   "w": "rápido",
+   "f": 212
+  },
+  {
+   "w": "el",
+   "f": 226
+  },
+  {
+   "w": "ventilador",
+   "f": 229
+  },
+  {
+   "w": "nada",
+   "f": 381
+  },
+  {
+   "w": "funcionaba",
+   "f": 394
+  },
+  {
+   "w": "hasta",
+   "f": 435
+  },
+  {
+   "w": "que",
+   "f": 445
+  },
+  {
+   "w": "Tico",
+   "f": 449
+  },
+  {
+   "w": "le",
+   "f": 458
+  },
+  {
+   "w": "lanzó",
+   "f": 461
+  },
+  {
+   "w": "un",
+   "f": 472
+  },
+  {
+   "w": "mango",
+   "f": 476
+  },
+  {
+   "w": "Don",
+   "f": 522
+  },
+  {
+   "w": "Bruma",
+   "f": 529
+  },
+  {
+   "w": "nunca",
+   "f": 539
+  },
+  {
+   "w": "había",
+   "f": 548
+  },
+  {
+   "w": "probado",
+   "f": 556
+  },
+  {
+   "w": "un",
+   "f": 567
+  },
+  {
+   "w": "mango",
+   "f": 570
+  },
+  {
+   "w": "mmm",
+   "f": 618
+  },
+  {
+   "w": "a",
+   "f": 641
+  },
+  {
+   "w": "a",
+   "f": 659
+  },
+  {
+   "w": "achís",
+   "f": 672
+  },
+  {
+   "w": "y",
+   "f": 774
+  },
+  {
+   "w": "como",
+   "f": 779
+  },
+  {
+   "w": "estaba",
+   "f": 785
+  },
+  {
+   "w": "tan",
+   "f": 797
+  },
+  {
+   "w": "contento",
+   "f": 804
+  },
+  {
+   "w": "no",
+   "f": 828
+  },
+  {
+   "w": "vio",
+   "f": 834
+  },
+  {
+   "w": "la",
+   "f": 839
+  },
+  {
+   "w": "cáscara",
+   "f": 842
+  },
+  {
+   "w": "je",
+   "f": 918
+  },
+  {
+   "w": "je",
+   "f": 936
+  },
+  {
+   "w": "jeeeeee",
+   "f": 949
+  },
+  {
+   "w": "volverá",
+   "f": 1056
+  },
+  {
+   "w": "siempre",
+   "f": 1080
+  },
+  {
+   "w": "vuelve",
+   "f": 1094
+  },
+  {
+   "w": "por",
+   "f": 1123
+  },
+  {
+   "w": "eso",
+   "f": 1130
+  },
+  {
+   "w": "en",
+   "f": 1137
+  },
+  {
+   "w": "Isla",
+   "f": 1141
+  },
+  {
+   "w": "Guacamaya",
+   "f": 1150
+  },
+  {
+   "w": "siempre",
+   "f": 1178
+  },
+  {
+   "w": "guardamos",
+   "f": 1190
+  },
+  {
+   "w": "un",
+   "f": 1206
+  },
+  {
+   "w": "mango",
+   "f": 1209
+  }
+ ],
+ "groups": [
+  {
+   "t": "El mercado se está",
+   "f": 9,
+   "end": 39
+  },
+  {
+   "t": "volviendo gris",
+   "f": 39,
+   "end": 86
+  },
+  {
+   "t": "Je",
+   "f": 99,
+   "end": 117,
+   "y": 0.72
+  },
+  {
+   "t": "je",
+   "f": 117,
+   "end": 122,
+   "y": 0.72
+  },
+  {
+   "t": "jeee",
+   "f": 122,
+   "end": 134,
+   "y": 0.72
+  },
+  {
+   "t": "Todos los colores",
+   "f": 134,
+   "end": 167,
+   "y": 0.72
+  },
+  {
+   "t": "son míos",
+   "f": 167,
+   "end": 217,
+   "y": 0.72
+  },
+  {
+   "t": "Rápido",
+   "f": 212,
+   "end": 226
+  },
+  {
+   "t": "el ventilador",
+   "f": 226,
+   "end": 266
+  },
+  {
+   "t": "Nada funcionaba...",
+   "f": 381,
+   "end": 440
+  },
+  {
+   "t": "Hasta que Tico",
+   "f": 435,
+   "end": 458
+  },
+  {
+   "t": "le lanzó un mango",
+   "f": 458,
+   "end": 508
+  },
+  {
+   "t": "Don Bruma nunca",
+   "f": 522,
+   "end": 548,
+   "y": 0.74
+  },
+  {
+   "t": "había probado un mango",
+   "f": 548,
+   "end": 597,
+   "y": 0.74
+  },
+  {
+   "t": "Mmm...",
+   "f": 618,
+   "end": 641,
+   "y": 0.74
+  },
+  {
+   "t": "A... a... ACHÍS",
+   "f": 641,
+   "end": 721,
+   "y": 0.74
+  },
+  {
+   "t": "Y como estaba",
+   "f": 774,
+   "end": 797
+  },
+  {
+   "t": "tan contento...",
+   "f": 797,
+   "end": 828
+  },
+  {
+   "t": "no vio la cáscara",
+   "f": 828,
+   "end": 875
+  },
+  {
+   "t": "Je",
+   "f": 918,
+   "end": 936
+  },
+  {
+   "t": "je...",
+   "f": 936,
+   "end": 949
+  },
+  {
+   "t": "jeeeeee",
+   "f": 949,
+   "end": 998
+  },
+  {
+   "t": "Volverá",
+   "f": 1056,
+   "end": 1080,
+   "y": 0.36
+  },
+  {
+   "t": "Siempre vuelve",
+   "f": 1080,
+   "end": 1123,
+   "y": 0.36
+  },
+  {
+   "t": "Por eso en Isla Guacamaya...",
+   "f": 1123,
+   "end": 1178,
+   "y": 0.36
+  },
+  {
+   "t": "siempre guardamos",
+   "f": 1178,
+   "end": 1206,
+   "y": 0.36
+  },
+  {
+   "t": "un mango",
+   "f": 1206,
+   "end": 1238,
+   "y": 0.36
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/don-bruma/audio/n1.mp3",
+   "from": 9,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/b1.mp3",
+   "from": 99,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/m1.mp3",
+   "from": 212,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/n2.mp3",
+   "from": 381,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/n3.mp3",
+   "from": 435,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/n4.mp3",
+   "from": 522,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/b2.mp3",
+   "from": 618,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/n5.mp3",
+   "from": 774,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/b3.mp3",
+   "from": 918,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/don-bruma/audio/n6.mp3",
+   "from": 1056,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/riser_fear.wav",
+   "from": 0,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 27,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 228,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/loading_anim.wav",
+   "from": 276,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 288,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 312,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 333,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 372,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 456,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 486,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 534,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 558,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 614,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 603,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 672,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 675,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 687,
+   "volume": 0.1739252713092609,
+   "durationInFrames": 90,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/drip.wav",
+   "from": 588,
+   "volume": 0.43688052909835484,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/click.wav",
+   "from": 888,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 894,
+   "volume": 0.55,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 942,
+   "volume": 0.3893701814112759,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/transition.wav",
+   "from": 1050,
+   "volume": 0.34702653946410633,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/money.wav",
+   "from": 1212,
+   "volume": 0.43688052909835484,
+   "kind": "efecto"
+  }
+ ]
+}

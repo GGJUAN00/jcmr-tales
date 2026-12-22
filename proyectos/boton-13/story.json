@@ -1,0 +1,400 @@
+{
+ "title": "El botón trece y medio",
+ "names": [
+  "Coco",
+  "Lina",
+  "Tomás",
+  "Efraín",
+  "Don"
+ ],
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "Me quedaban diez segundos. En una mano tenía el conejo de mi hermana. En la otra, la mano de un niño que llevaba cuarenta años perdido.",
+   "at": 0.4
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "Pero empecemos por el botón.",
+   "at": 10.01
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "En mi edificio, el ascensor tiene un botón que no debería existir. Entre el trece y el catorce dice: trece y medio.",
+   "at": 12.61
+  },
+  {
+   "id": "e01",
+   "speaker": "efrain",
+   "text": "Si lo oprimes, tienes un minuto para salir. Ni un segundo más.",
+   "at": 20.58
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Lo decía sin mirarme. Siempre mirando una foto vieja que tenía en el escritorio.",
+   "at": 26.15
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Yo nunca lo toqué. Hasta que mi hermanita perdió a Coco, su conejo con una oreja rota.",
+   "at": 31.4
+  },
+  {
+   "id": "l01",
+   "speaker": "lina",
+   "text": "[crying] Sin Coco no puedo dormir...",
+   "at": 37.45
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "Buscamos en todas partes. Y esa noche entendí algo: las cosas que se pierden tienen que irse a alguna parte.",
+   "at": 41.18
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "Oprimí el botón. El ascensor no subió. No bajó. Se fue... de lado.",
+   "at": 49.15
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Las puertas se abrieron a un almacén más grande que un estadio. Montañas de medias sin pareja. Ríos de controles remotos. Paraguas, llaves, cartas que nunca llegaron. Y en la pared, un reloj gigante.",
+   "at": 56.32
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Corrí. Cincuenta. Una avalancha de medias me tapó hasta la cabeza. Cuarenta. Trepé una montaña de peluches... y arriba estaba Coco.",
+   "at": 71.17
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Pero no estaba solo. Lo tenía abrazado un niño. Ropa vieja, zapatos de otra época.",
+   "at": 81.62
+  },
+  {
+   "id": "t01",
+   "speaker": "tomas",
+   "text": "¿Es tuyo? Lo estaba cuidando.",
+   "at": 88.47
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "Treinta.",
+   "at": 91.48
+  },
+  {
+   "id": "t02",
+   "speaker": "tomas",
+   "text": "[sad] Me llamo Tomás. Entré un día por una pelota... y me quedé un segundo de más. Mi hermano me esperaba afuera. Debe estar muy enojado.",
+   "at": 92.73
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Veinte. Le pregunté cómo se llamaba su hermano.",
+   "at": 103.42
+  },
+  {
+   "id": "t03",
+   "speaker": "tomas",
+   "text": "[whispers] Efraín.",
+   "at": 107.15
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Diez. Le tendí la mano. Él negó con la cabeza.",
+   "at": 109.72
+  },
+  {
+   "id": "t04",
+   "speaker": "tomas",
+   "text": "[sad] Las cosas perdidas solo salen si alguien de afuera las viene a buscar. Dile que no fue su culpa.",
+   "at": 114.17
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "Tres. Dos. Salté. Las puertas se cerraron rozándome los zapatos.",
+   "at": 121.1
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Esa noche Lina durmió abrazada a Coco. Yo no dormí.",
+   "at": 127.59
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "En la mañana bajé a la portería. Don Efraín miraba su foto: dos niños en un ascensor. Le dije: Tomás dice que no fue su culpa.",
+   "at": 132.12
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "[softly] Nunca había visto llorar a un adulto así. Sin ruido. Como si llevara cuarenta años guardándolo.",
+   "at": 141.53
+  },
+  {
+   "id": "n18",
+   "speaker": "narrador",
+   "text": "Esa noche lo vi entrar al ascensor. Llevaba un cronómetro.",
+   "at": 149.1
+  },
+  {
+   "id": "n19",
+   "speaker": "narrador",
+   "text": "Al día siguiente, en la portería, había dos personas desayunando. Un señor de sesenta años... y un niño con zapatos de otra época.",
+   "at": 153.85
+  },
+  {
+   "id": "e02",
+   "speaker": "efrain",
+   "text": "[warmly] Si lo oprimes, tienes un minuto para salir.",
+   "at": 163.82
+  },
+  {
+   "id": "n20",
+   "speaker": "narrador",
+   "text": "Y esta vez, me guiñó un ojo. Ah, y el botón ya no dice trece y medio. Ahora dice catorce y medio.",
+   "at": 167.83
+  }
+ ],
+ "duration": 177.24,
+ "sfx": [
+  {
+   "at": 0.4,
+   "name": "clock_tick_fuerte",
+   "gain": -6
+  },
+  {
+   "at": 1.4,
+   "name": "clock_tick_fuerte",
+   "gain": -8
+  },
+  {
+   "at": 2.4,
+   "name": "clock_tick_fuerte",
+   "gain": -10
+  },
+  {
+   "at": 9.8,
+   "name": "whoosh_quick",
+   "gain": -6
+  },
+  {
+   "at": 12.45,
+   "name": "transition",
+   "gain": -10
+  },
+  {
+   "at": 18.9,
+   "name": "bell_pop",
+   "gain": -6
+  },
+  {
+   "at": 41.1,
+   "name": "whoosh_short",
+   "gain": -8
+  },
+  {
+   "at": 41.9,
+   "name": "whoosh_short",
+   "gain": -8
+  },
+  {
+   "at": 42.6,
+   "name": "whoosh_short",
+   "gain": -8
+  },
+  {
+   "at": 49.15,
+   "name": "click",
+   "gain": -2
+  },
+  {
+   "at": 49.4,
+   "name": "bell_pop",
+   "gain": -6
+  },
+  {
+   "at": 53.9,
+   "name": "riser_fear",
+   "gain": -12,
+   "lead": true
+  },
+  {
+   "at": 53.9,
+   "name": "whoosh_air",
+   "gain": -4
+  },
+  {
+   "at": 56.25,
+   "name": "transition",
+   "gain": -8
+  },
+  {
+   "at": 69.4,
+   "name": "clock_tick_fuerte",
+   "gain": -2
+  },
+  {
+   "at": 72.2,
+   "name": "clock_tick_fuerte",
+   "gain": -4
+  },
+  {
+   "at": 73.6,
+   "name": "whoosh_air",
+   "gain": -4
+  },
+  {
+   "at": 74,
+   "name": "pop_c",
+   "gain": -8
+  },
+  {
+   "at": 74.3,
+   "name": "pop_b",
+   "gain": -8
+  },
+  {
+   "at": 76.5,
+   "name": "clock_tick_fuerte",
+   "gain": -4
+  },
+  {
+   "at": 77.4,
+   "name": "pop_soft",
+   "gain": -8
+  },
+  {
+   "at": 80.5,
+   "name": "bell_pop",
+   "gain": -4
+  },
+  {
+   "at": 84.3,
+   "name": "pop_soft_in",
+   "gain": -8
+  },
+  {
+   "at": 91.5,
+   "name": "clock_tick_fuerte",
+   "gain": -4
+  },
+  {
+   "at": 103.4,
+   "name": "clock_tick_fuerte",
+   "gain": -4
+  },
+  {
+   "at": 109.7,
+   "name": "clock_tick_fuerte",
+   "gain": -2
+  },
+  {
+   "at": 121.1,
+   "name": "clock_tick_fuerte",
+   "gain": -2
+  },
+  {
+   "at": 122.1,
+   "name": "clock_tick_fuerte",
+   "gain": -2
+  },
+  {
+   "at": 122.9,
+   "name": "whoosh_quick",
+   "gain": -2
+  },
+  {
+   "at": 124.5,
+   "name": "clang_fuerte",
+   "gain": -6
+  },
+  {
+   "at": 125,
+   "name": "whoosh_air",
+   "gain": -10
+  },
+  {
+   "at": 126.8,
+   "name": "transition",
+   "gain": -10
+  },
+  {
+   "at": 150.7,
+   "name": "bell_pop",
+   "gain": -6
+  },
+  {
+   "at": 152.3,
+   "name": "click",
+   "gain": -4
+  },
+  {
+   "at": 153.75,
+   "name": "transition",
+   "gain": -12
+  },
+  {
+   "at": 169.4,
+   "name": "pop_soft",
+   "gain": -4
+  },
+  {
+   "at": 173.9,
+   "name": "riser_burst",
+   "gain": -12,
+   "lead": true
+  },
+  {
+   "at": 173.9,
+   "name": "bell_pop",
+   "gain": -2
+  }
+ ],
+ "music": {
+  "file": "audio/musica_v2_jazz.mp3",
+  "gain": -15
+ },
+ "sound_words": [
+  "clin",
+  "clang"
+ ],
+ "style": "pro",
+ "yellow": [
+  "coco",
+  "tomás",
+  "efraín",
+  "trece",
+  "catorce",
+  "medio",
+  "sesenta",
+  "cincuenta",
+  "cuarenta",
+  "treinta",
+  "veinte",
+  "diez",
+  "tres",
+  "dos",
+  "perdido",
+  "culpa",
+  "botón",
+  "reloj",
+  "cronómetro",
+  "minuto"
+ ]
+}

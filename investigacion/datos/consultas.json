@@ -1,0 +1,234 @@
+[
+ {
+  "nicho": "pueblo_es",
+  "q": "en este pueblo",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "mundo_es",
+  "q": "en este mundo historia animada",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "town_en",
+  "q": "in this town everyone animation",
+  "lang": "en",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "world_en",
+  "q": "in this world everyone animated story",
+  "lang": "en",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "roblox_es",
+  "q": "historia de roblox",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "roblox_en",
+  "q": "roblox story animation",
+  "lang": "en",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "escuela_es",
+  "q": "historia animada escuela",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "crush_es",
+  "q": "mi crush historia animada",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "hermano_es",
+  "q": "mi hermano historia animada graciosa",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "mama_es",
+  "q": "mi mamá animación graciosa",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "terror_es",
+  "q": "historia de terror animada corta",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "reglas_en",
+  "q": "rules story roblox horror animation",
+  "lang": "en",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "brainrot_es",
+  "q": "brainrot historia animada",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "fruta_es",
+  "q": "frutas novela historia ia",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "gato_es",
+  "q": "gatito historia animada triste",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "pov_es",
+  "q": "pov animación 3d",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "sims3d_en",
+  "q": "3d animation funny short",
+  "lang": "en",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "animcom_es",
+  "q": "animación graciosa",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "storytime_es",
+  "q": "storytime animado",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "quepasaria_es",
+  "q": "qué pasaría si animación",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "navidad_es",
+  "q": "navidad animación graciosa",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "rico_es",
+  "q": "niño pobre niño rico historia animada",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "parte_es",
+  "q": "parte 1 historia roblox",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "minecraft_es",
+  "q": "minecraft animación historia",
+  "lang": "es",
+  "dias": 30,
+  "order": "viewCount"
+ },
+ {
+  "nicho": "pueblo_es",
+  "q": "en este pueblo",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "roblox_es",
+  "q": "historia de roblox",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "escuela_es",
+  "q": "historia animada escuela",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "terror_es",
+  "q": "historia de terror animada corta",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "brainrot_es",
+  "q": "brainrot historia animada",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "animcom_es",
+  "q": "animación graciosa",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "town_en",
+  "q": "in this town everyone animation",
+  "lang": "en",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ },
+ {
+  "nicho": "pov_es",
+  "q": "pov animación 3d",
+  "lang": "es",
+  "dias": 14,
+  "order": "date",
+  "hasta": 5
+ }
+]

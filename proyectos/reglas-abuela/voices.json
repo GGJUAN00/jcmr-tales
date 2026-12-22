@@ -1,0 +1,8 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio (narrador del canal, Tomi contando su noche)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.5, "speed": 1.08},
+  "abuela": {"voice_id": "aYQAm4rWuigkeuRA5i92", "_nombre": "Grandma Aurora (la abuela, cálida y cómplice)", "stability": 0.5, "similarity_boost": 0.8, "style": 0.45, "speed": 0.98},
+  "afuera": {"voice_id": "aYQAm4rWuigkeuRA5i92", "_nombre": "Grandma Aurora, demasiado dulce (la voz de afuera: igualita a la abuela)", "stability": 0.3, "similarity_boost": 0.85, "style": 0.75, "speed": 0.9}
+ }
+}

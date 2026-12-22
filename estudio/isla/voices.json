@@ -1,0 +1,56 @@
+{
+  "_nota": "Pon aquí el voice_id de cada voz de tu biblioteca de ElevenLabs (node isla/voice.mjs --list-voices las muestra). La clave NO va aquí: va en la variable de entorno ELEVENLABS_API_KEY.",
+  "model": "eleven_multilingual_v2",
+  "voices": {
+    "narrador": {
+      "voice_id": "dlGxemPxFMTY7iXagmOj",
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.5,
+      "speed": 1,
+      "_nombre": "Fernando Martínez - Rapid, Persuasive"
+    },
+    "tico": {
+      "voice_id": "18GZPpJvaVG53Nt3H52N",
+      "stability": 0.3,
+      "similarity_boost": 0.8,
+      "style": 0.65,
+      "speed": 1.06,
+      "_nombre": "SAM ADAM - Voz Amigable y Enérgica"
+    },
+    "mora": {
+      "voice_id": "JYyJjNPfmNJdaby8LdZs",
+      "stability": 0.38,
+      "similarity_boost": 0.8,
+      "style": 0.55,
+      "speed": 1,
+      "_nombre": "Marlene - Melodic, Pleasant and Bright"
+    },
+    "bruma": {
+      "voice_id": "CE9m1PQE2E76CKUkNL7C",
+      "_nombre": "Jack - Deep Voice",
+      "stability": 0.3,
+      "similarity_boost": 0.8,
+      "style": 0.7,
+      "speed": 1
+    }
+  },
+  "standin": {
+    "narrador": {
+      "rate": 1,
+      "pitch": "+0%"
+    },
+    "tico": {
+      "rate": 2,
+      "pitch": "+25%"
+    },
+    "mora": {
+      "rate": 1,
+      "pitch": "+12%"
+    },
+    "bruma": {
+      "rate": 0,
+      "pitch": "-25%"
+    }
+  }
+}

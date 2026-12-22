@@ -1,0 +1,23 @@
+[
+ {"name": "timbre_escuela", "text": "loud electric school bell ringing, end of recess", "dur": 3},
+ {"name": "estornudo_dragon", "text": "cute small cartoon dragon sneeze with a puff of smoke", "dur": 1.5},
+ {"name": "mordisco", "text": "cartoon chomp bite, crunchy gulp", "dur": 1},
+ {"name": "desinflar", "text": "cartoon deflating sound, air escaping, something shrinking with a descending whistle", "dur": 1.5},
+ {"name": "latido", "text": "slow deep heartbeat, tense suspense", "dur": 6},
+ {"name": "pisada_gigante", "text": "giant creature footstep, heavy thud, ground shaking rumble", "dur": 2},
+ {"name": "gemido_dragon", "text": "big friendly dragon sad low whimper", "dur": 2.5},
+ {"name": "campanita_puerta", "text": "magical shop door bell chime, mysterious sparkle", "dur": 2},
+ {"name": "caja_abre", "text": "small gift box lid pops open with a magical sparkle", "dur": 1.5},
+ {"name": "aleteo", "text": "tiny wings flapping quickly, cartoon", "dur": 1.5},
+ {"name": "llavero_cae", "text": "tiny keychain falls into a hand, small metallic jingle", "dur": 1},
+ {"name": "pasos_correr", "text": "child running footsteps on concrete schoolyard", "dur": 3},
+ {"name": "pasos_caminar", "text": "child walking footsteps on a city sidewalk", "dur": 3},
+ {"name": "gritos_ninos", "text": "group of kids screaming and running away in a schoolyard, cartoon panic", "dur": 3},
+ {"name": "salto_banca", "text": "kid jumps onto a wooden bench, light thump", "dur": 1},
+ {"name": "amb_salon", "text": "classroom ambience, children chatting quietly, pencils, chairs", "dur": 15},
+ {"name": "amb_patio", "text": "school playground ambience, children playing and laughing in the distance, birds", "dur": 15},
+ {"name": "amb_callejon", "text": "quiet city alley at dusk, light wind, distant traffic, buzzing neon sign", "dur": 15},
+ {"name": "amb_tienda", "text": "mysterious magic shop interior, soft magical hum, bubbling jars, ticking old clock", "dur": 15},
+ {"name": "amb_casa_noche", "text": "quiet home at night, crickets outside, soft clock ticking", "dur": 15},
+ {"name": "amb_calle", "text": "city street afternoon ambience, distant cars, birds", "dur": 10}
+]

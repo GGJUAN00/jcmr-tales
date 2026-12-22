@@ -1,0 +1,338 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "whimsical",
+  "playful"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "Gancho: el gigante",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 6400,
+   "lines": []
+  },
+  {
+   "section_name": "Eso creía",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 3600,
+   "lines": []
+  },
+  {
+   "section_name": "Colegio nuevo",
+   "positive_local_styles": [
+    "sad",
+    "tender",
+    "solo piano",
+    "soft cello",
+    "minor key",
+    "sparse",
+    "gentle",
+    "melancholic",
+    "slow, 60-70 bpm"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "fast",
+    "happy",
+    "loud"
+   ],
+   "duration_ms": 6300,
+   "lines": []
+  },
+  {
+   "section_name": "La tienda de las 3:33",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 13500,
+   "lines": []
+  },
+  {
+   "section_name": "Chispa",
+   "positive_local_styles": [
+    "wonder",
+    "magical",
+    "awe",
+    "shimmering celesta",
+    "harp glissando",
+    "sweeping strings",
+    "major key",
+    "bright",
+    "medium, 90 bpm"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "scary"
+   ],
+   "duration_ms": 4800,
+   "lines": []
+  },
+  {
+   "section_name": "El bolso",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 7900,
+   "lines": []
+  },
+  {
+   "section_name": "Las mentiras",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "pop sound accents"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 22700,
+   "lines": []
+  },
+  {
+   "section_name": "El patio grita",
+   "positive_local_styles": [
+    "urgent",
+    "chase",
+    "driving percussion",
+    "fast string ostinato",
+    "brass stabs",
+    "adventurous",
+    "energetic",
+    "fast, 140 bpm"
+   ],
+   "negative_local_styles": [
+    "slow",
+    "calm",
+    "sad"
+   ],
+   "duration_ms": 5700,
+   "lines": []
+  },
+  {
+   "section_name": "Lo vi bien",
+   "positive_local_styles": [
+    "scary",
+    "suspenseful",
+    "low drone",
+    "dissonant high strings",
+    "tritone",
+    "heartbeat pulse",
+    "sparse",
+    "creepy music box",
+    "slow, irregular pulse",
+    "reveal"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "major key",
+    "cheerful",
+    "melodic"
+   ],
+   "duration_ms": 11700,
+   "lines": []
+  },
+  {
+   "section_name": "Leo",
+   "positive_local_styles": [
+    "sad",
+    "tender",
+    "solo piano",
+    "soft cello",
+    "minor key",
+    "sparse",
+    "gentle",
+    "melancholic",
+    "slow, 60-70 bpm"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "fast",
+    "happy",
+    "loud"
+   ],
+   "duration_ms": 9800,
+   "lines": []
+  },
+  {
+   "section_name": "Tres minutos",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 8500,
+   "lines": []
+  },
+  {
+   "section_name": "La verdad",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 18000,
+   "lines": []
+  },
+  {
+   "section_name": "El dragón cae",
+   "positive_local_styles": [
+    "epic",
+    "climax",
+    "full orchestra swell",
+    "big drums",
+    "dramatic hit",
+    "ends abruptly",
+    "fast, building to a hit"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "quiet"
+   ],
+   "duration_ms": 5600,
+   "lines": []
+  },
+  {
+   "section_name": "Recreo",
+   "positive_local_styles": [
+    "happy",
+    "warm",
+    "uplifting",
+    "major key",
+    "acoustic guitar",
+    "light percussion",
+    "glockenspiel",
+    "joyful",
+    "medium, 110 bpm"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "minor key"
+   ],
+   "duration_ms": 4100,
+   "lines": []
+  },
+  {
+   "section_name": "Mamá",
+   "positive_local_styles": [
+    "calm",
+    "peaceful",
+    "soft pads",
+    "gentle piano",
+    "warm",
+    "ambient",
+    "slow, 75 bpm"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "tense",
+    "loud"
+   ],
+   "duration_ms": 10500,
+   "lines": []
+  },
+  {
+   "section_name": "El bolso se movió",
+   "positive_local_styles": [
+    "playful mysterious sting",
+    "celesta",
+    "pizzicato",
+    "ends on a clear final note",
+    "short sting"
+   ],
+   "negative_local_styles": [
+    "long fade"
+   ],
+   "duration_ms": 7210,
+   "lines": []
+  }
+ ]
+}

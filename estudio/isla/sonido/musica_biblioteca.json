@@ -1,0 +1,346 @@
+{
+ "tramos": [
+  {
+   "id": "dragon-mentiras#1",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 0,
+   "hasta": 6.4,
+   "dur": 6.4,
+   "emocion": "tension",
+   "nombre": "Gancho: el gigante",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#2",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 6.4,
+   "hasta": 10,
+   "dur": 3.6,
+   "emocion": "comedia",
+   "nombre": "Eso creía",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#3",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 10,
+   "hasta": 16.3,
+   "dur": 6.3,
+   "emocion": "triste",
+   "nombre": "Colegio nuevo",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#4",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 16.3,
+   "hasta": 29.8,
+   "dur": 13.5,
+   "emocion": "intriga",
+   "nombre": "La tienda de las 3:33",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#5",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 29.8,
+   "hasta": 34.6,
+   "dur": 4.8,
+   "emocion": "asombro",
+   "nombre": "Chispa",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#6",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 34.6,
+   "hasta": 42.5,
+   "dur": 7.9,
+   "emocion": "intriga",
+   "nombre": "El bolso",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#7",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 42.5,
+   "hasta": 65.2,
+   "dur": 22.7,
+   "emocion": "comedia",
+   "nombre": "Las mentiras",
+   "extra": [
+    "pop sound accents",
+    "cartoon"
+   ]
+  },
+  {
+   "id": "dragon-mentiras#8",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 65.2,
+   "hasta": 70.9,
+   "dur": 5.7,
+   "emocion": "persecucion",
+   "nombre": "El patio grita",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#9",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 70.9,
+   "hasta": 82.6,
+   "dur": 11.7,
+   "emocion": "miedo",
+   "nombre": "Lo vi bien",
+   "extra": [
+    "reveal"
+   ]
+  },
+  {
+   "id": "dragon-mentiras#10",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 82.6,
+   "hasta": 92.4,
+   "dur": 9.8,
+   "emocion": "triste",
+   "nombre": "Leo",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#11",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 92.4,
+   "hasta": 100.9,
+   "dur": 8.5,
+   "emocion": "tension",
+   "nombre": "Tres minutos",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#12",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 100.9,
+   "hasta": 118.9,
+   "dur": 18,
+   "emocion": "emotivo",
+   "nombre": "La verdad",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#13",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 118.9,
+   "hasta": 124.5,
+   "dur": 5.6,
+   "emocion": "climax",
+   "nombre": "El dragón cae",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#14",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 124.5,
+   "hasta": 128.6,
+   "dur": 4.1,
+   "emocion": "alegria",
+   "nombre": "Recreo",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#15",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 128.6,
+   "hasta": 139.1,
+   "dur": 10.5,
+   "emocion": "calma",
+   "nombre": "Mamá",
+   "extra": []
+  },
+  {
+   "id": "dragon-mentiras#16",
+   "proyecto": "dragon-mentiras",
+   "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+   "desde": 139.1,
+   "hasta": 146.31,
+   "dur": 7.21,
+   "emocion": "remate",
+   "nombre": "El bolso se movió",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#1",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 0,
+   "hasta": 6,
+   "dur": 6,
+   "emocion": "intriga",
+   "nombre": "Gancho: la linterna",
+   "extra": [
+    "music box",
+    "whispery"
+   ]
+  },
+  {
+   "id": "reglas-abuela#2",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 6,
+   "hasta": 20.1,
+   "dur": 14.1,
+   "emocion": "comedia",
+   "nombre": "Las tres reglas",
+   "extra": [
+    "playful mysterious pizzicato",
+    "ticking clock"
+   ]
+  },
+  {
+   "id": "reglas-abuela#3",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 20.1,
+   "hasta": 25.4,
+   "dur": 5.3,
+   "emocion": "intriga",
+   "nombre": "La abuela sale",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#4",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 25.4,
+   "hasta": 33.4,
+   "dur": 8,
+   "emocion": "miedo",
+   "nombre": "Toc toc toc",
+   "extra": [
+    "kid friendly"
+   ]
+  },
+  {
+   "id": "reglas-abuela#5",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 33.4,
+   "hasta": 39.1,
+   "dur": 5.7,
+   "emocion": "tension",
+   "nombre": "No abrí",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#6",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 39.1,
+   "hasta": 44.6,
+   "dur": 5.5,
+   "emocion": "asombro",
+   "nombre": "La puerta se abre sola",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#7",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 44.6,
+   "hasta": 50.3,
+   "dur": 5.7,
+   "emocion": "comedia",
+   "nombre": "Pantuflas bailando",
+   "extra": [
+    "vintage swing dance",
+    "record player"
+   ]
+  },
+  {
+   "id": "reglas-abuela#8",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 50.3,
+   "hasta": 57.8,
+   "dur": 7.5,
+   "emocion": "persecucion",
+   "nombre": "Corre a la cama",
+   "extra": [
+    "kid friendly"
+   ]
+  },
+  {
+   "id": "reglas-abuela#9",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 57.8,
+   "hasta": 64.3,
+   "dur": 6.5,
+   "emocion": "comedia",
+   "nombre": "La abuela de verdad",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#10",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 64.3,
+   "hasta": 71,
+   "dur": 6.7,
+   "emocion": "emotivo",
+   "nombre": "El secreto",
+   "extra": [
+    "mysterious",
+    "warm"
+   ]
+  },
+  {
+   "id": "reglas-abuela#11",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 71,
+   "hasta": 79.2,
+   "dur": 8.2,
+   "emocion": "intriga",
+   "nombre": "Las nueve",
+   "extra": [
+    "music box lullaby"
+   ]
+  },
+  {
+   "id": "reglas-abuela#12",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 79.2,
+   "hasta": 83.8,
+   "dur": 4.6,
+   "emocion": "tension",
+   "nombre": "Regla cuatro",
+   "extra": []
+  },
+  {
+   "id": "reglas-abuela#13",
+   "proyecto": "reglas-abuela",
+   "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+   "desde": 83.8,
+   "hasta": 89.03,
+   "dur": 5.23,
+   "emocion": "remate",
+   "nombre": "Con ellas puestas",
+   "extra": []
+  }
+ ]
+}

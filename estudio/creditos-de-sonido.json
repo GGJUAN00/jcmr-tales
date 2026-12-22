@@ -1,0 +1,690 @@
+{
+ "pop": {
+  "title": "cartoon poppyup appearances -0003.aiff",
+  "creator": "martian",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/martian/sounds/19286",
+  "source": "freesound",
+  "query": "pop cartoon",
+  "kind": "oneshot",
+  "seconds": 0.5,
+  "check": "event stands 108 dB above the quiet parts, at 0.40 s"
+ },
+ "drip": {
+  "title": "Water_drop_9.wav",
+  "creator": "deleted_user_2104797",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/deleted_user_2104797/sounds/166325",
+  "source": "freesound",
+  "query": "water drip single",
+  "kind": "oneshot",
+  "seconds": 0.47,
+  "check": "event stands 78 dB above the quiet parts, at 0.22 s"
+ },
+ "thunder": {
+  "title": "Thunder Clap",
+  "creator": "DaniloSFX",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/DaniloSFX/sounds/672776",
+  "source": "freesound",
+  "query": "thunder clap",
+  "kind": "oneshot",
+  "seconds": 4,
+  "check": "event stands 47 dB above the quiet parts, at 0.15 s"
+ },
+ "splash": {
+  "title": "Water splash, emptying a bucket 1",
+  "creator": "wormer2",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/wormer2/sounds/415668",
+  "source": "freesound",
+  "query": "water splash bucket",
+  "kind": "oneshot",
+  "seconds": 2,
+  "check": "event stands 57 dB above the quiet parts, at 0.55 s"
+ },
+ "rain_light": {
+  "title": "Light rain falling at night in Hawaii",
+  "creator": "Sassaby",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/Sassaby/sounds/400178",
+  "source": "freesound",
+  "query": "light rain",
+  "kind": "loop",
+  "seconds": 30,
+  "check": "loudness spread 1.2 dB"
+ },
+ "rain_heavy": {
+  "title": "Heavy rain_clear recording",
+  "creator": "dersinnsspace",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/dersinnsspace/sounds/435221",
+  "source": "freesound",
+  "query": "heavy rain downpour",
+  "kind": "loop",
+  "seconds": 30,
+  "check": "loudness spread 0.7 dB"
+ },
+ "fire": {
+  "title": "fire crackles",
+  "creator": "florianreichelt",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/florianreichelt/sounds/563766",
+  "source": "freesound",
+  "query": "fire crackling",
+  "kind": "loop",
+  "seconds": 30,
+  "check": "loudness spread 1.7 dB"
+ },
+ "crowd_panic": {
+  "title": "Crowd Screaming",
+  "creator": "DigestContent",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/DigestContent/sounds/459101",
+  "source": "freesound",
+  "query": "crowd panic screaming",
+  "kind": "loop",
+  "seconds": 11.73,
+  "check": "loudness spread 1.1 dB"
+ },
+ "crowd_cheer": {
+  "title": "Short Crowd Cheer 2.flac",
+  "creator": "qubodup",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/qubodup/sounds/182572",
+  "source": "freesound",
+  "query": "crowd cheering",
+  "kind": "loop",
+  "seconds": 5.13,
+  "check": "loudness spread 1.9 dB"
+ },
+ "hiss": {
+  "title": "Steam.wav",
+  "creator": "SukritSen",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/SukritSen/sounds/398077",
+  "source": "freesound",
+  "query": "steam hiss",
+  "kind": "oneshot",
+  "seconds": 3,
+  "check": "event stands 48 dB above the quiet parts, at 0.53 s"
+ },
+ "whoosh_air": {
+  "title": "clip 1 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.97,
+  "what": "whoosh (the click at the end removed)",
+  "where": "camera whips and fast moves"
+ },
+ "bell_pop": {
+  "title": "clip 2 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.86,
+  "what": "pop in / pop out with a bell-like ring",
+  "where": "something popping in or out of the picture"
+ },
+ "loading_soft": {
+  "title": "clip 3 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 1.03,
+  "what": "soft loading sound",
+  "where": "when something is loading, filling or getting ready"
+ },
+ "pop_soft_in": {
+  "title": "clip 4 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.17,
+  "what": "soft pop-in",
+  "where": "a gentle appearance; a good default pop"
+ },
+ "camera_shutter": {
+  "title": "clip 5 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.64,
+  "what": "camera shutter",
+  "where": "a snapshot, a freeze, a reveal held like a photo"
+ },
+ "riser": {
+  "title": "clip 6 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 1.84,
+  "what": "riser",
+  "where": "building up to a cut or a reveal"
+ },
+ "riser_fear": {
+  "title": "clip 7 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 7.15,
+  "what": "fear riser (long)",
+  "where": "dread building: the threat approaches, before the disaster"
+ },
+ "whoosh_quick": {
+  "title": "clip 8 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.23,
+  "what": "soft quick whoosh",
+  "where": "small fast moves: a gesture, a quick pan, an object passing"
+ },
+ "clock_tick": {
+  "title": "clip 10 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 2.98,
+  "what": "ticking clock",
+  "where": "time passing, waiting, a countdown"
+ },
+ "pop_soft": {
+  "title": "clip 11 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.12,
+  "what": "soft pop",
+  "where": "small appearances and face changes"
+ },
+ "loading_anim": {
+  "title": "clip 12 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 3.81,
+  "what": "soft loading for animation",
+  "where": "under something being built, drawn or assembled on screen"
+ },
+ "money": {
+  "title": "clip 17 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.83,
+  "what": "money sound",
+  "where": "money, prices, treasure, a reward"
+ },
+ "pop_b": {
+  "title": "clip 18 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.76,
+  "what": "pop",
+  "where": "appearances; alternate with the other pops"
+ },
+ "click": {
+  "title": "clip 19 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.19,
+  "what": "click",
+  "where": "a switch, a decision, a small precise action"
+ },
+ "whoosh_short": {
+  "title": "clip 20 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.15,
+  "what": "whoosh",
+  "where": "camera whips and fast cuts; alternate with whoosh_air"
+ },
+ "riser_burst": {
+  "title": "clip 23 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 2.31,
+  "what": "soft riser that starts slow and then bursts",
+  "where": "a build that ends in an impact or a big reveal"
+ },
+ "pop_c": {
+  "title": "clip 25 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.23,
+  "what": "pop",
+  "where": "appearances; alternate with the other pops"
+ },
+ "transition": {
+  "title": "clip 31 of pack_1103",
+  "creator": "supplied by the user",
+  "licence": "the user's own sound pack",
+  "kind": "oneshot",
+  "seconds": 0.77,
+  "what": "transition sound",
+  "where": "transitions and cuts to a new place or time"
+ },
+ "timbre_escuela": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "loud electric school bell ringing, end of recess"
+ },
+ "estornudo_dragon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cute small cartoon dragon sneeze with a puff of smoke"
+ },
+ "mordisco": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon chomp bite, crunchy gulp"
+ },
+ "desinflar": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon deflating sound, air escaping, something shrinking with a descending whistle"
+ },
+ "latido": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "slow deep heartbeat, tense suspense"
+ },
+ "pisada_gigante": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "giant creature footstep, heavy thud, ground shaking rumble"
+ },
+ "gemido_dragon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "big friendly dragon sad low whimper"
+ },
+ "campanita_puerta": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "magical shop door bell chime, mysterious sparkle"
+ },
+ "caja_abre": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small gift box lid pops open with a magical sparkle"
+ },
+ "aleteo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "tiny wings flapping quickly, cartoon"
+ },
+ "llavero_cae": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "tiny keychain falls into a hand, small metallic jingle"
+ },
+ "pasos_correr": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "child running footsteps on concrete schoolyard"
+ },
+ "pasos_caminar": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "child walking footsteps on a city sidewalk"
+ },
+ "gritos_ninos": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "group of kids screaming and running away in a schoolyard, cartoon panic"
+ },
+ "salto_banca": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "kid jumps onto a wooden bench, light thump"
+ },
+ "amb_salon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "classroom ambience, children chatting quietly, pencils, chairs"
+ },
+ "amb_patio": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "school playground ambience, children playing and laughing in the distance, birds"
+ },
+ "amb_callejon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "quiet city alley at dusk, light wind, distant traffic, buzzing neon sign"
+ },
+ "amb_tienda": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "mysterious magic shop interior, soft magical hum, bubbling jars, ticking old clock"
+ },
+ "amb_casa_noche": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "quiet home at night, crickets outside, soft clock ticking"
+ },
+ "amb_calle": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "city street afternoon ambience, distant cars, birds"
+ },
+ "toc_toc_toc": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "three slow deliberate knocks on a wooden front door at night, eerie silence between knocks"
+ },
+ "puerta_cruje": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "old wooden door creaking slowly open by itself, long eerie creak"
+ },
+ "puerta_cierra": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "front door closing gently with a soft latch click"
+ },
+ "llaves_cuello": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "bunch of brass keys jingling on a necklace"
+ },
+ "pasitos_pantuflas": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "many tiny soft fluffy slippers hopping on a wooden floor, cute cartoon pitter patter"
+ },
+ "deslizar_cama": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "kid sliding quickly under a bed on a wooden floor, fabric rustle"
+ },
+ "reloj_nueve": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "old grandfather clock chiming the hour, deep warm bell strikes"
+ },
+ "crujido_pan": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "crunchy fresh bread loaf crust squeezed, crackle"
+ },
+ "pajaros_manana": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "gentle morning birds chirping outside a bedroom window, calm"
+ },
+ "linterna_click": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small plastic flashlight switch click on"
+ },
+ "vinilo_inicio": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "vintage record player needle drop, soft vinyl crackle starting"
+ },
+ "parpadeo_cartoon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cute cartoon eye blink sound, tiny squeak"
+ },
+ "susto_golpe": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "short cartoon suspense hit, soft orchestral stab for a jump scare, kid friendly"
+ },
+ "rebobinar": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon tape rewind effect, fast reverse whoosh with rising pitch and a quick VHS warble, ends with a soft click"
+ },
+ "amb_feria": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "lively outdoor amusement park ambience at sunset, distant happy crowd, carousel organ music far away, children laughing"
+ },
+ "noria_cruje": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "large metal ferris wheel grinding to a halt, heavy metal creak and groan"
+ },
+ "metal_suelta": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "metal bolt snapping loudly then a swinging gondola creaking and dropping"
+ },
+ "zumbido_oidos": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "high pitched ear ringing tinnitus tone slowly rising, dizzy"
+ },
+ "auto_levanta": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon superhero lifting a small car, metal groan, tires squeak, playful effort"
+ },
+ "atrapar": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "superhero catches a falling child mid air, soft heavy whump impact with a heroic swoosh"
+ },
+ "vaso_cae": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "plastic cup of juice tipping over on a kitchen table, glug and liquid splash"
+ },
+ "control_cae": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "tv remote control falling and being caught in a hand, plastic clack"
+ },
+ "motor_bus": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "city bus engine starting and pulling away slowly from a bus stop, diesel rumble rising, air brakes release hiss"
+ },
+ "ladrido": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small friendly dog barks twice, curious and playful"
+ },
+ "papel_nota": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "picking up and unfolding a small paper note, crisp paper rustle"
+ },
+ "amb_estacion": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small town bus station at sunset ambience, distant chatter, birds, a bus idling far away"
+ },
+ "coin_cling": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "single bright gold coin cling, cartoon cash register ding, short and crisp"
+ },
+ "sello": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "heavy rubber stamp slamming on paper on a wooden bank counter, one thump"
+ },
+ "lluvia_monedas": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "hundreds of gold coins raining and pouring onto the ground, jingling cascade, cartoon jackpot"
+ },
+ "inflar_cara": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon cheeks puffing up like a balloon, comedic rubbery inflating squeak"
+ },
+ "frasco_pop": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "big glass jar lid pops open with a cork pop and magical whoosh of air"
+ },
+ "banco_revienta": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "metal bank vault door bursting open from pressure, creak, bang, then coins spilling"
+ },
+ "amb_banco": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "quiet old bank lobby ambience, soft clock ticking, faint paper shuffling, hushed murmurs"
+ },
+ "amb_plaza": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small town square outdoor ambience with a waiting crowd murmuring, light wind, birds"
+ },
+ "redoble": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "snare drum roll building suspense, ending with a cymbal crash"
+ },
+ "pato_cuac": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "rubber duck squeak quacks twice, comedic"
+ },
+ "risas_pueblo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "whole crowd of people bursting into happy laughter together outdoors, joyful"
+ },
+ "resbalon_boing": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon slip on a banana peel, whoosh then a boing and soft thud"
+ },
+ "estornudo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "woman sneezes loudly, achoo, followed by a party confetti popper burst"
+ },
+ "ronquidos": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "group of elderly people snoring loudly and comically at the same time, outdoors"
+ },
+ "zoom_rayo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "super fast cartoon speed zoom whoosh like a lightning bolt passing by, with a zap"
+ },
+ "campanadas_tres": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "town clock tower bell striking three times, clear and resonant"
+ },
+ "bebe_risa": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "baby giggling happily, short"
+ },
+ "megafono": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "megaphone switching on with a short feedback squeal"
+ },
+ "baston_toc": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "wooden walking cane tapping on stone pavement three times"
+ },
+ "medalla_brillo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "shiny gold medal sparkle chime, triumphant ding"
+ },
+ "gateo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "baby crawling slowly on a soft floor, gentle pats and cloth rustle"
+ },
+ "pesas_caen": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "heavy gym dumbbells dropping on the floor with a clunk and a comedic groan"
+ },
+ "pistoletazo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "race starting whistle blast, sharp and short"
+ },
+ "papel_crujido": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "big sheet of paper rustling and crinkling as it hops quickly, comedic"
+ },
+ "clip_mordida": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "metal paper clips snapping together like chomping teeth, cartoon bite, two quick chomps"
+ },
+ "casillero_golpe": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "metal school locker door slamming shut hard, echo in a hallway"
+ },
+ "olfateo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon creature sniffing curiously three times"
+ },
+ "suspiro_papel": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "long sad comedic sigh with soft paper flutter, cartoon"
+ },
+ "cremallera": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "backpack zipper opening fast followed by a soft thud of someone falling out"
+ },
+ "papel_doblar": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "paper being folded quickly several times, crisp creases, magical sparkle at the end"
+ },
+ "avion_vuelo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "paper airplane whooshing past and flying away, light airy swoosh"
+ },
+ "lapiz_escribir": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "pencil scribbling very fast on paper, frantic writing"
+ },
+ "bonk_metal": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon bonk of something hitting a metal locker door, funny"
+ },
+ "tela_correr": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small knitted fabric creature running fast with tiny pattering cartoon footsteps on a wooden floor"
+ },
+ "papel_regalo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "unwrapping a christmas present, wrapping paper tearing and tissue paper rustling"
+ },
+ "perro_bufido": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small dog huffing unimpressed, short skeptical snort"
+ },
+ "consola_encender": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "retro handheld video game console power on chime, short cheerful 8-bit jingle"
+ },
+ "abrazo_calido": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "warm magical whoosh with soft sparkling chimes, cozy and heartwarming"
+ },
+ "nieve_pasos": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "footsteps crunching in fresh snow, walking"
+ },
+ "estampida_pequena": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "stampede of many tiny cartoon feet scampering across snow with squeaks, comedic"
+ },
+ "ojos_pop": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon eyes popping open with a springy boing"
+ },
+ "tombola_gira": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "lottery drum spinning with paper slips tumbling inside, then stops with a click"
+ },
+ "papel_vuela": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small paper slip fluttering through the air toward the listener, light whoosh"
+ },
+ "chimenea_atorado": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "someone stuck in a brick chimney, muffled grunts and kicking feet on bricks, comedic"
+ },
+ "hollin_caida": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "falling down a chimney with a soft thump and a puff of soot dust, cartoon"
+ },
+ "trineo_nieve": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "wooden sled sliding fast over snow with jingling sleigh bells"
+ },
+ "campanadas_medianoche": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "town clock tower bell chiming at midnight, festive, with distant cheers"
+ },
+ "gorro_cae": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "floppy fabric hat flopping down over someone's face, soft comedic flump"
+ },
+ "silbido_abuela": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "grandma whistling a short sharp two-note whistle to call a dog"
+ },
+ "nariz_ding": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon light bulb switching on with a bright comedic ding and a tiny electric buzz"
+ },
+ "barra_sube": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon video game meter filling up quickly with rising electronic beeps, ending in a tense high beep"
+ },
+ "despegue_cartoon": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon character launching straight up into the sky like a rocket, comedic whoosh with a boing and fading whistle"
+ },
+ "fuegos_artificiales": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "festive fireworks bursting in the night sky, several pops and crackles, distant and joyful"
+ },
+ "telefono_timbre": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "a modern smartphone ringing with a short bright marimba style ringtone, original melody, close, dry"
+ },
+ "corbata_vuela": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon fabric necktie whipping through the air then snapping tight with a pop, short, comedic"
+ },
+ "helice_gorra": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "small toy propeller hat spinning, light plastic whirr, playful, short"
+ },
+ "microondas_beep": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "microwave oven button beeps three times, kitchen, close"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio (narrador del canal, Nico contando su historia)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.55, "speed": 1.08},
+  "pili": {"voice_id": "iFhPOZcajR7W3sDL39qJ", "_nombre": "Blackie (Pili, 6 años, imparable)", "stability": 0.35, "similarity_boost": 0.8, "style": 0.7, "speed": 1.08},
+  "sombra": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio susurrando (la sombra de Nico)", "stability": 0.4, "similarity_boost": 0.8, "style": 0.6, "speed": 0.95}
+ }
+}

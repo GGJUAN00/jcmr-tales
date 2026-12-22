@@ -1,0 +1,30 @@
+# Investigación
+
+La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las demás guías explican de dónde salió.
+
+## Guías
+- [JCMR Tales · Cuentas y primera publicación](guias/cuentas-y-publicacion.md)
+- [Diagnóstico: por qué los videos no pasan de ~2000 vistas (2026-12-21)](guias/diagnostico-2000-vistas.md)
+- [Fórmula vigente (desde el 21-dic-2026, noche)](guias/formula-vigente.md)
+- [Guía: canal de aventuras infantiles en Roblox (desde Colombia)](guias/inicio-del-canal.md)
+- [Investigación de viralidad 2: el nicho con más opciones y los factores que lo hacen crecer (20-dic-2026)](guias/investigacion-viralidad-2.md)
+- [Investigación: duración, nichos y viralidad (diciembre 2026)](guias/investigacion-viralidad.md)
+- [Manual del estudio JCMR Tales](guias/manual-del-estudio.md)
+- [Retención: que vean el video entero](guias/retencion.md)
+
+## Informes
+- [JC necesita historias más rápidas y claras](informes/Nichos%20virales%20de%20Shorts%20animados.md)
+
+## Notas y datos
+- [algoritmo_shorts.md](datos/algoritmo_shorts.md)
+- [canales_nuevos.json](datos/canales_nuevos.json)
+- [consultas.json](datos/consultas.json)
+- [datos_youtube.md](datos/datos_youtube.md)
+- [grandes.json](datos/grandes.json)
+- [grandes2.json](datos/grandes2.json)
+- [guion_animacion_herramientas.md](datos/guion_animacion_herramientas.md)
+- [mercado.json](datos/mercado.json)
+- [tendencias_nichos.md](datos/tendencias_nichos.md)
+- [top_es.json](datos/top_es.json)
+
+> Los números son mediciones hechas en la fecha que indica cada documento. Son correlaciones: orientan, no garantizan vistas.
