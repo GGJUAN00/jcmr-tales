@@ -59,7 +59,7 @@ for ($a = 1; $a -le $Frames; $a += $Chunk) {
     P cmd "blender -b --gpu-backend opengl $name.blend -P render_blend.py -- --frames $s-$b --samples $Samples"
     $log = "$logDir/render_$s-$b.log"
     $p = Start-Process -FilePath $blender -PassThru -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError "$log.err" `
-      -ArgumentList (@('-b', '--gpu-backend', 'opengl', $blend, '-P', 'isla/blender/render_blend.py', '--', '--out', $out, '--frames', "$s-$b", '--samples', "$Samples", '--persist') + $(if ($Full) { @('--full') } else { @() }))
+      -ArgumentList (@('-b', '--gpu-backend', 'opengl', $blend, '-P', 'isla/blender/render_blend.py', '--', '--out', $out, '--frames', "$s-$b", '--samples', "$Samples", '--persist', '--ligero') + $(if ($Full) { @('--full') } else { @() }))
     $last = Count-Frames; $lastT = Get-Date; $stalled = $false
     while (-not $p.HasExited) {
       Start-Sleep -Seconds 15
@@ -85,6 +85,8 @@ P stage render done "$n fotogramas HD (1080x1920)"
 # 3) montaje final con tiempo límite y reintento
 P stage montaje running 'voz + música + efectos + subtítulos → MP4'
 node "isla/$Timeline.mjs" $Project
+$pub = node isla/tools/publico.mjs $Project   # solo los archivos de este video: antes Remotion copiaba 7 GB
+if (-not $pub) { $pub = 'public' }
 $mp4 = "out/$name.mp4"
 $ok = $false
 for ($try = 1; $try -le 2 -and -not $ok; $try++) {
@@ -92,7 +94,7 @@ for ($try = 1; $try -le 2 -and -not $ok; $try++) {
   P cmd "npx remotion render src/index.ts Isla $mp4 (intento $try)"
   $log = "$logDir/montaje_$try.log"
   $p = Start-Process -FilePath "cmd.exe" -PassThru -WindowStyle Hidden -RedirectStandardOutput $log -RedirectStandardError "$log.err" `
-    -ArgumentList @('/c', 'npx', 'remotion', 'render', 'src/index.ts', 'Isla', $mp4, "--props=$Project/timeline.json", '--crf=18', '--codec=h264',
+    -ArgumentList @('/c', 'npx', 'remotion', 'render', 'src/index.ts', 'Isla', $mp4, "--props=$Project/timeline.json", "--public-dir=$pub", '--crf=18', '--codec=h264',
                     '--pixel-format=yuv420p', '--audio-codec=aac', '--concurrency=4', "--browser-executable=`"$edge`"")
   $deadline = (Get-Date).AddMinutes($MontageMin)
   while (-not $p.WaitForExit(5000)) {

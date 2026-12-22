@@ -1,5 +1,11 @@
 # Bitácora
 
+## 21 de diciembre de 2026 · Render más rápido, misma imagen
+
+- Medido qué consume cada fotograma y probadas once formas de acelerarlo, comparando la imagen píxel a píxel. Detalle en `render-rapido.md`.
+- Aplicado: quitar del cálculo los objetos aparcados fuera de escena (un 6 % menos por fotograma) y montar con solo los archivos del video (la preparación baja de unos 110 a unos 17 segundos).
+- Descartado por cambiar la imagen o no ahorrar: ocultar escenarios vecinos, Vulkan, dos Blender a la vez, menos muestras, menos rayos de sombra.
+
 ## 21 de diciembre de 2026
 - **Retención:** investigación con estudios de datos reales y nueve reglas obligatorias ([guía](investigacion/guias/retencion.md)).
 - **Idioma:** se midieron 59 canales pequeños. Español típico: 4.747 vistas por video; inglés: 2.631. Seguimos en español, con título en inglés y pista de audio en inglés aparte.
