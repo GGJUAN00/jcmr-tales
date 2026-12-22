@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {"voice_id": "htFfPSZGJwjBv1CL0aMD", "_nombre": "Antonio (JC narrando, humor seco)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.55, "speed": 1.08},
+  "rosa": {"voice_id": "aYQAm4rWuigkeuRA5i92", "_nombre": "Grandma Aurora (Doña Rosa, 91 años, dulce y veloz)", "stability": 0.45, "similarity_boost": 0.8, "style": 0.6, "speed": 1.05},
+  "vale": {"voice_id": "iFhPOZcajR7W3sDL39qJ", "_nombre": "Blackie (Vale, rápida y burlona)", "stability": 0.35, "similarity_boost": 0.8, "style": 0.7, "speed": 1.08},
+  "locutor": {"voice_id": "la6RPabI2cxKM6nIEr7B", "_nombre": "Leo Timoteo (el locutor de la carrera)", "stability": 0.4, "similarity_boost": 0.8, "style": 0.65, "speed": 1.08}
+ }
+}

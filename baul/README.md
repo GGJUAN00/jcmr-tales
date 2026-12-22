@@ -4,6 +4,7 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| En este mundo, los ABUELOS son los más rápidos… y yo tengo 12 👵⚡ | 22 dic 2026 | 99 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-abuelos) | [Ver](https://youtu.be/GrUgMkp1_tw) |
 | Mi superpoder es rebobinar 3 segundos… y lo usé 41 veces ⏪😱 | 21 dic 2026 | 115 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-rebobinar) | [Ver](https://youtu.be/94Ghi9JCNC4) |
 | Mi SOMBRA se fue de vacaciones… y me dejó una nota 😳🏖️ | 21 dic 2026 | 101 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sombra) | [Ver](https://youtu.be/oz-Uca5_qEA) |
 | Mi abuela tiene 3 reglas… y esta noche rompí las 3 😳👵 | 20 dic 2026 | 130 MB | 23 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-reglas-abuela) | [Ver](https://youtu.be/nujg1WSmZ0Q) |
@@ -14,7 +15,6 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- En este mundo, los ABUELOS son los más rápidos… y yo tengo 12 👵⚡ — 22 dic 2026
 - En este mundo, REÍRSE cuesta dinero… y yo debo mil 💰😂 — 22 dic 2026
 - En este pueblo, SANTA sale por sorteo… y me tocó a mí 🎅😳 — 23 dic 2026
 - Si pones CARA FEA a tu regalo… se ESCAPA 🎁😳 — 23 dic 2026

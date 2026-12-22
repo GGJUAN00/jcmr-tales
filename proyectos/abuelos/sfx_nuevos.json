@@ -1,0 +1,12 @@
+[
+ {"name": "ronquidos", "text": "group of elderly people snoring loudly and comically at the same time, outdoors", "dur": 4},
+ {"name": "zoom_rayo", "text": "super fast cartoon speed zoom whoosh like a lightning bolt passing by, with a zap", "dur": 1.2},
+ {"name": "campanadas_tres", "text": "town clock tower bell striking three times, clear and resonant", "dur": 5},
+ {"name": "bebe_risa", "text": "baby giggling happily, short", "dur": 2},
+ {"name": "megafono", "text": "megaphone switching on with a short feedback squeal", "dur": 1.2},
+ {"name": "baston_toc", "text": "wooden walking cane tapping on stone pavement three times", "dur": 1.5},
+ {"name": "medalla_brillo", "text": "shiny gold medal sparkle chime, triumphant ding", "dur": 1.5},
+ {"name": "gateo", "text": "baby crawling slowly on a soft floor, gentle pats and cloth rustle", "dur": 3},
+ {"name": "pesas_caen", "text": "heavy gym dumbbells dropping on the floor with a clunk and a comedic groan", "dur": 1.5},
+ {"name": "pistoletazo", "text": "race starting whistle blast, sharp and short", "dur": 1}
+]

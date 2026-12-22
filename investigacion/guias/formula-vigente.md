@@ -1,6 +1,8 @@
 # Fórmula vigente (desde el 21-dic-2026, noche)
 Manda sobre las demás guías cuando se contradigan. Evidencia: `reports/Nichos virales de Shorts animados.md` y `research_notes/Nichos virales de Shorts animados/datos_youtube.md`. Son correlaciones: se comprueba con los números del canal.
 
+> **22-dic-2026:** el formato principal a prueba es el **sketch familiar** de 13–40 s: ver [sketch-familiar.md](sketch-familiar.md). Lo de abajo vale para las historias largas, que ahora parten de un conflicto familiar real antes que de una regla inventada.
+
 1. **JC es el protagonista** de la mayoría de los videos: `import isla_jc as JC; jc = JC.make_jc(loc, yaw)`; `props=False` en interiores estrechos o sentado. No usar `isla_rbx2.make_jc` (modelo viejo) en proyectos nuevos. Referencias: `isla/personajes/jc/`.
 2. **Tema:** regla imposible sobre familia, escuela, quien te gusta, comida o miedo a que te descubran. Un deseo humano claro antes del segundo 10.
 3. **Título:** advertencia de 3–5 palabras en mayúsculas o frase que ya cuenta el enredo (probar tres de cada una). «En este pueblo» rinde bien pero está lleno de copias: preferir lugar propio («En mi casa…», «En mi escuela…»). Buscar el título en YouTube antes de producir. Probar #roblox solo si el usuario lo aprueba (#historiasroblox no).

@@ -12,6 +12,7 @@ La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las d
 - [Manual del estudio JCMR Tales](guias/manual-del-estudio.md)
 - [Render más rápido sin perder calidad](guias/render-rapido.md)
 - [Retención: que vean el video entero](guias/retencion.md)
+- [Sketch familiar (desde el 22-dic-2026): formato principal a prueba](guias/sketch-familiar.md)
 
 ## Informes
 - [JC necesita historias más rápidas y claras](informes/Nichos%20virales%20de%20Shorts%20animados.md)

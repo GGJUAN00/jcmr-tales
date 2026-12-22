@@ -1,0 +1,723 @@
+{
+ "title": "En este mundo, los abuelos son los más rápidos",
+ "names": [
+  "JC",
+  "Vale",
+  "Doña Rosa"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "[sarcastic] En este mundo, mientras más viejo eres, más rápido corres. [sighs] Tengo doce.",
+   "at": 0.05
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "Los bebés gatean en cámara lenta. Y los abuelos… son relámpagos.",
+   "at": 6.5
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "Doña Rosa tiene noventa y un años. Gana la Gran Carrera todos los años.",
+   "at": 11.83
+  },
+  {
+   "id": "r01",
+   "speaker": "rosa",
+   "text": "[sweetly] ¿Otra vez vas a correr, pequeño?",
+   "at": 16.92
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Esta vez sí. Entrené con pesas. [strained] No sirvió.",
+   "at": 19.53
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Intenté envejecer rápido: bastón, lentes… y me quejé del clima todo el día.",
+   "at": 23.82
+  },
+  {
+   "id": "v01",
+   "speaker": "vale",
+   "text": "[laughing] ¡Pareces un abuelo de mentira!",
+   "at": 29.87
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "[curious] Y en la plaza había un cartel que nadie leía.",
+   "at": 33.28
+  },
+  {
+   "id": "l01",
+   "speaker": "locutor",
+   "text": "[excited] ¡Gran Carrera! ¡Tres, dos, uno!",
+   "at": 36.53
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "[tense] Doña Rosa me sacó una vuelta entera… en tres segundos.",
+   "at": 40.18
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Ahí lo entendí: no tenía que correr más rápido. [mischievously] Tenía que correr… más lento.",
+   "at": 45.01
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Caminé. Me amarré los cordones. Saludé a mi tía. La carrera duró… y duró.",
+   "at": 51.38
+  },
+  {
+   "id": "l02",
+   "speaker": "locutor",
+   "text": "[confused] Son… las tres en punto.",
+   "at": 57.67
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "[whispers] Y todos los abuelos se durmieron. A medio paso.",
+   "at": 60.87
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "[excited] Crucé la meta caminando… al lado de un bebé. [laughs] Empate.",
+   "at": 65.04
+  },
+  {
+   "id": "v02",
+   "speaker": "vale",
+   "text": "[excited] ¡Comparten la medalla!",
+   "at": 70.13
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Doña Rosa despertó, me miró… y me guiñó un ojo. [softly] Ella lo sabía.",
+   "at": 72.1
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "[sarcastic] Ahora entreno siestas. Y el bebé… sigue gateando hacia acá.",
+   "at": 78.07
+  }
+ ],
+ "sound_words": [],
+ "yellow": [
+  "viejo",
+  "rápido",
+  "relámpagos",
+  "noventa",
+  "Rosa",
+  "lento",
+  "siesta",
+  "tres",
+  "durmieron",
+  "bebé",
+  "medalla",
+  "Empate",
+  "cartel",
+  "guiñó",
+  "lentes",
+  "bastón",
+  "doce"
+ ],
+ "caption_y": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 6.3,
+   "text": "EN ESTE MUNDO: MÁS VIEJO = MÁS RÁPIDO",
+   "sub": "…y yo tengo 12 😩",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "from": 6.4,
+   "to": 11.6,
+   "text": "BEBÉS 🐢",
+   "sub": "abuelos ⚡",
+   "tone": "rule"
+  },
+  {
+   "from": 11.7,
+   "to": 16.8,
+   "text": "DOÑA ROSA · 91 AÑOS",
+   "sub": "campeona de todos los años 🏆",
+   "tone": "info"
+  },
+  {
+   "from": 19.4,
+   "to": 23.6,
+   "text": "PLAN 1: PESAS",
+   "sub": "✕ no sirvió",
+   "tone": "broken"
+  },
+  {
+   "from": 23.7,
+   "to": 30.3,
+   "text": "PLAN 2: ENVEJECER",
+   "sub": "bastón · lentes · quejarse del clima",
+   "tone": "rule"
+  },
+  {
+   "from": 33.2,
+   "to": 36.3,
+   "text": "¿QUÉ DICE EL CARTEL? 👀",
+   "tone": "info"
+  },
+  {
+   "from": 36.4,
+   "to": 40.1,
+   "text": "LA GRAN CARRERA 🏁",
+   "tone": "title"
+  },
+  {
+   "from": 41.8,
+   "to": 44.7,
+   "text": "1 VUELTA EN 3 SEGUNDOS ⚡",
+   "tone": "broken"
+  },
+  {
+   "from": 47.8,
+   "to": 50.8,
+   "text": "PLAN 3: CORRER MÁS LENTO 🐌",
+   "tone": "rule"
+  },
+  {
+   "from": 55,
+   "to": 57.6,
+   "text": "2:59 ⏳",
+   "sub": "casi…",
+   "tone": "broken"
+  },
+  {
+   "from": 57.7,
+   "to": 60.7,
+   "text": "3:00 · SIESTA OBLIGATORIA",
+   "sub": "mayores de 80 😴",
+   "tone": "rule"
+  },
+  {
+   "from": 64.9,
+   "to": 69.8,
+   "text": "LA META 🏁",
+   "sub": "yo… y un bebé",
+   "tone": "info"
+  },
+  {
+   "from": 69.9,
+   "to": 71.8,
+   "text": "EMPATE 🥇🥇",
+   "tone": "rule"
+  },
+  {
+   "from": 74.9,
+   "to": 77.9,
+   "text": "ELLA LO SABÍA 😉",
+   "tone": "info"
+  },
+  {
+   "from": 80,
+   "to": 83.5,
+   "text": "¿A QUÉ EDAD SERÍAS TÚ EL MÁS RÁPIDO? ⚡",
+   "tone": "title"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "zoom_rayo",
+   "at": 0.05,
+   "gain": -6
+  },
+  {
+   "name": "amb_plaza",
+   "at": 0,
+   "gain": -26,
+   "dur": 19.4
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 0.2,
+   "gain": -22
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 0.85,
+   "gain": -12
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 1.9,
+   "gain": -8
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 2.6,
+   "gain": -10
+  },
+  {
+   "name": "coin_cling",
+   "at": 0.1,
+   "gain": -16
+  },
+  {
+   "name": "pop_soft",
+   "at": 5.2,
+   "gain": -12
+  },
+  {
+   "name": "gateo",
+   "at": 6.5,
+   "gain": -14,
+   "dur": 2.4
+  },
+  {
+   "name": "bebe_risa",
+   "at": 7.6,
+   "gain": -16
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 9.2,
+   "gain": -6
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 10.5,
+   "gain": -8
+  },
+  {
+   "name": "pop_b",
+   "at": 11,
+   "gain": -12
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 12.9,
+   "gain": -10
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 14.4,
+   "gain": -18
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 15,
+   "gain": -12
+  },
+  {
+   "name": "pop_soft",
+   "at": 17.4,
+   "gain": -12
+  },
+  {
+   "name": "amb_calle",
+   "at": 19.4,
+   "gain": -25,
+   "dur": 13.8
+  },
+  {
+   "name": "clang",
+   "at": 20.8,
+   "gain": -14
+  },
+  {
+   "name": "pesas_caen",
+   "at": 22.4,
+   "gain": -6
+  },
+  {
+   "name": "baston_toc",
+   "at": 25.6,
+   "gain": -8
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 26.6,
+   "gain": -10
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 24,
+   "gain": -22,
+   "dur": 2.4
+  },
+  {
+   "name": "bell_pop",
+   "at": 28.3,
+   "gain": -12
+  },
+  {
+   "name": "risas_ninos",
+   "at": 30.6,
+   "gain": -22
+  },
+  {
+   "name": "pop_c",
+   "at": 30.8,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_short",
+   "at": 33.15,
+   "gain": -12
+  },
+  {
+   "name": "amb_plaza",
+   "at": 33.2,
+   "gain": -25,
+   "dur": 50.3
+  },
+  {
+   "name": "riser",
+   "at": 33.5,
+   "gain": -20
+  },
+  {
+   "name": "bell_pop",
+   "at": 34.6,
+   "gain": -10
+  },
+  {
+   "name": "megafono",
+   "at": 36.4,
+   "gain": -10
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 37,
+   "gain": -18
+  },
+  {
+   "name": "clock_tick",
+   "at": 38,
+   "gain": -14,
+   "dur": 1.7
+  },
+  {
+   "name": "pistoletazo",
+   "at": 39.7,
+   "gain": -6
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 40.2,
+   "gain": -4
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 42.4,
+   "gain": -6
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 43.4,
+   "gain": -18
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 45.4,
+   "gain": -8
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 48.3,
+   "gain": -10
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 49.4,
+   "gain": -12
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 51,
+   "gain": -18,
+   "dur": 2
+  },
+  {
+   "name": "pop_soft",
+   "at": 53,
+   "gain": -12
+  },
+  {
+   "name": "bell_pop",
+   "at": 54,
+   "gain": -12
+  },
+  {
+   "name": "clock_tick_fuerte",
+   "at": 55,
+   "gain": -12,
+   "dur": 2.7
+  },
+  {
+   "name": "campanadas_tres",
+   "at": 57.8,
+   "gain": -8
+  },
+  {
+   "name": "ronquidos",
+   "at": 61,
+   "gain": -10
+  },
+  {
+   "name": "ronquidos",
+   "at": 63.4,
+   "gain": -14
+  },
+  {
+   "name": "gateo",
+   "at": 65,
+   "gain": -14,
+   "dur": 3
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 65,
+   "gain": -20,
+   "dur": 2.8
+  },
+  {
+   "name": "riser",
+   "at": 67,
+   "gain": -18
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 69,
+   "gain": -12
+  },
+  {
+   "name": "bebe_risa",
+   "at": 69.3,
+   "gain": -12
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 70.6,
+   "gain": -8
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 75.5,
+   "gain": -6
+  },
+  {
+   "name": "pop_soft",
+   "at": 77,
+   "gain": -14
+  },
+  {
+   "name": "ronquidos",
+   "at": 78.5,
+   "gain": -20
+  },
+  {
+   "name": "gateo",
+   "at": 80,
+   "gain": -12,
+   "dur": 3.5
+  },
+  {
+   "name": "bebe_risa",
+   "at": 82.6,
+   "gain": -14
+  }
+ ],
+ "fx": [],
+ "duration": 83.5,
+ "music": {
+  "gain": -17,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -8,
+  "sections": [
+   {
+    "name": "Gancho: la ley",
+    "from": 0,
+    "to": 11.7,
+    "emocion": "comedia"
+   },
+   {
+    "name": "Doña Rosa",
+    "from": 11.7,
+    "to": 19.4,
+    "emocion": "aventura"
+   },
+   {
+    "name": "Entrenamiento",
+    "from": 19.4,
+    "to": 33.2,
+    "emocion": "comedia"
+   },
+   {
+    "name": "El cartel",
+    "from": 33.2,
+    "to": 36.4,
+    "emocion": "intriga"
+   },
+   {
+    "name": "La carrera",
+    "from": 36.4,
+    "to": 44.8,
+    "emocion": "persecucion"
+   },
+   {
+    "name": "Silencio: la idea",
+    "from": 44.8,
+    "to": 45.3,
+    "emocion": "silencio"
+   },
+   {
+    "name": "Más lento",
+    "from": 45.3,
+    "to": 57.7,
+    "emocion": "comedia"
+   },
+   {
+    "name": "Las tres",
+    "from": 57.7,
+    "to": 64.9,
+    "emocion": "calma"
+   },
+   {
+    "name": "La meta",
+    "from": 64.9,
+    "to": 72,
+    "emocion": "alegria"
+   },
+   {
+    "name": "El guiño",
+    "from": 72,
+    "to": 78,
+    "emocion": "emotivo"
+   },
+   {
+    "name": "Remate",
+    "from": 78,
+    "to": 83.5,
+    "emocion": "remate"
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Gancho: la ley",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 11.7,
+    "src": 6
+   },
+   {
+    "seccion": "Doña Rosa",
+    "emocion": "aventura",
+    "tramo": "reglas-abuela#8",
+    "exacta": false,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 11.7,
+    "dur": 7.7,
+    "src": 50.1
+   },
+   {
+    "seccion": "Entrenamiento",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 19.4,
+    "dur": 13.8,
+    "src": 42.5
+   },
+   {
+    "seccion": "El cartel",
+    "emocion": "intriga",
+    "tramo": "reglas-abuela#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 33.2,
+    "dur": 3.2,
+    "src": 20.1
+   },
+   {
+    "seccion": "La carrera",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 36.4,
+    "dur": 8.4,
+    "src": 62.5
+   },
+   {
+    "seccion": "Más lento",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 45.3,
+    "dur": 12.4,
+    "src": 51.9
+   },
+   {
+    "seccion": "Las tres",
+    "emocion": "calma",
+    "tramo": "dragon-mentiras#15",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 57.7,
+    "dur": 7.2,
+    "src": 128.6
+   },
+   {
+    "seccion": "La meta",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 64.9,
+    "dur": 7.1,
+    "src": 121.5
+   },
+   {
+    "seccion": "El guiño",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 72,
+    "dur": 6,
+    "src": 64.3
+   },
+   {
+    "seccion": "Remate",
+    "emocion": "remate",
+    "tramo": "dragon-mentiras#16",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 78,
+    "dur": 5.5,
+    "src": 139.1
+   }
+  ]
+ }
+}

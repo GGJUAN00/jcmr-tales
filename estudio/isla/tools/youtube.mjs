@@ -311,7 +311,7 @@ async function canales(ids, outFile) {
       do {
         const p = await (await api("https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=UU" + c.slice(2) + (tok ? "&pageToken=" + tok : ""))).json();
         const v = await (await api("https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails&id=" + p.items.map((i) => i.contentDetails.videoId).join(","))).json();
-        for (const i of v.items) { const m = /T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(i.contentDetails.duration.split("T")[1] ?? "") ?? []; vids.push({ id: i.id, t: i.snippet.title, f: i.snippet.publishedAt, s: (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0), v: +(i.statistics.viewCount ?? 0), l: +(i.statistics.likeCount ?? 0), k: +(i.statistics.commentCount ?? 0) }); }
+        for (const i of v.items) { const m = /T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(i.contentDetails.duration.split("T")[1] ?? "") ?? []; vids.push({ id: i.id, t: i.snippet.title, f: i.snippet.publishedAt, s: (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0), v: +(i.statistics.viewCount ?? 0), l: +(i.statistics.likeCount ?? 0), k: +(i.statistics.commentCount ?? 0), cat: i.snippet.categoryId, tags: (i.snippet.tags ?? []).slice(0, 15), d: (i.snippet.description ?? "").slice(0, 300), lang: i.snippet.defaultAudioLanguage ?? "" }); }
         tok = p.nextPageToken;
       } while (tok && vids.length < 200);
     } catch (e) { return { c, error: e.message.slice(0, 80) }; }

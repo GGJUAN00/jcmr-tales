@@ -31,12 +31,14 @@ def cargar_voz(proj, fps=30):
             p = os.path.join(proj, "audio", l["id"] + ".json")
             if not os.path.exists(p):
                 continue
-            le, pa = [], []
+            le, pa, ini = [], [], None          # f0 del timeline ya es donde empieza la primera palabra dicha
             for w in json.load(open(p, encoding="utf-8")).get("words", []):
                 t = re.sub(r"\[.*?\]", "", w["w"]).lower()
                 t = re.sub(r"[^a-záéíóúüñ]", "", t)
                 if not t or w["end"] <= w["start"]:
                     continue
+                ini = w["start"] if ini is None else ini
+                w = dict(w, start=w["start"] - ini, end=w["end"] - ini)
                 pa.append(l["f0"] + 1 + w["start"] * fps)
                 for i, c in enumerate(t):
                     le.append((l["f0"] + 1 + (w["start"] + (w["end"] - w["start"]) * i / len(t)) * fps, c))
@@ -52,7 +54,9 @@ MOUTH = {  # ancho, comisura (sube +), abertura, grosor arriba, grosor abajo, on
     "talk": (0.122, 0.016, 0.056, 0.018, 0.025, 0), "o": (0.068, 0.0, 0.062, 0.019, 0.024, 0),
     "flat": (0.124, 0.010, 0.0, 0.019, 0.026, 0), "frown": (0.112, -0.034, 0.0, 0.019, 0.027, 0),
     "wavy": (0.118, -0.012, 0.010, 0.017, 0.022, 0.004), "shout": (0.146, 0.038, 0.098, 0.016, 0.022, 0),
-    "hum": (0.082, 0.004, 0.0, 0.022, 0.028, 0)}
+    "hum": (0.082, 0.004, 0.0, 0.022, 0.028, 0),
+    "grito": (0.185, 0.026, 0.168, 0.016, 0.022, 0), "susto": (0.128, -0.030, 0.150, 0.016, 0.022, 0.003)}          # boca enorme de caricatura: gritos y sustos
+FACES.EXPR.update(grito=("angry", "grito"), panico=("wide", "susto"))
 
 
 def boca(name, parent, front, MZ, k=1.0, grosor=1.0, labio=("#8f4a30", "#a35539", "#bd6e52", "#9c5238"), claro="#e86a72"):
@@ -100,7 +104,9 @@ def boca(name, parent, front, MZ, k=1.0, grosor=1.0, labio=("#8f4a30", "#a35539"
             x, zu = x * 0.55, zl + (0.016 * k + g * 0.30) * np.clip(1 - t * t, 0, 1) ** 0.5
         off = {"i": 0.003, "d": 0.0075, "t": 0.0095}[kind] * k
         if op0 <= 0.02 or (kind == "d" and MOUTH[nm][0] < 0.09):
-            off = -0.05 * k
+            off = -0.018 * k
+        if nm in ("grito", "susto"):
+            off = {"i": 0.013, "d": 0.019, "t": 0.022}[kind] * k
         off = off * (1 - t ** 4) - 0.012 * k * t ** 8
         P = np.zeros((4, 25, 3))
         for j, q in enumerate(np.linspace(0, 1, 4)):
@@ -332,7 +338,7 @@ class Track(FACES.FaceTrack):
     def __init__(self, eyes, brows, mouth, cheeks=(), escala=1.0):
         super().__init__(None, None)
         self.eyes, self.brows, self.mouth_o, self.cheeks, self.k = eyes, brows, mouth, list(cheeks), escala
-        self.cortes, self.miradas = set(), []
+        self.cortes, self.miradas, self.gritos = set(), [], []      # gritos: (f0, f1, fuerza 0-1) al hablar a gritos
         self.b0 = [tuple(g.location) for _, g in brows]
 
     def corte(self, f):
@@ -387,6 +393,12 @@ class Track(FACES.FaceTrack):
                 for q in range(9):
                     if 0 <= i + q < N:
                         acento[i + q] = max(acento[i + q], fu * math.sin(math.pi * (q + 1) / 10))
+        for f0, f1, k, nm in self.gritos:
+            for i in range(max(0, f0 - 3), min(N, f1)):
+                ab = min(1.0, vis["talk"][i] + 1.3 * vis["shout"][i] + 0.8 * vis["o"][i] + 0.8 * vis["grin"][i])
+                for g in gestos_:
+                    vis[g][i] *= 1 - k
+                vis[nm][i] = k * max(ab, 0.6)
         boca_ = {}
         for g in gestos_:
             if g == "flat":
@@ -443,6 +455,12 @@ class Track(FACES.FaceTrack):
         sk = self.mouth_o.data.shape_keys
         for g, v in boca_.items():
             _escribe(sk, f'key_blocks["{g}"].value', None, np.clip(v, 0, 1.0), 4e-3)
+        abre = np.clip(boca_["grito"] + boca_["susto"], 0, 1)          # la barbita se recoge cuando la boca enorme llega al mentón
+        if abre.max() > 0.05:
+            for o in self.mouth_o.parent.children:
+                if "_barbit" in o.name:
+                    o.location = (0, 0, 0)
+                    _escribe(o, "location", 1, 0.09 * np.clip(abre * 2.2, 0, 1), 2e-3)
         ch = _resorte(np.clip(cachete, 0, 1), self.cortes, 0.8, 0.85)
         for o in self.cheeks:
             _escribe(o.data.shape_keys, 'key_blocks["cachete"].value', None, ch, 4e-3)
