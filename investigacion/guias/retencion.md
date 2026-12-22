@@ -5,9 +5,9 @@ Investigado el 21-dic-2026. Orden de fuerza de la prueba: **[DATOS]** estudio co
 ## Qué se sabe
 | Hallazgo | Fuente |
 |---|---|
-| Quien pasa de los 5 segundos suele quedarse: la relación entre «siguió después de 5 s» y «cuánto vio en total» es de 0,926 sobre 1, en 90.000 videos de 10 a 60 s | [DATOS] [SnapUGC, 2024](https://arxiv.org/html/2410.00289v1) |
-| La decisión se toma **con los ojos**: añadir lo que se dice en el video no mejoró la predicción; añadir lo que se ve sí. Los autores lo explican porque al inicio apenas se oyen unas palabras | [DATOS] mismo estudio |
-| Cerca del 70 % de las vistas termina antes del 20 % del video (muestra pequeña: 100 Shorts de 4 a 81 s). Animales y naturaleza retuvieron más; drama y guerra, menos | [DATOS] [estudio de Shorts, 2026](https://arxiv.org/html/2603.22663) |
+| Los videos que más gente sigue viendo después de 5 s son también los que más se ven en total: relación de 0,926 sobre 1, en 90.000 videos de Snapchat de 10 a 60 s. Es una correlación entre videos; no dice cuánta gente se va | [DATOS] [SnapUGC, 2024](https://arxiv.org/html/2410.00289v1) |
+| Indicio, no prueba, de que la imagen manda al inicio: añadir la transcripción no mejoró la predicción de cuánto se ve un video, y añadir la descripción de la imagen sí. Pero solo el 30 % de esos videos tenía voz aprovechable, así que **no demuestra** que el guion importe poco | [DATOS, débil] mismo estudio |
+| Cerca del 70 % de las sesiones terminó antes del 20 % del video. Prueba pequeña: 50 personas de 18 a 30 años y 100 Shorts de 4 a 81 s. Animales y naturaleza retuvieron más; drama y guerra, menos (solo 5 videos por tema) | [DATOS, muestra pequeña] [estudio de Shorts, 2026](https://arxiv.org/html/2603.22663) |
 | Más largo = menor porcentaje visto | [DATOS] SnapUGC |
 | La curiosidad hace **esperar** el final aunque se pueda saltar a la respuesta (más de 2.000 personas, videos de dibujos) | [DATOS] [Duke / PNAS](https://today.duke.edu/2023/10/what-animated-taco-reveals-about-curiosity-and-patience) |
 | Un segundo para enganchar: sorpresa → intriga → satisfacción | [OPINIÓN] Jenny Hoyos, en el [blog de YouTube](https://blog.youtube/creator-and-artist-stories/youtube-shorts-deep-dive/) |
@@ -15,7 +15,7 @@ Investigado el 21-dic-2026. Orden de fuerza de la prueba: **[DATOS]** estudio co
 | Una caída en la curva es un punto exacto donde se van; un tramo plano es lo que hay que repetir, y antes | [OFICIAL] [Ayuda de YouTube](https://support.google.com/youtube/answer/9314415?hl=es) |
 | Máximo tres cosas en pantalla durante el gancho; hablar conciso más que rápido; mirar la forma de la curva y no solo el porcentaje. Sus mejores Shorts duran 34 s de media | [OPINIÓN] [Jenny Hoyos](https://rosetta.to/u/vidiq/how-jenny-hoyos-actually-makes-viral-shorts) |
 
-**Lo que no está probado:** no hay una cifra oficial de «buena retención», y las de los blogs se contradicen (para 30–60 s dicen desde 40 % hasta 80 %). Tampoco hay un estudio que compare historias animadas de más y de menos de 60 s. Nuestra única medida propia (Don Bruma): 43 % deslizó al inicio.
+**Lo que no está probado:** no hay una cifra oficial de «buena retención», y las de los blogs se contradicen (para 30–60 s dicen desde 40 % hasta 80 %). Ninguno de los estudios leídos mide cuánta gente se va en los primeros segundos ni si se va en los cambios de plano. Tampoco hay un estudio que compare historias animadas de más y de menos de 60 s. Nuestra única medida propia (Don Bruma): 43 % deslizó al inicio.
 
 ## Reglas obligatorias para cada video
 1. **Prueba muda.** Los primeros 3 segundos, sin sonido, deben contar el enredo. Si hace falta oír, se rehace el plano. Como mucho tres elementos importantes en el encuadre.
