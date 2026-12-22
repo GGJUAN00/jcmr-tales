@@ -1,5 +1,10 @@
 # Bitácora
 
+## 22 de diciembre de 2026
+
+- **«Mi papá es mi hijo hoy»** terminado: 94,7 segundos, 3,35 palabras por segundo, 65 cortes. Programado para el 25 de diciembre a las 6:00 p. m. Es el primero con el JC y los secundarios nuevos.
+- Primer video que mide la fórmula vigente: revisar sus números el 27 de diciembre.
+
 ## 21 de diciembre de 2026 · Render más rápido, misma imagen
 
 - Medido qué consume cada fotograma y probadas once formas de acelerarlo, comparando la imagen píxel a píxel. Detalle en `render-rapido.md`.
