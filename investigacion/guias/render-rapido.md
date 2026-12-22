@@ -12,6 +12,18 @@ Medido el 21-12-2026 con el video «Hoy mi papá es mi hijo» (1080×1920, 16 mu
 | `--ligero`: fuera del render lo que pasa todo el tramo aparcado fuera de escena | 6 % por fotograma | 12 fotogramas: diferencia media 0,0000; máximo 5 de 255 en un punto aislado. Dos renders normales difieren entre sí hasta 9 |
 | Montaje con `publico.mjs`: solo los archivos del video y no los 7 GB de todos | 1 min 30 s por montaje | mismo programa y mismos ajustes |
 
+## Añadido el 22-12-2026 (video «copias»)
+El primer intento iba a 7,6 s por fotograma: demasiados personajes y objetos cargados a la vez. Tras estos cambios queda entre 2,6 y 4,7 s según el plano.
+
+| Cambio | Archivo | Imagen |
+|---|---|---|
+| Ocultar en cada plano los personajes y objetos que no salen | `isla_ligero.ocultar_por_plano` | idéntica: 0 de diferencia en 4 fotogramas |
+| Ocultar los otros escenarios (separados 60 m) | `isla_ligero.ocultar_escenarios` | equivalente a la vista, no idéntica píxel a píxel |
+| Una lámpara de techo en vez de dos por cuarto | `isla_ligero.una_lampara` | equivalente a la vista; se bajó un 15 % para igualar el brillo |
+| Armar la escena reutilizando mallas | `isla_lib.py` | de más de 170 s a 12–22 s (no afecta al render) |
+
+Todo queda activo al usar `Direccion.cierra()` de `isla_direccion.py`.
+
 ## Probado y descartado
 | Idea | Resultado |
 |---|---|

@@ -6,7 +6,7 @@ Se usa desde el scene.py de cada proyecto:
 Todo es original: personajes de bloques, escenarios y props se construyen aquí con código.
 Convenciones: Z arriba, los personajes miran hacia -Y cuando yaw = 0, 1 unidad ~ 1 metro, 30 fps.
 """
-import bpy, math, random
+import bpy, bmesh, math, random
 from mathutils import Vector
 
 FPS = 30
@@ -59,7 +59,11 @@ def _set_interp_at(idblock, path, index, frame, interp):
     for fc in _fcurves(idblock):
         if fc.data_path != path or (index >= 0 and fc.array_index != index):
             continue
-        for kp in fc.keyframe_points:
+        kps = fc.keyframe_points
+        for i in range(len(kps) - 1, -1, -1):
+            kp = kps[i]
+            if kp.co.x < frame - 0.01:
+                break
             if abs(kp.co.x - frame) < 0.01:
                 kp.interpolation = interp
                 if interp == "BEZIER":
@@ -71,7 +75,14 @@ def key(obj, path, frame, value=None, interp="BEZIER", index=-1):
     """Clave en obj.path. interp = BEZIER (suave), LINEAR o CONSTANT (salto/corte)."""
     set_interp(interp)
     if value is None:
-        scene().frame_set(frame)  # toma el valor animado en ese frame
+        # valor animado en ese frame, leído de las curvas del objeto (frame_set recalcula toda la escena)
+        for fc in _fcurves(obj):
+            if fc.data_path == path:
+                v = getattr(obj, path)
+                if hasattr(v, "__len__"):
+                    v[fc.array_index] = fc.evaluate(frame)
+                else:
+                    setattr(obj, path, fc.evaluate(frame))
     else:
         if index >= 0:
             getattr(obj, path)[index] = value
@@ -151,6 +162,52 @@ def box(name, size, loc, color, parent=None, bevel=0.0, rough=0.6, emit=0.0, rot
     return o
 
 
+_prims, _ultimo = {}, [None]
+
+
+def _prim(k, crea, smooth=False):
+    """Primitiva con la malla guardada: los operadores de Blender se vuelven lentos con cada objeto; copiar la malla no."""
+    k = k + (smooth,)
+    me = _prims.get(k)
+    try:
+        me = me and (me.name and me)
+    except ReferenceError:            # reset() vació el archivo
+        me = None
+    if me is None and k[0] in "sc":      # lo mismo que hace el operador, sin recalcular la escena
+        bm = bmesh.new()
+        bm.loops.layers.uv.new("UVMap")
+        if k[0] == "s":
+            bmesh.ops.create_uvsphere(bm, u_segments=k[1], v_segments=max(6, k[1] // 2), radius=k[2], calc_uvs=True)
+        else:
+            bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=k[1], radius1=k[2], radius2=k[2], depth=k[3], calc_uvs=True)
+        me = bpy.data.meshes.new("prim")
+        bm.to_mesh(me)
+        bm.free()
+        me.shade_smooth() if smooth else me.shade_flat()
+        me.use_fake_user = True
+        _prims[k] = me
+    if me is None:
+        crea()
+        t = bpy.context.active_object
+        if smooth:
+            bpy.ops.object.shade_smooth()
+        me = t.data.copy()
+        me.use_fake_user = True
+        _prims[k] = me
+        t.select_set(False)
+        bpy.data.objects.remove(t, do_unlink=True)
+    o = link(bpy.data.objects.new("prim", me.copy()))
+    o.data.use_fake_user = False
+    try:
+        if _ultimo[0]:
+            _ultimo[0].select_set(False)
+    except (ReferenceError, RuntimeError):
+        pass
+    o.select_set(True)
+    _ultimo[0] = o
+    bpy.context.view_layer.objects.active = o
+
+
 def _from_op(name, color, parent, loc, rough, emit, rot, m=None):
     if not isinstance(color, str):
         m, color = color, "#ffffff"
@@ -164,24 +221,19 @@ def _from_op(name, color, parent, loc, rough, emit, rot, m=None):
 
 
 def sphere(name, r, loc, color, parent=None, rough=0.5, emit=0.0, scale=(1, 1, 1), seg=16, m=None, smooth=True):
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=seg, ring_count=max(6, seg // 2), radius=r)
+    _prim(("s", seg, r), lambda: bpy.ops.mesh.primitive_uv_sphere_add(segments=seg, ring_count=max(6, seg // 2), radius=r), smooth)
     o = _from_op(name, color, parent, loc, rough, emit, (0, 0, 0), m)
     o.scale = scale
-    if smooth:
-        bpy.ops.object.shade_smooth()
     return o
 
 
 def cyl(name, r, h, loc, color, parent=None, rough=0.6, rot=(0, 0, 0), verts=12, emit=0.0, m=None, smooth=False):
-    bpy.ops.mesh.primitive_cylinder_add(vertices=verts, radius=r, depth=h)
-    o = _from_op(name, color, parent, loc, rough, emit, rot, m)
-    if smooth:
-        bpy.ops.object.shade_smooth()
-    return o
+    _prim(("c", verts, r, h), lambda: bpy.ops.mesh.primitive_cylinder_add(vertices=verts, radius=r, depth=h), smooth)
+    return _from_op(name, color, parent, loc, rough, emit, rot, m)
 
 
 def torus(name, R, r, loc, color, parent=None, rot=(0, 0, 0), major=24, minor=8, rough=0.7):
-    bpy.ops.mesh.primitive_torus_add(major_segments=major, minor_segments=minor, major_radius=R, minor_radius=r)
+    _prim(("t", major, minor, R, r), lambda: bpy.ops.mesh.primitive_torus_add(major_segments=major, minor_segments=minor, major_radius=R, minor_radius=r))
     return _from_op(name, color, parent, loc, rough, 0.0, rot)
 
 

@@ -2,6 +2,8 @@
 
 ## 22 de diciembre de 2026
 
+- **«Hay 23 copias de mí»** terminado: 91,6 segundos, 3,31 palabras por segundo, un plano nuevo cada 1,4 segundos. Programado para el 25 de diciembre a las 12:00 p. m.
+- **Render más rápido:** cada plano calcula solo lo que sale en él. De 7,6 a unos 3 segundos por fotograma, con los mismos ajustes de calidad.
 - **«Mi papá es mi hijo hoy»** terminado: 94,7 segundos, 3,35 palabras por segundo, 65 cortes. Programado para el 25 de diciembre a las 6:00 p. m. Es el primero con el JC y los secundarios nuevos.
 - Primer video que mide la fórmula vigente: revisar sus números el 27 de diciembre.
 

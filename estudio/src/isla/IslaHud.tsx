@@ -21,7 +21,7 @@ export const IslaHud: React.FC<{ hud?: Hud[] }> = ({ hud }) => {
     right = `${two(Math.floor(s / 3600))}:${two(Math.floor(s / 60) % 60)}:${two(s % 60)}`;
     low = s <= 600;
   }
-  if (h.n0 !== undefined && h.n1 !== undefined) right = `${Math.round(h.n0 + (h.n1 - h.n0) * u)}/${h.total}`;
+  if (h.n0 !== undefined && h.n1 !== undefined) right = `${Math.round(h.n0 + (h.n1 - h.n0) * u)}${h.total ? "/" + h.total : ""}`;
   const pop = h.f0 === 0 ? 1 : Math.min(1, 0.9 + (frame - h.f0) * 0.025);
   return (
     <div style={{ position: "absolute", left: 0, width, top: height * 0.045, display: "flex", justifyContent: "center", transform: `scale(${pop})` }}>
