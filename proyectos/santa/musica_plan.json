@@ -1,0 +1,192 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "christmas holiday orchestral",
+  "sleigh bells",
+  "celesta",
+  "glockenspiel"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "Sorteo",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 14200,
+   "lines": []
+  },
+  {
+   "section_name": "Problemas",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 17100,
+   "lines": []
+  },
+  {
+   "section_name": "Contrarreloj",
+   "positive_local_styles": [
+    "urgent",
+    "chase",
+    "driving percussion",
+    "fast string ostinato",
+    "brass stabs",
+    "adventurous",
+    "energetic",
+    "fast, 140 bpm",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "slow",
+    "calm",
+    "sad"
+   ],
+   "duration_ms": 7700,
+   "lines": []
+  },
+  {
+   "section_name": "Las botas",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm",
+    "christmas celesta",
+    "mysterious"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 3700,
+   "lines": []
+  },
+  {
+   "section_name": "La abuela",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling",
+    "christmas",
+    "warm",
+    "celesta"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 13700,
+   "lines": []
+  },
+  {
+   "section_name": "Todos juntos",
+   "positive_local_styles": [
+    "happy",
+    "warm",
+    "uplifting",
+    "major key",
+    "acoustic guitar",
+    "light percussion",
+    "glockenspiel",
+    "joyful",
+    "medium, 110 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "minor key"
+   ],
+   "duration_ms": 8200,
+   "lines": []
+  },
+  {
+   "section_name": "Remate",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 4000,
+   "lines": []
+  },
+  {
+   "section_name": "Bucle",
+   "positive_local_styles": [
+    "playful mysterious sting",
+    "celesta",
+    "pizzicato",
+    "ends on a clear final note",
+    "short sting",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "long fade"
+   ],
+   "duration_ms": 4820,
+   "lines": []
+  }
+ ]
+}

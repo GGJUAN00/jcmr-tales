@@ -1,0 +1,2050 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 2390,
+ "framesDir": "isla/verdad/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "f0": 2,
+   "f1": 115
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "f0": 125,
+   "f1": 197
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "f0": 209,
+   "f1": 310
+  },
+  {
+   "id": "t01",
+   "speaker": "tia",
+   "f0": 322,
+   "f1": 380
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "f0": 403,
+   "f1": 446
+  },
+  {
+   "id": "p01",
+   "speaker": "papa",
+   "f0": 468,
+   "f1": 547
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "f0": 572,
+   "f1": 673
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "f0": 698,
+   "f1": 856
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "f0": 868,
+   "f1": 966
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "f0": 993,
+   "f1": 1072
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "f0": 1084,
+   "f1": 1240
+  },
+  {
+   "id": "j01",
+   "speaker": "jc",
+   "f0": 1257,
+   "f1": 1363
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "f0": 1378,
+   "f1": 1479
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "f0": 1519,
+   "f1": 1658
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "f0": 1672,
+   "f1": 1766
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "f0": 1807,
+   "f1": 1893
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "f0": 1911,
+   "f1": 1985
+  },
+  {
+   "id": "a04",
+   "speaker": "abuela",
+   "f0": 2002,
+   "f1": 2081
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "f0": 2096,
+   "f1": 2240
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "f0": 2263,
+   "f1": 2376
+  }
+ ],
+ "captions": [
+  {
+   "w": "en",
+   "f": 2
+  },
+  {
+   "w": "este",
+   "f": 10
+  },
+  {
+   "w": "pueblo",
+   "f": 16
+  },
+  {
+   "w": "en",
+   "f": 38
+  },
+  {
+   "w": "nochebuena",
+   "f": 43
+  },
+  {
+   "w": "nadie",
+   "f": 72
+  },
+  {
+   "w": "puede",
+   "f": 86
+  },
+  {
+   "w": "mentir",
+   "f": 93
+  },
+  {
+   "w": "si",
+   "f": 125
+  },
+  {
+   "w": "mientes",
+   "f": 132
+  },
+  {
+   "w": "se",
+   "f": 155
+  },
+  {
+   "w": "te",
+   "f": 159
+  },
+  {
+   "w": "prende",
+   "f": 166
+  },
+  {
+   "w": "la",
+   "f": 174
+  },
+  {
+   "w": "nariz",
+   "f": 178
+  },
+  {
+   "w": "y",
+   "f": 209
+  },
+  {
+   "w": "yo",
+   "f": 214
+  },
+  {
+   "w": "tenía",
+   "f": 219
+  },
+  {
+   "w": "que",
+   "f": 227
+  },
+  {
+   "w": "esconder",
+   "f": 231
+  },
+  {
+   "w": "el",
+   "f": 244
+  },
+  {
+   "w": "regalo",
+   "f": 247
+  },
+  {
+   "w": "de",
+   "f": 258
+  },
+  {
+   "w": "mi",
+   "f": 261
+  },
+  {
+   "w": "abuela",
+   "f": 264
+  },
+  {
+   "w": "toda",
+   "f": 281
+  },
+  {
+   "w": "la",
+   "f": 291
+  },
+  {
+   "w": "noche",
+   "f": 295
+  },
+  {
+   "w": "les",
+   "f": 322
+  },
+  {
+   "w": "gustó",
+   "f": 328
+  },
+  {
+   "w": "el",
+   "f": 337
+  },
+  {
+   "w": "suéter",
+   "f": 342
+  },
+  {
+   "w": "que",
+   "f": 352
+  },
+  {
+   "w": "les",
+   "f": 356
+  },
+  {
+   "w": "tejí",
+   "f": 361
+  },
+  {
+   "w": "mi",
+   "f": 403
+  },
+  {
+   "w": "tío",
+   "f": 410
+  },
+  {
+   "w": "dijo",
+   "f": 420
+  },
+  {
+   "w": "que",
+   "f": 427
+  },
+  {
+   "w": "sí",
+   "f": 432
+  },
+  {
+   "w": "yo",
+   "f": 468
+  },
+  {
+   "w": "no",
+   "f": 478
+  },
+  {
+   "w": "me",
+   "f": 482
+  },
+  {
+   "w": "comí",
+   "f": 487
+  },
+  {
+   "w": "las",
+   "f": 500
+  },
+  {
+   "w": "galletas",
+   "f": 507
+  },
+  {
+   "w": "de",
+   "f": 520
+  },
+  {
+   "w": "santa",
+   "f": 523
+  },
+  {
+   "w": "yo",
+   "f": 572
+  },
+  {
+   "w": "solo",
+   "f": 584
+  },
+  {
+   "w": "vine",
+   "f": 594
+  },
+  {
+   "w": "a",
+   "f": 602
+  },
+  {
+   "w": "saludar",
+   "f": 606
+  },
+  {
+   "w": "no",
+   "f": 634
+  },
+  {
+   "w": "por",
+   "f": 642
+  },
+  {
+   "w": "la",
+   "f": 646
+  },
+  {
+   "w": "comida",
+   "f": 652
+  },
+  {
+   "w": "la",
+   "f": 698
+  },
+  {
+   "w": "única",
+   "f": 705
+  },
+  {
+   "w": "con",
+   "f": 715
+  },
+  {
+   "w": "bufanda",
+   "f": 721
+  },
+  {
+   "w": "era",
+   "f": 734
+  },
+  {
+   "w": "mi",
+   "f": 740
+  },
+  {
+   "w": "abuela",
+   "f": 744
+  },
+  {
+   "w": "decía",
+   "f": 770
+  },
+  {
+   "w": "que",
+   "f": 780
+  },
+  {
+   "w": "tenía",
+   "f": 784
+  },
+  {
+   "w": "frío",
+   "f": 794
+  },
+  {
+   "w": "junto",
+   "f": 822
+  },
+  {
+   "w": "a",
+   "f": 831
+  },
+  {
+   "w": "la",
+   "f": 832
+  },
+  {
+   "w": "chimenea",
+   "f": 836
+  },
+  {
+   "w": "este",
+   "f": 868
+  },
+  {
+   "w": "año",
+   "f": 882
+  },
+  {
+   "w": "no",
+   "f": 897
+  },
+  {
+   "w": "compré",
+   "f": 905
+  },
+  {
+   "w": "nada",
+   "f": 921
+  },
+  {
+   "w": "para",
+   "f": 935
+  },
+  {
+   "w": "nadie",
+   "f": 945
+  },
+  {
+   "w": "JC",
+   "f": 993
+  },
+  {
+   "w": "tú",
+   "f": 1022
+  },
+  {
+   "w": "me",
+   "f": 1029
+  },
+  {
+   "w": "compraste",
+   "f": 1034
+  },
+  {
+   "w": "algo",
+   "f": 1053
+  },
+  {
+   "w": "si",
+   "f": 1084
+  },
+  {
+   "w": "decía",
+   "f": 1091
+  },
+  {
+   "w": "que",
+   "f": 1101
+  },
+  {
+   "w": "no",
+   "f": 1106
+  },
+  {
+   "w": "nariz",
+   "f": 1125
+  },
+  {
+   "w": "roja",
+   "f": 1139
+  },
+  {
+   "w": "si",
+   "f": 1166
+  },
+  {
+   "w": "decía",
+   "f": 1170
+  },
+  {
+   "w": "que",
+   "f": 1180
+  },
+  {
+   "w": "sí",
+   "f": 1184
+  },
+  {
+   "w": "adiós",
+   "f": 1204
+  },
+  {
+   "w": "sorpresa",
+   "f": 1216
+  },
+  {
+   "w": "abuela",
+   "f": 1257
+  },
+  {
+   "w": "es",
+   "f": 1293
+  },
+  {
+   "w": "algo",
+   "f": 1304
+  },
+  {
+   "w": "que",
+   "f": 1310
+  },
+  {
+   "w": "nunca",
+   "f": 1320
+  },
+  {
+   "w": "vas",
+   "f": 1332
+  },
+  {
+   "w": "a",
+   "f": 1338
+  },
+  {
+   "w": "adivinar",
+   "f": 1340
+  },
+  {
+   "w": "mi",
+   "f": 1378
+  },
+  {
+   "w": "nariz",
+   "f": 1385
+  },
+  {
+   "w": "no",
+   "f": 1402
+  },
+  {
+   "w": "se",
+   "f": 1407
+  },
+  {
+   "w": "prendió",
+   "f": 1412
+  },
+  {
+   "w": "y",
+   "f": 1440
+  },
+  {
+   "w": "sonaron",
+   "f": 1446
+  },
+  {
+   "w": "las",
+   "f": 1460
+  },
+  {
+   "w": "doce",
+   "f": 1464
+  },
+  {
+   "w": "mi",
+   "f": 1519
+  },
+  {
+   "w": "abuela",
+   "f": 1526
+  },
+  {
+   "w": "se",
+   "f": 1538
+  },
+  {
+   "w": "quitó",
+   "f": 1543
+  },
+  {
+   "w": "la",
+   "f": 1549
+  },
+  {
+   "w": "bufanda",
+   "f": 1553
+  },
+  {
+   "w": "su",
+   "f": 1581
+  },
+  {
+   "w": "nariz",
+   "f": 1586
+  },
+  {
+   "w": "llevaba",
+   "f": 1597
+  },
+  {
+   "w": "toda",
+   "f": 1613
+  },
+  {
+   "w": "la",
+   "f": 1622
+  },
+  {
+   "w": "noche",
+   "f": 1627
+  },
+  {
+   "w": "prendida",
+   "f": 1638
+  },
+  {
+   "w": "debajo",
+   "f": 1672
+  },
+  {
+   "w": "del",
+   "f": 1686
+  },
+  {
+   "w": "árbol",
+   "f": 1691
+  },
+  {
+   "w": "había",
+   "f": 1706
+  },
+  {
+   "w": "regalos",
+   "f": 1715
+  },
+  {
+   "w": "para",
+   "f": 1732
+  },
+  {
+   "w": "todos",
+   "f": 1742
+  },
+  {
+   "w": "yo",
+   "f": 1807
+  },
+  {
+   "w": "también",
+   "f": 1814
+  },
+  {
+   "w": "sé",
+   "f": 1827
+  },
+  {
+   "w": "guardar",
+   "f": 1834
+  },
+  {
+   "w": "sorpresas",
+   "f": 1844
+  },
+  {
+   "w": "cariño",
+   "f": 1867
+  },
+  {
+   "w": "mi",
+   "f": 1911
+  },
+  {
+   "w": "regalo",
+   "f": 1918
+  },
+  {
+   "w": "era",
+   "f": 1933
+  },
+  {
+   "w": "una",
+   "f": 1942
+  },
+  {
+   "w": "foto",
+   "f": 1949
+  },
+  {
+   "w": "de",
+   "f": 1958
+  },
+  {
+   "w": "los",
+   "f": 1961
+  },
+  {
+   "w": "dos",
+   "f": 1966
+  },
+  {
+   "w": "es",
+   "f": 2002
+  },
+  {
+   "w": "el",
+   "f": 2009
+  },
+  {
+   "w": "mejor",
+   "f": 2019
+  },
+  {
+   "w": "regalo",
+   "f": 2038
+  },
+  {
+   "w": "de",
+   "f": 2052
+  },
+  {
+   "w": "mi",
+   "f": 2057
+  },
+  {
+   "w": "vida",
+   "f": 2065
+  },
+  {
+   "w": "y",
+   "f": 2096
+  },
+  {
+   "w": "su",
+   "f": 2103
+  },
+  {
+   "w": "nariz",
+   "f": 2108
+  },
+  {
+   "w": "no",
+   "f": 2122
+  },
+  {
+   "w": "se",
+   "f": 2127
+  },
+  {
+   "w": "prendió",
+   "f": 2132
+  },
+  {
+   "w": "aunque",
+   "f": 2161
+  },
+  {
+   "w": "bueno",
+   "f": 2181
+  },
+  {
+   "w": "ya",
+   "f": 2204
+  },
+  {
+   "w": "era",
+   "f": 2209
+  },
+  {
+   "w": "veinticinco",
+   "f": 2212
+  },
+  {
+   "w": "en",
+   "f": 2263
+  },
+  {
+   "w": "este",
+   "f": 2271
+  },
+  {
+   "w": "pueblo",
+   "f": 2277
+  },
+  {
+   "w": "en",
+   "f": 2299
+  },
+  {
+   "w": "nochebuena",
+   "f": 2304
+  },
+  {
+   "w": "nadie",
+   "f": 2330
+  },
+  {
+   "w": "puede",
+   "f": 2345
+  },
+  {
+   "w": "mentir",
+   "f": 2352
+  }
+ ],
+ "groups": [
+  {
+   "t": "En este",
+   "f": 2,
+   "end": 16
+  },
+  {
+   "t": "pueblo",
+   "f": 16,
+   "end": 38
+  },
+  {
+   "t": "en",
+   "f": 38,
+   "end": 42
+  },
+  {
+   "t": "Nochebuena",
+   "f": 42,
+   "end": 71,
+   "yellow": true
+  },
+  {
+   "t": "nadie",
+   "f": 71,
+   "end": 85
+  },
+  {
+   "t": "puede",
+   "f": 85,
+   "end": 93
+  },
+  {
+   "t": "mentir",
+   "f": 93,
+   "end": 125,
+   "yellow": true
+  },
+  {
+   "t": "Si",
+   "f": 125,
+   "end": 132
+  },
+  {
+   "t": "mientes",
+   "f": 132,
+   "end": 155
+  },
+  {
+   "t": "se te",
+   "f": 155,
+   "end": 166
+  },
+  {
+   "t": "prende",
+   "f": 166,
+   "end": 174
+  },
+  {
+   "t": "la nariz",
+   "f": 174,
+   "end": 209,
+   "yellow": true
+  },
+  {
+   "t": "Y yo",
+   "f": 209,
+   "end": 218
+  },
+  {
+   "t": "tenía",
+   "f": 218,
+   "end": 227
+  },
+  {
+   "t": "que",
+   "f": 227,
+   "end": 230
+  },
+  {
+   "t": "esconder",
+   "f": 230,
+   "end": 244
+  },
+  {
+   "t": "el",
+   "f": 244,
+   "end": 247
+  },
+  {
+   "t": "regalo",
+   "f": 247,
+   "end": 258,
+   "yellow": true
+  },
+  {
+   "t": "de mi",
+   "f": 258,
+   "end": 264
+  },
+  {
+   "t": "abuela",
+   "f": 264,
+   "end": 281,
+   "yellow": true
+  },
+  {
+   "t": "toda",
+   "f": 281,
+   "end": 290
+  },
+  {
+   "t": "la noche",
+   "f": 290,
+   "end": 322
+  },
+  {
+   "t": "Les gustó",
+   "f": 322,
+   "end": 337
+  },
+  {
+   "t": "el",
+   "f": 337,
+   "end": 342
+  },
+  {
+   "t": "suéter",
+   "f": 342,
+   "end": 353,
+   "yellow": true
+  },
+  {
+   "t": "que les",
+   "f": 353,
+   "end": 361
+  },
+  {
+   "t": "tejí",
+   "f": 361,
+   "end": 403
+  },
+  {
+   "t": "Mi tío",
+   "f": 403,
+   "end": 419
+  },
+  {
+   "t": "dijo",
+   "f": 419,
+   "end": 427
+  },
+  {
+   "t": "que sí",
+   "f": 427,
+   "end": 468,
+   "yellow": true
+  },
+  {
+   "t": "Yo no",
+   "f": 468,
+   "end": 483
+  },
+  {
+   "t": "me comí",
+   "f": 483,
+   "end": 501
+  },
+  {
+   "t": "las",
+   "f": 501,
+   "end": 508
+  },
+  {
+   "t": "galletas",
+   "f": 508,
+   "end": 520,
+   "yellow": true
+  },
+  {
+   "t": "de Santa",
+   "f": 520,
+   "end": 565
+  },
+  {
+   "t": "Yo",
+   "f": 572,
+   "end": 584
+  },
+  {
+   "t": "solo",
+   "f": 584,
+   "end": 593
+  },
+  {
+   "t": "vine",
+   "f": 593,
+   "end": 602
+  },
+  {
+   "t": "a",
+   "f": 602,
+   "end": 605
+  },
+  {
+   "t": "saludar",
+   "f": 605,
+   "end": 634
+  },
+  {
+   "t": "No por",
+   "f": 634,
+   "end": 646
+  },
+  {
+   "t": "la",
+   "f": 646,
+   "end": 652
+  },
+  {
+   "t": "comida",
+   "f": 652,
+   "end": 697,
+   "yellow": true
+  },
+  {
+   "t": "La única",
+   "f": 698,
+   "end": 715
+  },
+  {
+   "t": "con",
+   "f": 715,
+   "end": 721
+  },
+  {
+   "t": "bufanda",
+   "f": 721,
+   "end": 734,
+   "yellow": true
+  },
+  {
+   "t": "era mi",
+   "f": 734,
+   "end": 743
+  },
+  {
+   "t": "abuela",
+   "f": 743,
+   "end": 770,
+   "yellow": true
+  },
+  {
+   "t": "Decía",
+   "f": 770,
+   "end": 779
+  },
+  {
+   "t": "que tenía",
+   "f": 779,
+   "end": 794
+  },
+  {
+   "t": "frío...",
+   "f": 794,
+   "end": 821,
+   "yellow": true
+  },
+  {
+   "t": "junto",
+   "f": 821,
+   "end": 831
+  },
+  {
+   "t": "a la",
+   "f": 831,
+   "end": 836
+  },
+  {
+   "t": "chimenea",
+   "f": 836,
+   "end": 868
+  },
+  {
+   "t": "Este",
+   "f": 868,
+   "end": 883
+  },
+  {
+   "t": "año no",
+   "f": 883,
+   "end": 905
+  },
+  {
+   "t": "compré",
+   "f": 905,
+   "end": 921
+  },
+  {
+   "t": "nada",
+   "f": 921,
+   "end": 935,
+   "yellow": true
+  },
+  {
+   "t": "para",
+   "f": 935,
+   "end": 945
+  },
+  {
+   "t": "nadie",
+   "f": 945,
+   "end": 990
+  },
+  {
+   "t": "JC...",
+   "f": 992,
+   "end": 1021
+  },
+  {
+   "t": "tú me",
+   "f": 1021,
+   "end": 1033
+  },
+  {
+   "t": "compraste",
+   "f": 1033,
+   "end": 1052
+  },
+  {
+   "t": "algo",
+   "f": 1052,
+   "end": 1084,
+   "yellow": true
+  },
+  {
+   "t": "Si decía",
+   "f": 1084,
+   "end": 1100
+  },
+  {
+   "t": "que no",
+   "f": 1100,
+   "end": 1124
+  },
+  {
+   "t": "nariz",
+   "f": 1124,
+   "end": 1139,
+   "yellow": true
+  },
+  {
+   "t": "roja",
+   "f": 1139,
+   "end": 1165
+  },
+  {
+   "t": "Si decía",
+   "f": 1165,
+   "end": 1180
+  },
+  {
+   "t": "que sí",
+   "f": 1180,
+   "end": 1204,
+   "yellow": true
+  },
+  {
+   "t": "adiós",
+   "f": 1204,
+   "end": 1216
+  },
+  {
+   "t": "sorpresa",
+   "f": 1216,
+   "end": 1257
+  },
+  {
+   "t": "Abuela...",
+   "f": 1257,
+   "end": 1293,
+   "yellow": true
+  },
+  {
+   "t": "es algo",
+   "f": 1293,
+   "end": 1310,
+   "yellow": true
+  },
+  {
+   "t": "que",
+   "f": 1310,
+   "end": 1320
+  },
+  {
+   "t": "nunca",
+   "f": 1320,
+   "end": 1332
+  },
+  {
+   "t": "vas a",
+   "f": 1332,
+   "end": 1340
+  },
+  {
+   "t": "adivinar",
+   "f": 1340,
+   "end": 1378,
+   "yellow": true
+  },
+  {
+   "t": "Mi nariz",
+   "f": 1378,
+   "end": 1402,
+   "yellow": true
+  },
+  {
+   "t": "no se",
+   "f": 1402,
+   "end": 1412
+  },
+  {
+   "t": "prendió",
+   "f": 1412,
+   "end": 1440
+  },
+  {
+   "t": "Y",
+   "f": 1440,
+   "end": 1446
+  },
+  {
+   "t": "sonaron",
+   "f": 1446,
+   "end": 1460
+  },
+  {
+   "t": "las doce",
+   "f": 1460,
+   "end": 1505,
+   "yellow": true
+  },
+  {
+   "t": "Mi",
+   "f": 1519,
+   "end": 1526
+  },
+  {
+   "t": "abuela",
+   "f": 1526,
+   "end": 1538,
+   "yellow": true
+  },
+  {
+   "t": "se quitó",
+   "f": 1538,
+   "end": 1549
+  },
+  {
+   "t": "la",
+   "f": 1549,
+   "end": 1553
+  },
+  {
+   "t": "bufanda",
+   "f": 1553,
+   "end": 1582,
+   "yellow": true
+  },
+  {
+   "t": "Su nariz",
+   "f": 1582,
+   "end": 1598,
+   "yellow": true
+  },
+  {
+   "t": "llevaba",
+   "f": 1598,
+   "end": 1613
+  },
+  {
+   "t": "toda",
+   "f": 1613,
+   "end": 1622
+  },
+  {
+   "t": "la noche",
+   "f": 1622,
+   "end": 1638
+  },
+  {
+   "t": "prendida",
+   "f": 1638,
+   "end": 1672,
+   "yellow": true
+  },
+  {
+   "t": "Debajo",
+   "f": 1672,
+   "end": 1686
+  },
+  {
+   "t": "del árbol",
+   "f": 1686,
+   "end": 1705
+  },
+  {
+   "t": "había",
+   "f": 1705,
+   "end": 1715
+  },
+  {
+   "t": "regalos",
+   "f": 1715,
+   "end": 1732
+  },
+  {
+   "t": "para",
+   "f": 1732,
+   "end": 1742
+  },
+  {
+   "t": "todos",
+   "f": 1742,
+   "end": 1787,
+   "yellow": true
+  },
+  {
+   "t": "Yo",
+   "f": 1806,
+   "end": 1814
+  },
+  {
+   "t": "también",
+   "f": 1814,
+   "end": 1827
+  },
+  {
+   "t": "sé",
+   "f": 1827,
+   "end": 1834
+  },
+  {
+   "t": "guardar",
+   "f": 1834,
+   "end": 1844
+  },
+  {
+   "t": "sorpresas",
+   "f": 1844,
+   "end": 1866,
+   "yellow": true
+  },
+  {
+   "t": "cariño",
+   "f": 1866,
+   "end": 1911
+  },
+  {
+   "t": "Mi",
+   "f": 1911,
+   "end": 1918
+  },
+  {
+   "t": "regalo",
+   "f": 1918,
+   "end": 1932,
+   "yellow": true
+  },
+  {
+   "t": "era una",
+   "f": 1932,
+   "end": 1949
+  },
+  {
+   "t": "foto",
+   "f": 1949,
+   "end": 1958,
+   "yellow": true
+  },
+  {
+   "t": "de los",
+   "f": 1958,
+   "end": 1966
+  },
+  {
+   "t": "dos",
+   "f": 1966,
+   "end": 2002
+  },
+  {
+   "t": "Es el",
+   "f": 2002,
+   "end": 2019
+  },
+  {
+   "t": "mejor",
+   "f": 2019,
+   "end": 2038
+  },
+  {
+   "t": "regalo",
+   "f": 2038,
+   "end": 2052,
+   "yellow": true
+  },
+  {
+   "t": "de mi",
+   "f": 2052,
+   "end": 2066
+  },
+  {
+   "t": "vida",
+   "f": 2066,
+   "end": 2096
+  },
+  {
+   "t": "Y su",
+   "f": 2096,
+   "end": 2108
+  },
+  {
+   "t": "nariz",
+   "f": 2108,
+   "end": 2123,
+   "yellow": true
+  },
+  {
+   "t": "no se",
+   "f": 2123,
+   "end": 2132
+  },
+  {
+   "t": "prendió",
+   "f": 2132,
+   "end": 2161
+  },
+  {
+   "t": "Aunque",
+   "f": 2161,
+   "end": 2181
+  },
+  {
+   "t": "bueno...",
+   "f": 2181,
+   "end": 2204
+  },
+  {
+   "t": "ya era",
+   "f": 2204,
+   "end": 2213
+  },
+  {
+   "t": "veinticinco",
+   "f": 2213,
+   "end": 2258,
+   "yellow": true
+  },
+  {
+   "t": "En este",
+   "f": 2263,
+   "end": 2277
+  },
+  {
+   "t": "pueblo",
+   "f": 2277,
+   "end": 2299
+  },
+  {
+   "t": "en",
+   "f": 2299,
+   "end": 2303
+  },
+  {
+   "t": "Nochebuena",
+   "f": 2303,
+   "end": 2330,
+   "yellow": true
+  },
+  {
+   "t": "nadie",
+   "f": 2330,
+   "end": 2344
+  },
+  {
+   "t": "puede",
+   "f": 2344,
+   "end": 2351
+  },
+  {
+   "t": "mentir...",
+   "f": 2351,
+   "end": 2381,
+   "yellow": true
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/verdad/audio/n01.mp3",
+   "from": 2,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n02.mp3",
+   "from": 125,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n03.mp3",
+   "from": 209,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/t01.mp3",
+   "from": 320,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n04.mp3",
+   "from": 403,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/p01.mp3",
+   "from": 468,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/m01.mp3",
+   "from": 572,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n06.mp3",
+   "from": 698,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/a01.mp3",
+   "from": 868,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/a02.mp3",
+   "from": 988,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n08.mp3",
+   "from": 1084,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/j01.mp3",
+   "from": 1250,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n09.mp3",
+   "from": 1378,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n10.mp3",
+   "from": 1519,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n11.mp3",
+   "from": 1672,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/a03.mp3",
+   "from": 1778,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n12.mp3",
+   "from": 1911,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/a04.mp3",
+   "from": 1997,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n13.mp3",
+   "from": 2096,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/verdad/audio/n14.mp3",
+   "from": 2263,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/amb_casa_noche.mp3",
+   "from": 0,
+   "volume": 0.021895894380442357,
+   "durationInFrames": 2390,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/fire.wav",
+   "from": 0,
+   "volume": 0.024567597568302967,
+   "durationInFrames": 2390,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 9,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_pueblo.mp3",
+   "from": 18,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 3,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 162,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 207,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_regalo.mp3",
+   "from": 228,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 318,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 438,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_pueblo.mp3",
+   "from": 447,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/mordisco.mp3",
+   "from": 462,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 549,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/resbalon_boing.mp3",
+   "from": 555,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/olla.mp3",
+   "from": 570,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 675,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 684,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 696,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 735,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 987,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 390,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/latido.mp3",
+   "from": 1155,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 96,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 1308,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/campanadas_medianoche.mp3",
+   "from": 1398,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 1455,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 1521,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 1569,
+   "volume": 0.27565297849499976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser_burst.wav",
+   "from": 1557,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_regalo.mp3",
+   "from": 1677,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/caja_abre.mp3",
+   "from": 1704,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1725,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/medalla_brillo.mp3",
+   "from": 1914,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/abrazo_calido.mp3",
+   "from": 1998,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/campanadas_medianoche.mp3",
+   "from": 2208,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 2229,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 2262,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 2367,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/verdad/musica.mp3",
+   "from": 0,
+   "volume": 0.22387211385683395,
+   "fadeIn": 15,
+   "fadeOut": 45,
+   "durationInFrames": 2390,
+   "kind": "musica",
+   "duck": [
+    [
+     2,
+     115
+    ],
+    [
+     125,
+     197
+    ],
+    [
+     209,
+     310
+    ],
+    [
+     322,
+     380
+    ],
+    [
+     403,
+     446
+    ],
+    [
+     468,
+     547
+    ],
+    [
+     572,
+     673
+    ],
+    [
+     698,
+     856
+    ],
+    [
+     868,
+     966
+    ],
+    [
+     993,
+     1072
+    ],
+    [
+     1084,
+     1240
+    ],
+    [
+     1257,
+     1363
+    ],
+    [
+     1378,
+     1479
+    ],
+    [
+     1519,
+     1658
+    ],
+    [
+     1672,
+     1766
+    ],
+    [
+     1807,
+     1893
+    ],
+    [
+     1911,
+     1985
+    ],
+    [
+     2002,
+     2081
+    ],
+    [
+     2096,
+     2240
+    ],
+    [
+     2263,
+     2376
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 123,
+   "text": "EN NOCHEBUENA NADIE PUEDE MENTIR 🎄",
+   "sub": "…o se te prende la nariz 👃🔴",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "f0": 125,
+   "f1": 207,
+   "text": "LA LEY: MIENTES = NARIZ ROJA 🔴",
+   "tone": "rule"
+  },
+  {
+   "f0": 209,
+   "f1": 318,
+   "text": "MI MISIÓN: ESCONDER EL REGALO 🎁",
+   "tone": "info"
+  },
+  {
+   "f0": 402,
+   "f1": 465,
+   "text": "MENTIRA #1 🔴",
+   "sub": "el tío",
+   "tone": "broken"
+  },
+  {
+   "f0": 537,
+   "f1": 570,
+   "text": "MENTIRA #2 🔴",
+   "sub": "papá",
+   "tone": "broken"
+  },
+  {
+   "f0": 663,
+   "f1": 696,
+   "text": "MENTIRA #3 🔴",
+   "sub": "Martín",
+   "tone": "broken"
+  },
+  {
+   "f0": 699,
+   "f1": 867,
+   "text": "¿POR QUÉ LA BUFANDA? 👀",
+   "tone": "info"
+  },
+  {
+   "f0": 987,
+   "f1": 1083,
+   "text": "11:58 ⏰",
+   "tone": "rule"
+  },
+  {
+   "f0": 1085,
+   "f1": 1248,
+   "text": "¿VERDAD O SORPRESA? 😳",
+   "tone": "broken"
+  },
+  {
+   "f0": 1377,
+   "f1": 1518,
+   "text": "12:00 🔔",
+   "tone": "rule"
+  },
+  {
+   "f0": 1520,
+   "f1": 1671,
+   "text": "LA ABUELA MINTIÓ TODA LA NOCHE 🔴",
+   "tone": "title"
+  },
+  {
+   "f0": 1673,
+   "f1": 1776,
+   "text": "REGALOS PARA TODOS 🎁",
+   "tone": "info"
+  },
+  {
+   "f0": 2097,
+   "f1": 2259,
+   "text": "…YA ERA 25 🎄",
+   "tone": "rule"
+  },
+  {
+   "f0": 2262,
+   "f1": 2390,
+   "text": "¿QUÉ MENTIRA SE TE PRENDERÍA A TI? 👃🔴",
+   "tone": "title"
+  }
+ ],
+ "fx": []
+}

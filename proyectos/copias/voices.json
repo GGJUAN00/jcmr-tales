@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC narrando, rápido y seco)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.55,
+   "speed": 1.2
+  },
+  "jc": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC en escena, nervioso)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.65,
+   "speed": 1.15
+  },
+  "abuela": {
+   "voice_id": "aYQAm4rWuigkeuRA5i92",
+   "_nombre": "Grandma Aurora (la abuela, orgullosa)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.08
+  },
+  "mama": {
+   "voice_id": "9EU0h6CVtEDS6vriwwq5",
+   "_nombre": "Veronica (mamá, cálida)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.45,
+   "speed": 1.1
+  }
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "title": "En este pueblo, Santa sale por sorteo",
+ "names": [
+  "JC",
+  "Martín"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "En este pueblo, Santa se elige por sorteo. Este año… me tocó.",
+   "at": 0.05
+  },
+  {
+   "id": "l01",
+   "speaker": "alcalde",
+   "text": "[excited] ¡Y el Santa de este año es… JC!",
+   "at": 5.54
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "Tengo doce años. Y una sola noche para repartir todo el pueblo.",
+   "at": 9.45
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "Problema uno: el traje me quedaba gigante.",
+   "at": 14.38
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Problema dos: no hay renos. Hay un perro con cuernos de cartón.",
+   "at": 18.54
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Problema tres: la primera chimenea.",
+   "at": 23.96
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "text": "¿Santa? ¿Por qué Santa usa Crocs?",
+   "at": 27.98
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "Faltaban cien casas. Y ya era casi medianoche.",
+   "at": 31.44
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "La última era la de mi abuela. Y junto a su chimenea… había unas botas rojas. Con nieve.",
+   "at": 35.64
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "text": "[warmly] Tranquilo. Yo fui Santa cuarenta años.",
+   "at": 42.88
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "El sorteo estaba arreglado: ella escribía mi nombre en todos los papelitos.",
+   "at": 47.32
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "text": "Ya estabas listo. Ven, te enseño el truco.",
+   "at": 52.64
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "El truco era fácil: nunca repartas solo.",
+   "at": 56.74
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Terminamos a las once y cincuenta y nueve.",
+   "at": 61.44
+  },
+  {
+   "id": "m02",
+   "speaker": "martin",
+   "text": "[excited] ¡Santa usa Crocs! ¡Lo sabía!",
+   "at": 64.96
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "En este pueblo, Santa se elige por sorteo…",
+   "at": 68.88
+  }
+ ],
+ "sound_words": [],
+ "yellow": [
+  "Santa",
+  "sorteo",
+  "tocó",
+  "doce",
+  "gigante",
+  "perro",
+  "cartón",
+  "chimenea",
+  "Crocs",
+  "medianoche",
+  "botas",
+  "rojas",
+  "cuarenta",
+  "arreglado",
+  "truco",
+  "solo"
+ ],
+ "caption_y": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 5.4,
+   "text": "SANTA SALE POR SORTEO 🎅",
+   "sub": "…y este año me tocó a mí 😳",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "from": 5.5,
+   "to": 11.7,
+   "text": "EL ELEGIDO: JC",
+   "sub": "12 años · 1 noche",
+   "tone": "info"
+  },
+  {
+   "from": 14.2,
+   "to": 18.1,
+   "text": "PROBLEMA 1: EL TRAJE",
+   "tone": "broken"
+  },
+  {
+   "from": 18.2,
+   "to": 23.7,
+   "text": "PROBLEMA 2: SIN RENOS 🦌❌",
+   "sub": "hay un perro",
+   "tone": "broken"
+  },
+  {
+   "from": 23.8,
+   "to": 31.2,
+   "text": "PROBLEMA 3: LA CHIMENEA",
+   "tone": "broken"
+  },
+  {
+   "from": 31.3,
+   "to": 35.4,
+   "text": "100 CASAS · 11:58 ⏰",
+   "tone": "rule"
+  },
+  {
+   "from": 39,
+   "to": 42.6,
+   "text": "¿BOTAS ROJAS? 👀",
+   "tone": "info"
+  },
+  {
+   "from": 42.7,
+   "to": 47,
+   "text": "LA ABUELA FUE SANTA 40 AÑOS 🎅",
+   "tone": "title"
+  },
+  {
+   "from": 47.1,
+   "to": 52.3,
+   "text": "EL SORTEO ESTABA ARREGLADO 📝",
+   "sub": "todos decían JC",
+   "tone": "rule"
+  },
+  {
+   "from": 56.4,
+   "to": 61.1,
+   "text": "EL TRUCO: NUNCA REPARTAS SOLO 🤝",
+   "tone": "info"
+  },
+  {
+   "from": 61.2,
+   "to": 64.5,
+   "text": "11:59 ✅",
+   "tone": "rule"
+  },
+  {
+   "from": 68.6,
+   "to": 73.42,
+   "text": "¿A QUIÉN ELEGIRÍAS TÚ COMO SANTA? 🎅",
+   "tone": "title"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tombola_gira",
+   "at": 0,
+   "gain": -10
+  },
+  {
+   "name": "papel_vuela",
+   "at": 0.6,
+   "gain": -8
+  },
+  {
+   "name": "cascabeles",
+   "at": 0.1,
+   "gain": -22
+  },
+  {
+   "name": "amb_plaza",
+   "at": 0,
+   "gain": -26,
+   "dur": 14.2
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 1.5,
+   "gain": -24
+  },
+  {
+   "name": "redoble",
+   "at": 3.4,
+   "gain": -14
+  },
+  {
+   "name": "riser",
+   "at": 4.5,
+   "gain": -18
+  },
+  {
+   "name": "megafono",
+   "at": 5.5,
+   "gain": -16
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 9.3,
+   "gain": -14
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 10,
+   "gain": -22
+  },
+  {
+   "name": "bell_pop",
+   "at": 13.5,
+   "gain": -14
+  },
+  {
+   "name": "amb_calle",
+   "at": 14.2,
+   "gain": -27,
+   "dur": 9.6
+  },
+  {
+   "name": "gorro_cae",
+   "at": 16.1,
+   "gain": -8
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 16.2,
+   "gain": -16
+  },
+  {
+   "name": "whoosh_air",
+   "at": 18.4,
+   "gain": -20
+  },
+  {
+   "name": "ladrido",
+   "at": 21,
+   "gain": -12
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 20.7,
+   "gain": -20,
+   "dur": 1.4
+  },
+  {
+   "name": "cascabeles",
+   "at": 22.3,
+   "gain": -18
+  },
+  {
+   "name": "nieve_pasos",
+   "at": 23.9,
+   "gain": -16,
+   "dur": 1.2
+  },
+  {
+   "name": "salto_banca",
+   "at": 25,
+   "gain": -16
+  },
+  {
+   "name": "chimenea_atorado",
+   "at": 26,
+   "gain": -8
+  },
+  {
+   "name": "hollin_caida",
+   "at": 26.05,
+   "gain": -14
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 27.9,
+   "gain": -28,
+   "dur": 3.4
+  },
+  {
+   "name": "chimenea_atorado",
+   "at": 28.6,
+   "gain": -16
+  },
+  {
+   "name": "trineo_nieve",
+   "at": 31.3,
+   "gain": -8
+  },
+  {
+   "name": "ladrido",
+   "at": 31.8,
+   "gain": -16
+  },
+  {
+   "name": "clock_tick_fuerte",
+   "at": 33.4,
+   "gain": -12,
+   "dur": 2.1
+  },
+  {
+   "name": "trineo_nieve",
+   "at": 33.5,
+   "gain": -16
+  },
+  {
+   "name": "hollin_caida",
+   "at": 36.3,
+   "gain": -8
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 35.5,
+   "gain": -28,
+   "dur": 21
+  },
+  {
+   "name": "fire",
+   "at": 35.5,
+   "gain": -26,
+   "dur": 21
+  },
+  {
+   "name": "latido",
+   "at": 39.2,
+   "gain": -16,
+   "dur": 3.2
+  },
+  {
+   "name": "bell_pop",
+   "at": 42.7,
+   "gain": -14
+  },
+  {
+   "name": "papel_nota",
+   "at": 47.2,
+   "gain": -12
+  },
+  {
+   "name": "risas_ninos",
+   "at": 49.8,
+   "gain": -26
+  },
+  {
+   "name": "silbido_abuela",
+   "at": 55.2,
+   "gain": -8
+  },
+  {
+   "name": "ladrido",
+   "at": 55.8,
+   "gain": -12
+  },
+  {
+   "name": "trineo_nieve",
+   "at": 56.5,
+   "gain": -10
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 57,
+   "gain": -20
+  },
+  {
+   "name": "cascabeles",
+   "at": 57.2,
+   "gain": -16
+  },
+  {
+   "name": "amb_calle",
+   "at": 56.4,
+   "gain": -27,
+   "dur": 17
+  },
+  {
+   "name": "campanadas_medianoche",
+   "at": 61.2,
+   "gain": -9
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 62,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "at": 62,
+   "gain": -14
+  },
+  {
+   "name": "risas_ninos",
+   "at": 65,
+   "gain": -22
+  },
+  {
+   "name": "tombola_gira",
+   "at": 68.6,
+   "gain": -12
+  },
+  {
+   "name": "papel_vuela",
+   "at": 69.3,
+   "gain": -8
+  },
+  {
+   "name": "cascabeles",
+   "at": 71.5,
+   "gain": -20
+  }
+ ],
+ "fx": [],
+ "duration": 73.42,
+ "music": {
+  "file": "audio/musica.mp3",
+  "gain": -17,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -8,
+  "sections": [
+   {
+    "name": "Sorteo",
+    "from": 0,
+    "to": 14.2,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "Problemas",
+    "from": 14.2,
+    "to": 31.3,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "clumsy tuba"
+    ]
+   },
+   {
+    "name": "Contrarreloj",
+    "from": 31.3,
+    "to": 39,
+    "emocion": "persecucion",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "ticking"
+    ]
+   },
+   {
+    "name": "Las botas",
+    "from": 39,
+    "to": 42.7,
+    "emocion": "intriga",
+    "extra": [
+     "christmas celesta",
+     "mysterious"
+    ]
+   },
+   {
+    "name": "La abuela",
+    "from": 42.7,
+    "to": 56.4,
+    "emocion": "emotivo",
+    "extra": [
+     "christmas",
+     "warm",
+     "celesta"
+    ]
+   },
+   {
+    "name": "Todos juntos",
+    "from": 56.4,
+    "to": 64.6,
+    "emocion": "alegria",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "Remate",
+    "from": 64.6,
+    "to": 68.6,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "playful"
+    ]
+   },
+   {
+    "name": "Bucle",
+    "from": 68.6,
+    "to": 73.42,
+    "emocion": "remate",
+    "extra": [
+     "christmas",
+     "sleigh bells"
+    ]
+   }
+  ]
+ }
+}

@@ -1,4 +1,6 @@
 # Sketch familiar (desde el 22-dic-2026): formato principal a prueba
+> Sustituida el 26-dic-2026 por [recuerdos-infancia.md](recuerdos-infancia.md). El primer sketch (la gorra) se descartó sin publicar.
+
 Medido el 22-dic-2026 con la API de YouTube: 47 búsquedas, casi 2.000 videos y el historial completo de 70 canales pequeños y nuevos. La búsqueda favorece lo que ya tiene vistas: sirve para comparar formatos, no para prometer cifras.
 
 ## Qué se encontró

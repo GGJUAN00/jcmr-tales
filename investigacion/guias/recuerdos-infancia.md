@@ -1,0 +1,48 @@
+# «¿Te acuerdas?» · recuerdos de infancia con giro (nicho propuesto el 26-dic-2026)
+Medido el 26-dic-2026 en las páginas públicas de YouTube: más de 100 búsquedas de Shorts del último mes y unos 240 canales. La búsqueda enseña más lo que ya funcionó: sirve para comparar, no para prometer vistas.
+
+## Por qué cambiar
+- Nuestro canal: 14 videos entre 1.200 y 1.900 vistas. El del meme 67 llegó a 3.100–3.300 en unas 7 horas.
+- «En este pueblo…» viene de un meme de TikTok de noviembre y ya hay copias por todos lados. En nuestro canal no despega.
+
+## La prueba más clara
+Un mismo canal pequeño (4.590 suscriptores), con la misma animación sencilla, cambió solo el tipo de historia:
+
+| Tipo de historia | Videos | Vista típica (mediana) | Pasan de 10.000 |
+|---|---|---|---|
+| «¿Qué pasaría si…?» | 27 | 1.500 | 1 |
+| Recuerdos: «Te hacías el dormido en el coche» | 21 | 36.000 | 18 |
+
+- El mejor: 4 millones en 6 días. Es UN canal: prueba fuerte de que el tema importa, no garantía para nosotros.
+- Con personajes de bloques, en inglés, el mismo recuerdo hizo 96.000 en un día.
+- En español casi nadie más lo hace: las búsquedas devuelven sobre todo a ese canal.
+
+## Otros nichos medidos (canales con menos de 10.000 suscriptores)
+| Nicho | Videos de más de 10.000 | Vista típica del canal | Decisión |
+|---|---|---|---|
+| Países «¿y si cada país…?» | 72 % | 3.800 (1.900 si tiene menos de 1.500 suscriptores) | el más visto, pero lleno; plan B |
+| Países con bolas y humor | 67 % | 4.100 | muchísimos canales; no |
+| Colegio y profesores | 49 % | 2.200 | sirve como tema dentro del nuevo nicho |
+| Motivación vs disciplina | 47 % | sin medir | lo están copiando rápido |
+| Objetos que hablan | 42 % | 1.400 | no |
+| Zombis y la muerte con humor | 39 % | 1.400 | no |
+| Memes del 67 | 25 % | 1.400 | bien como guiño, no como nicho |
+| Animales | 24 % | 1.300 | no |
+
+## Fórmula (sacada de los videos ganadores)
+1. **23–37 segundos.** Narrador en segunda persona: «Le dabas…», «Te hacías…». Quien mira es el protagonista.
+2. **Primera frase = título = un recuerdo que casi todos vivieron.** Sin regla que explicar.
+3. **La travesura**, con humor y detalles exactos.
+4. **Giro de cariño:** la otra persona siempre lo supo.
+5. **Salto en el tiempo** («Pasan 20 años») y los papeles se invierten.
+6. **Última imagen igual a la primera**, con los papeles cambiados.
+7. **Cierre: «Mándaselo a tu hermano».** Busca que lo compartan.
+8. **Nuestro sello:** 3D de bloques, JC y su familia, y un meme vivo dentro del recuerdo. Más risa que lágrima.
+9. Situaciones comunes, con desarrollo y giro propios: no copiar guiones ajenos.
+10. Alternar personaje y emoción para que no parezca plantilla.
+
+## Cómo se decide
+5 videos seguidos de este tipo. Si la mediana a 48 horas pasa de 5.000, se vuelve el formato principal. Si no llega a 2.500, probar el plan B (países).
+
+## Próximas ideas
+Control desconectado (en curso) · la lata de galletas con hilos · «ya casi llego» sin salir de casa · mamá contando hasta tres · la abuela que da dinero a escondidas (muy usado: buscar giro) · el amigo que se mudó · la bolsa llena de bolsas · apagar la tele y tocarla para que no esté caliente.

@@ -1,0 +1,2057 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 2328,
+ "framesDir": "isla/regalo/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "f0": 2,
+   "f1": 134
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "f0": 145,
+   "f1": 205
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "f0": 227,
+   "f1": 275
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "f0": 333,
+   "f1": 393
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "f0": 401,
+   "f1": 483
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "f0": 508,
+   "f1": 592
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "f0": 601,
+   "f1": 735
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "f0": 744,
+   "f1": 828
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "f0": 847,
+   "f1": 933
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "f0": 942,
+   "f1": 1117
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "f0": 1121,
+   "f1": 1198
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "f0": 1229,
+   "f1": 1335
+  },
+  {
+   "id": "j01",
+   "speaker": "narrador",
+   "f0": 1347,
+   "f1": 1402
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "f0": 1451,
+   "f1": 1576
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "f0": 1592,
+   "f1": 1647
+  },
+  {
+   "id": "j02",
+   "speaker": "narrador",
+   "f0": 1662,
+   "f1": 1720
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "f0": 1732,
+   "f1": 1830
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "f0": 1841,
+   "f1": 1947
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "f0": 1959,
+   "f1": 2057
+  },
+  {
+   "id": "m02",
+   "speaker": "martin",
+   "f0": 2077,
+   "f1": 2156
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "f0": 2187,
+   "f1": 2288
+  }
+ ],
+ "captions": [
+  {
+   "w": "en",
+   "f": 2
+  },
+  {
+   "w": "este",
+   "f": 10
+  },
+  {
+   "w": "pueblo",
+   "f": 16
+  },
+  {
+   "w": "si",
+   "f": 33
+  },
+  {
+   "w": "pones",
+   "f": 40
+  },
+  {
+   "w": "cara",
+   "f": 52
+  },
+  {
+   "w": "fea",
+   "f": 60
+  },
+  {
+   "w": "a",
+   "f": 67
+  },
+  {
+   "w": "tu",
+   "f": 70
+  },
+  {
+   "w": "regalo",
+   "f": 74
+  },
+  {
+   "w": "se",
+   "f": 108
+  },
+  {
+   "w": "escapa",
+   "f": 114
+  },
+  {
+   "w": "y",
+   "f": 145
+  },
+  {
+   "w": "la",
+   "f": 151
+  },
+  {
+   "w": "abuela",
+   "f": 155
+  },
+  {
+   "w": "me",
+   "f": 169
+  },
+  {
+   "w": "regaló",
+   "f": 174
+  },
+  {
+   "w": "esto",
+   "f": 189
+  },
+  {
+   "w": "no",
+   "f": 227
+  },
+  {
+   "w": "pude",
+   "f": 237
+  },
+  {
+   "w": "evitarlo",
+   "f": 246
+  },
+  {
+   "w": "ay",
+   "f": 333
+  },
+  {
+   "w": "no",
+   "f": 340
+  },
+  {
+   "w": "atrápalo",
+   "f": 359
+  },
+  {
+   "w": "plan",
+   "f": 401
+  },
+  {
+   "w": "uno",
+   "f": 415
+  },
+  {
+   "w": "fingir",
+   "f": 439
+  },
+  {
+   "w": "una",
+   "f": 454
+  },
+  {
+   "w": "sonrisa",
+   "f": 461
+  },
+  {
+   "w": "esa",
+   "f": 508
+  },
+  {
+   "w": "sonrisa",
+   "f": 520
+  },
+  {
+   "w": "no",
+   "f": 539
+  },
+  {
+   "w": "la",
+   "f": 546
+  },
+  {
+   "w": "cree",
+   "f": 551
+  },
+  {
+   "w": "ni",
+   "f": 561
+  },
+  {
+   "w": "el",
+   "f": 567
+  },
+  {
+   "w": "perro",
+   "f": 574
+  },
+  {
+   "w": "plan",
+   "f": 601
+  },
+  {
+   "w": "dos",
+   "f": 611
+  },
+  {
+   "w": "buscarlo",
+   "f": 632
+  },
+  {
+   "w": "en",
+   "f": 650
+  },
+  {
+   "w": "el",
+   "f": 654
+  },
+  {
+   "w": "árbol",
+   "f": 657
+  },
+  {
+   "w": "se",
+   "f": 683
+  },
+  {
+   "w": "había",
+   "f": 686
+  },
+  {
+   "w": "disfrazado",
+   "f": 695
+  },
+  {
+   "w": "de",
+   "f": 711
+  },
+  {
+   "w": "adorno",
+   "f": 716
+  },
+  {
+   "w": "y",
+   "f": 744
+  },
+  {
+   "w": "su",
+   "f": 749
+  },
+  {
+   "w": "bolsillo",
+   "f": 754
+  },
+  {
+   "w": "se",
+   "f": 797
+  },
+  {
+   "w": "movía",
+   "f": 802
+  },
+  {
+   "w": "escapó",
+   "f": 847
+  },
+  {
+   "w": "por",
+   "f": 861
+  },
+  {
+   "w": "la",
+   "f": 866
+  },
+  {
+   "w": "ventana",
+   "f": 872
+  },
+  {
+   "w": "y",
+   "f": 897
+  },
+  {
+   "w": "no",
+   "f": 902
+  },
+  {
+   "w": "iba",
+   "f": 911
+  },
+  {
+   "w": "solo",
+   "f": 917
+  },
+  {
+   "w": "calcetines",
+   "f": 942
+  },
+  {
+   "w": "colonias",
+   "f": 982
+  },
+  {
+   "w": "un",
+   "f": 1008
+  },
+  {
+   "w": "libro",
+   "f": 1012
+  },
+  {
+   "w": "de",
+   "f": 1020
+  },
+  {
+   "w": "matemáticas",
+   "f": 1024
+  },
+  {
+   "w": "todos",
+   "f": 1067
+  },
+  {
+   "w": "huyendo",
+   "f": 1081
+  },
+  {
+   "w": "al",
+   "f": 1094
+  },
+  {
+   "w": "bosque",
+   "f": 1098
+  },
+  {
+   "w": "mis",
+   "f": 1121
+  },
+  {
+   "w": "calcetines",
+   "f": 1132
+  },
+  {
+   "w": "vuelvan",
+   "f": 1167
+  },
+  {
+   "w": "y",
+   "f": 1229
+  },
+  {
+   "w": "ahí",
+   "f": 1236
+  },
+  {
+   "w": "entendí",
+   "f": 1245
+  },
+  {
+   "w": "no",
+   "f": 1275
+  },
+  {
+   "w": "quería",
+   "f": 1282
+  },
+  {
+   "w": "una",
+   "f": 1294
+  },
+  {
+   "w": "sonrisa",
+   "f": 1299
+  },
+  {
+   "w": "falsa",
+   "f": 1313
+  },
+  {
+   "w": "está",
+   "f": 1347
+  },
+  {
+   "w": "bien",
+   "f": 1357
+  },
+  {
+   "w": "me",
+   "f": 1378
+  },
+  {
+   "w": "lo",
+   "f": 1382
+  },
+  {
+   "w": "pongo",
+   "f": 1385
+  },
+  {
+   "w": "en",
+   "f": 1451
+  },
+  {
+   "w": "el",
+   "f": 1457
+  },
+  {
+   "w": "bolsillo",
+   "f": 1461
+  },
+  {
+   "w": "había",
+   "f": 1480
+  },
+  {
+   "w": "otro",
+   "f": 1492
+  },
+  {
+   "w": "regalo",
+   "f": 1503
+  },
+  {
+   "w": "y",
+   "f": 1530
+  },
+  {
+   "w": "una",
+   "f": 1535
+  },
+  {
+   "w": "nota",
+   "f": 1542
+  },
+  {
+   "w": "de",
+   "f": 1551
+  },
+  {
+   "w": "la",
+   "f": 1553
+  },
+  {
+   "w": "abuela",
+   "f": 1557
+  },
+  {
+   "w": "solo",
+   "f": 1592
+  },
+  {
+   "w": "para",
+   "f": 1604
+  },
+  {
+   "w": "quien",
+   "f": 1611
+  },
+  {
+   "w": "se",
+   "f": 1619
+  },
+  {
+   "w": "lo",
+   "f": 1623
+  },
+  {
+   "w": "ponga",
+   "f": 1628
+  },
+  {
+   "w": "una",
+   "f": 1662
+  },
+  {
+   "w": "consola",
+   "f": 1670
+  },
+  {
+   "w": "de",
+   "f": 1685
+  },
+  {
+   "w": "bloques",
+   "f": 1691
+  },
+  {
+   "w": "los",
+   "f": 1732
+  },
+  {
+   "w": "regalos",
+   "f": 1739
+  },
+  {
+   "w": "feos",
+   "f": 1754
+  },
+  {
+   "w": "eran",
+   "f": 1794
+  },
+  {
+   "w": "una",
+   "f": 1804
+  },
+  {
+   "w": "prueba",
+   "f": 1809
+  },
+  {
+   "w": "y",
+   "f": 1841
+  },
+  {
+   "w": "el",
+   "f": 1845
+  },
+  {
+   "w": "perro",
+   "f": 1851
+  },
+  {
+   "w": "todavía",
+   "f": 1887
+  },
+  {
+   "w": "no",
+   "f": 1905
+  },
+  {
+   "w": "me",
+   "f": 1908
+  },
+  {
+   "w": "cree",
+   "f": 1913
+  },
+  {
+   "w": "la",
+   "f": 1919
+  },
+  {
+   "w": "sonrisa",
+   "f": 1923
+  },
+  {
+   "w": "ahora",
+   "f": 1959
+  },
+  {
+   "w": "lo",
+   "f": 1973
+  },
+  {
+   "w": "uso",
+   "f": 1981
+  },
+  {
+   "w": "todos",
+   "f": 1988
+  },
+  {
+   "w": "los",
+   "f": 2000
+  },
+  {
+   "w": "días",
+   "f": 2005
+  },
+  {
+   "w": "hasta",
+   "f": 2026
+  },
+  {
+   "w": "en",
+   "f": 2032
+  },
+  {
+   "w": "verano",
+   "f": 2036
+  },
+  {
+   "w": "calcetines",
+   "f": 2077
+  },
+  {
+   "w": "otra",
+   "f": 2123
+  },
+  {
+   "w": "vez",
+   "f": 2135
+  },
+  {
+   "w": "en",
+   "f": 2187
+  },
+  {
+   "w": "este",
+   "f": 2195
+  },
+  {
+   "w": "pueblo",
+   "f": 2201
+  },
+  {
+   "w": "si",
+   "f": 2221
+  },
+  {
+   "w": "pones",
+   "f": 2225
+  },
+  {
+   "w": "cara",
+   "f": 2236
+  },
+  {
+   "w": "fea",
+   "f": 2247
+  },
+  {
+   "w": "a",
+   "f": 2257
+  },
+  {
+   "w": "tu",
+   "f": 2260
+  },
+  {
+   "w": "regalo",
+   "f": 2264
+  }
+ ],
+ "groups": [
+  {
+   "t": "En este",
+   "f": 2,
+   "end": 16
+  },
+  {
+   "t": "pueblo",
+   "f": 16,
+   "end": 33
+  },
+  {
+   "t": "si pones",
+   "f": 33,
+   "end": 52
+  },
+  {
+   "t": "cara",
+   "f": 52,
+   "end": 59,
+   "yellow": true
+  },
+  {
+   "t": "fea a",
+   "f": 59,
+   "end": 70,
+   "yellow": true
+  },
+  {
+   "t": "tu",
+   "f": 70,
+   "end": 73
+  },
+  {
+   "t": "regalo...",
+   "f": 73,
+   "end": 107,
+   "yellow": true
+  },
+  {
+   "t": "se",
+   "f": 107,
+   "end": 113
+  },
+  {
+   "t": "escapa",
+   "f": 113,
+   "end": 145,
+   "yellow": true
+  },
+  {
+   "t": "Y la",
+   "f": 145,
+   "end": 155
+  },
+  {
+   "t": "abuela",
+   "f": 155,
+   "end": 169,
+   "yellow": true
+  },
+  {
+   "t": "me",
+   "f": 169,
+   "end": 174
+  },
+  {
+   "t": "regaló",
+   "f": 174,
+   "end": 190
+  },
+  {
+   "t": "esto",
+   "f": 190,
+   "end": 227
+  },
+  {
+   "t": "No",
+   "f": 227,
+   "end": 237
+  },
+  {
+   "t": "pude",
+   "f": 237,
+   "end": 247
+  },
+  {
+   "t": "evitarlo",
+   "f": 247,
+   "end": 292
+  },
+  {
+   "t": "Ay",
+   "f": 332,
+   "end": 340
+  },
+  {
+   "t": "no",
+   "f": 340,
+   "end": 359
+  },
+  {
+   "t": "Atrápalo",
+   "f": 359,
+   "end": 401
+  },
+  {
+   "t": "Plan",
+   "f": 401,
+   "end": 416
+  },
+  {
+   "t": "uno",
+   "f": 416,
+   "end": 439
+  },
+  {
+   "t": "fingir",
+   "f": 439,
+   "end": 454
+  },
+  {
+   "t": "una",
+   "f": 454,
+   "end": 461
+  },
+  {
+   "t": "sonrisa",
+   "f": 461,
+   "end": 506,
+   "yellow": true
+  },
+  {
+   "t": "Esa",
+   "f": 508,
+   "end": 520
+  },
+  {
+   "t": "sonrisa",
+   "f": 520,
+   "end": 539,
+   "yellow": true
+  },
+  {
+   "t": "no la",
+   "f": 539,
+   "end": 551
+  },
+  {
+   "t": "cree",
+   "f": 551,
+   "end": 561
+  },
+  {
+   "t": "ni el",
+   "f": 561,
+   "end": 574
+  },
+  {
+   "t": "perro",
+   "f": 574,
+   "end": 601,
+   "yellow": true
+  },
+  {
+   "t": "Plan",
+   "f": 601,
+   "end": 610
+  },
+  {
+   "t": "dos",
+   "f": 610,
+   "end": 632
+  },
+  {
+   "t": "buscarlo",
+   "f": 632,
+   "end": 650
+  },
+  {
+   "t": "en el",
+   "f": 650,
+   "end": 657
+  },
+  {
+   "t": "árbol",
+   "f": 657,
+   "end": 682,
+   "yellow": true
+  },
+  {
+   "t": "Se había",
+   "f": 682,
+   "end": 694
+  },
+  {
+   "t": "disfrazado",
+   "f": 694,
+   "end": 711
+  },
+  {
+   "t": "de",
+   "f": 711,
+   "end": 716
+  },
+  {
+   "t": "adorno",
+   "f": 716,
+   "end": 744,
+   "yellow": true
+  },
+  {
+   "t": "Y su",
+   "f": 744,
+   "end": 753
+  },
+  {
+   "t": "bolsillo...",
+   "f": 753,
+   "end": 797,
+   "yellow": true
+  },
+  {
+   "t": "se movía",
+   "f": 797,
+   "end": 842
+  },
+  {
+   "t": "Escapó",
+   "f": 847,
+   "end": 861
+  },
+  {
+   "t": "por la",
+   "f": 861,
+   "end": 872
+  },
+  {
+   "t": "ventana",
+   "f": 872,
+   "end": 897
+  },
+  {
+   "t": "Y no",
+   "f": 897,
+   "end": 911
+  },
+  {
+   "t": "iba solo",
+   "f": 911,
+   "end": 942,
+   "yellow": true
+  },
+  {
+   "t": "Calcetines",
+   "f": 942,
+   "end": 982,
+   "yellow": true
+  },
+  {
+   "t": "colonias",
+   "f": 982,
+   "end": 1008
+  },
+  {
+   "t": "un libro",
+   "f": 1008,
+   "end": 1020
+  },
+  {
+   "t": "de",
+   "f": 1020,
+   "end": 1024
+  },
+  {
+   "t": "matemáticas...",
+   "f": 1024,
+   "end": 1067
+  },
+  {
+   "t": "todos",
+   "f": 1067,
+   "end": 1081
+  },
+  {
+   "t": "huyendo",
+   "f": 1081,
+   "end": 1094
+  },
+  {
+   "t": "al",
+   "f": 1094,
+   "end": 1098
+  },
+  {
+   "t": "bosque",
+   "f": 1098,
+   "end": 1121,
+   "yellow": true
+  },
+  {
+   "t": "Mis",
+   "f": 1121,
+   "end": 1132
+  },
+  {
+   "t": "calcetines",
+   "f": 1132,
+   "end": 1167,
+   "yellow": true
+  },
+  {
+   "t": "Vuelvan",
+   "f": 1167,
+   "end": 1212
+  },
+  {
+   "t": "Y ahí",
+   "f": 1229,
+   "end": 1245
+  },
+  {
+   "t": "entendí",
+   "f": 1245,
+   "end": 1275
+  },
+  {
+   "t": "no",
+   "f": 1275,
+   "end": 1282
+  },
+  {
+   "t": "quería",
+   "f": 1282,
+   "end": 1294
+  },
+  {
+   "t": "una",
+   "f": 1294,
+   "end": 1299
+  },
+  {
+   "t": "sonrisa",
+   "f": 1299,
+   "end": 1313,
+   "yellow": true
+  },
+  {
+   "t": "falsa",
+   "f": 1313,
+   "end": 1347
+  },
+  {
+   "t": "Está",
+   "f": 1347,
+   "end": 1356
+  },
+  {
+   "t": "bien",
+   "f": 1356,
+   "end": 1378
+  },
+  {
+   "t": "Me lo",
+   "f": 1378,
+   "end": 1385
+  },
+  {
+   "t": "pongo",
+   "f": 1385,
+   "end": 1430,
+   "yellow": true
+  },
+  {
+   "t": "En el",
+   "f": 1451,
+   "end": 1461
+  },
+  {
+   "t": "bolsillo",
+   "f": 1461,
+   "end": 1480,
+   "yellow": true
+  },
+  {
+   "t": "había",
+   "f": 1480,
+   "end": 1492
+  },
+  {
+   "t": "otro",
+   "f": 1492,
+   "end": 1503
+  },
+  {
+   "t": "regalo",
+   "f": 1503,
+   "end": 1530,
+   "yellow": true
+  },
+  {
+   "t": "Y una",
+   "f": 1530,
+   "end": 1542
+  },
+  {
+   "t": "nota",
+   "f": 1542,
+   "end": 1551,
+   "yellow": true
+  },
+  {
+   "t": "de la",
+   "f": 1551,
+   "end": 1557
+  },
+  {
+   "t": "abuela",
+   "f": 1557,
+   "end": 1592,
+   "yellow": true
+  },
+  {
+   "t": "Solo",
+   "f": 1592,
+   "end": 1604,
+   "yellow": true
+  },
+  {
+   "t": "para",
+   "f": 1604,
+   "end": 1611
+  },
+  {
+   "t": "quien",
+   "f": 1611,
+   "end": 1618
+  },
+  {
+   "t": "se lo",
+   "f": 1618,
+   "end": 1628
+  },
+  {
+   "t": "ponga",
+   "f": 1628,
+   "end": 1663
+  },
+  {
+   "t": "Una",
+   "f": 1663,
+   "end": 1670
+  },
+  {
+   "t": "consola",
+   "f": 1670,
+   "end": 1685,
+   "yellow": true
+  },
+  {
+   "t": "de",
+   "f": 1685,
+   "end": 1691
+  },
+  {
+   "t": "bloques",
+   "f": 1691,
+   "end": 1732
+  },
+  {
+   "t": "Los",
+   "f": 1732,
+   "end": 1739
+  },
+  {
+   "t": "regalos",
+   "f": 1739,
+   "end": 1753
+  },
+  {
+   "t": "feos...",
+   "f": 1753,
+   "end": 1794
+  },
+  {
+   "t": "eran",
+   "f": 1794,
+   "end": 1804
+  },
+  {
+   "t": "una",
+   "f": 1804,
+   "end": 1809
+  },
+  {
+   "t": "prueba",
+   "f": 1809,
+   "end": 1841,
+   "yellow": true
+  },
+  {
+   "t": "Y el",
+   "f": 1841,
+   "end": 1850
+  },
+  {
+   "t": "perro...",
+   "f": 1850,
+   "end": 1886,
+   "yellow": true
+  },
+  {
+   "t": "todavía",
+   "f": 1886,
+   "end": 1904
+  },
+  {
+   "t": "no me",
+   "f": 1904,
+   "end": 1913
+  },
+  {
+   "t": "cree",
+   "f": 1913,
+   "end": 1919
+  },
+  {
+   "t": "la",
+   "f": 1919,
+   "end": 1922
+  },
+  {
+   "t": "sonrisa",
+   "f": 1922,
+   "end": 1959,
+   "yellow": true
+  },
+  {
+   "t": "Ahora",
+   "f": 1959,
+   "end": 1974
+  },
+  {
+   "t": "lo",
+   "f": 1974,
+   "end": 1981
+  },
+  {
+   "t": "uso todos",
+   "f": 1981,
+   "end": 2000
+  },
+  {
+   "t": "los días",
+   "f": 2000,
+   "end": 2027
+  },
+  {
+   "t": "Hasta",
+   "f": 2027,
+   "end": 2033
+  },
+  {
+   "t": "en",
+   "f": 2033,
+   "end": 2036
+  },
+  {
+   "t": "verano",
+   "f": 2036,
+   "end": 2077,
+   "yellow": true
+  },
+  {
+   "t": "Calcetines...",
+   "f": 2077,
+   "end": 2122,
+   "yellow": true
+  },
+  {
+   "t": "otra",
+   "f": 2123,
+   "end": 2135
+  },
+  {
+   "t": "vez",
+   "f": 2135,
+   "end": 2180
+  },
+  {
+   "t": "En este",
+   "f": 2187,
+   "end": 2202
+  },
+  {
+   "t": "pueblo",
+   "f": 2202,
+   "end": 2221
+  },
+  {
+   "t": "si pones",
+   "f": 2221,
+   "end": 2237
+  },
+  {
+   "t": "cara",
+   "f": 2237,
+   "end": 2247,
+   "yellow": true
+  },
+  {
+   "t": "fea a",
+   "f": 2247,
+   "end": 2261,
+   "yellow": true
+  },
+  {
+   "t": "tu",
+   "f": 2261,
+   "end": 2264
+  },
+  {
+   "t": "regalo...",
+   "f": 2264,
+   "end": 2294,
+   "yellow": true
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/regalo/audio/n01.mp3",
+   "from": 2,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n02.mp3",
+   "from": 145,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n03.mp3",
+   "from": 227,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/a01.mp3",
+   "from": 316,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n05.mp3",
+   "from": 401,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/a02.mp3",
+   "from": 508,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n07.mp3",
+   "from": 601,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n08.mp3",
+   "from": 744,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n09.mp3",
+   "from": 847,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n10.mp3",
+   "from": 942,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/m01.mp3",
+   "from": 1121,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n12.mp3",
+   "from": 1229,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/j01.mp3",
+   "from": 1347,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n13.mp3",
+   "from": 1451,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/a03.mp3",
+   "from": 1585,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/j02.mp3",
+   "from": 1660,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n14.mp3",
+   "from": 1732,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n17.mp3",
+   "from": 1841,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n15.mp3",
+   "from": 1959,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/m02.mp3",
+   "from": 2077,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/regalo/audio/n16.mp3",
+   "from": 2187,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 0,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 2,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ojos_pop.mp3",
+   "from": 3,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 45,
+   "volume": 0.12312966262125868,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 48,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 90,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 51,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nieve_pasos.mp3",
+   "from": 66,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 72,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_casa_noche.mp3",
+   "from": 138,
+   "volume": 0.017392527130926087,
+   "durationInFrames": 708,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_regalo.mp3",
+   "from": 141,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 156,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ojos_pop.mp3",
+   "from": 279,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 281,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 288,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 300,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 318,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 330,
+   "volume": 0.0776895649542515,
+   "durationInFrames": 69,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/vaso_cae.mp3",
+   "from": 372,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 402,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/perro_bufido.mp3",
+   "from": 555,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 573,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 579,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_caminar.mp3",
+   "from": 603,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 54,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/parpadeo_cartoon.mp3",
+   "from": 702,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crujido_pan.mp3",
+   "from": 762,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 819,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 849,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 864,
+   "volume": 0.0692408976486792,
+   "durationInFrames": 48,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 894,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/vaso_cae.mp3",
+   "from": 903,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 939,
+   "volume": 0.030928772885469205,
+   "durationInFrames": 273,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 939,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 1008,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 1077,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 1028,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/puerta_cruje.mp3",
+   "from": 1122,
+   "volume": 0.09780536755214077,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 1137,
+   "volume": 0.0776895649542515,
+   "durationInFrames": 72,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tela_correr.mp3",
+   "from": 1125,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_patio.mp3",
+   "from": 1212,
+   "volume": 0.013815375373302689,
+   "durationInFrames": 60,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nieve_pasos.mp3",
+   "from": 1215,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 72,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/fire.wav",
+   "from": 1212,
+   "volume": 0.03470265394641064,
+   "durationInFrames": 519,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/abrazo_calido.mp3",
+   "from": 1419,
+   "volume": 0.24567597568302976,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 1424,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 1431,
+   "volume": 0.027565297849499973,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_nota.mp3",
+   "from": 1499,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/consola_encender.mp3",
+   "from": 1481,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1587,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/consola_encender.mp3",
+   "from": 1662,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1665,
+   "volume": 0.027565297849499973,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/salto_banca.mp3",
+   "from": 1668,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 1740,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1734,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/perro_bufido.mp3",
+   "from": 1908,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 1926,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 30,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_plaza.mp3",
+   "from": 1956,
+   "volume": 0.03470265394641064,
+   "durationInFrames": 117,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pajaros_manana.mp3",
+   "from": 1956,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 117,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_pueblo.mp3",
+   "from": 1995,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 2073,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 255,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_regalo.mp3",
+   "from": 2076,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ojos_pop.mp3",
+   "from": 2159,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 2160,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/estampida_pequena.mp3",
+   "from": 2172,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 2186,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 2190,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/regalo/musica.mp3",
+   "from": 0,
+   "volume": 0.22387211385683395,
+   "fadeIn": 15,
+   "fadeOut": 45,
+   "durationInFrames": 2328,
+   "kind": "musica",
+   "duck": [
+    [
+     2,
+     134
+    ],
+    [
+     145,
+     205
+    ],
+    [
+     227,
+     275
+    ],
+    [
+     333,
+     393
+    ],
+    [
+     401,
+     483
+    ],
+    [
+     508,
+     592
+    ],
+    [
+     601,
+     735
+    ],
+    [
+     744,
+     828
+    ],
+    [
+     847,
+     933
+    ],
+    [
+     942,
+     1117
+    ],
+    [
+     1121,
+     1198
+    ],
+    [
+     1229,
+     1335
+    ],
+    [
+     1347,
+     1402
+    ],
+    [
+     1451,
+     1576
+    ],
+    [
+     1592,
+     1647
+    ],
+    [
+     1662,
+     1720
+    ],
+    [
+     1732,
+     1830
+    ],
+    [
+     1841,
+     1947
+    ],
+    [
+     1959,
+     2057
+    ],
+    [
+     2077,
+     2156
+    ],
+    [
+     2187,
+     2288
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 135,
+   "text": "CARA FEA = TU REGALO SE ESCAPA 🎁",
+   "sub": "en este pueblo es ley",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "f0": 138,
+   "f1": 276,
+   "text": "EL REGALO DE LA ABUELA 👵",
+   "sub": "un suéter… con reno 🦌",
+   "tone": "info"
+  },
+  {
+   "f0": 315,
+   "f1": 396,
+   "text": "¡SE ESCAPÓ! 🏃",
+   "tone": "broken"
+  },
+  {
+   "f0": 399,
+   "f1": 597,
+   "text": "PLAN 1: SONRISA FALSA 😁",
+   "sub": "✕ no se la creyó",
+   "tone": "rule"
+  },
+  {
+   "f0": 600,
+   "f1": 738,
+   "text": "PLAN 2: EL ÁRBOL 🎄",
+   "tone": "rule"
+  },
+  {
+   "f0": 741,
+   "f1": 843,
+   "text": "¿Y ESE BOLSILLO? 👀",
+   "tone": "info"
+  },
+  {
+   "f0": 939,
+   "f1": 1116,
+   "text": "ESTAMPIDA DE REGALOS 🧦📚🎁",
+   "sub": "todos los rechazados",
+   "tone": "title"
+  },
+  {
+   "f0": 1212,
+   "f1": 1344,
+   "text": "BOSQUE DE LOS REGALOS RECHAZADOS 🌲",
+   "tone": "rule"
+  },
+  {
+   "f0": 1347,
+   "f1": 1446,
+   "text": "¿Y SI ME LO PONGO? 🧶",
+   "tone": "title"
+  },
+  {
+   "f0": 1449,
+   "f1": 1656,
+   "text": "EN EL BOLSILLO: 🎮 + 💌",
+   "tone": "info"
+  },
+  {
+   "f0": 1731,
+   "f1": 1836,
+   "text": "ERA UNA PRUEBA 😉",
+   "tone": "rule"
+  },
+  {
+   "f0": 1956,
+   "f1": 2070,
+   "text": "HASTA EN VERANO ☀️🧶",
+   "tone": "broken"
+  },
+  {
+   "f0": 2187,
+   "f1": 2328,
+   "text": "¿QUÉ REGALO TUYO YA SE HABRÍA ESCAPADO? 🎁",
+   "tone": "title"
+  }
+ ],
+ "fx": []
+}

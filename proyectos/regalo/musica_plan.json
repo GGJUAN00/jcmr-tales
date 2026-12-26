@@ -1,0 +1,215 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "christmas holiday orchestral",
+  "sleigh bells",
+  "celesta",
+  "glockenspiel"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "Gancho: la ley",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 10500,
+   "lines": []
+  },
+  {
+   "section_name": "Persecucion en la sala",
+   "positive_local_styles": [
+    "urgent",
+    "chase",
+    "driving percussion",
+    "fast string ostinato",
+    "brass stabs",
+    "adventurous",
+    "energetic",
+    "fast, 140 bpm",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "slow",
+    "calm",
+    "sad"
+   ],
+   "duration_ms": 9400,
+   "lines": []
+  },
+  {
+   "section_name": "El arbol y el bolsillo",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm",
+    "christmas celesta",
+    "sneaky pizzicato"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 8300,
+   "lines": []
+  },
+  {
+   "section_name": "Estampida",
+   "positive_local_styles": [
+    "urgent",
+    "chase",
+    "driving percussion",
+    "fast string ostinato",
+    "brass stabs",
+    "adventurous",
+    "energetic",
+    "fast, 140 bpm",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "slow",
+    "calm",
+    "sad"
+   ],
+   "duration_ms": 12200,
+   "lines": []
+  },
+  {
+   "section_name": "El bosque",
+   "positive_local_styles": [
+    "sad",
+    "tender",
+    "solo piano",
+    "soft cello",
+    "minor key",
+    "sparse",
+    "gentle",
+    "melancholic",
+    "slow, 60-70 bpm",
+    "christmas music box"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "fast",
+    "happy",
+    "loud"
+   ],
+   "duration_ms": 4600,
+   "lines": []
+  },
+  {
+   "section_name": "El abrazo",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling",
+    "christmas",
+    "warm",
+    "celesta"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 7800,
+   "lines": []
+  },
+  {
+   "section_name": "La consola",
+   "positive_local_styles": [
+    "happy",
+    "warm",
+    "uplifting",
+    "major key",
+    "acoustic guitar",
+    "light percussion",
+    "glockenspiel",
+    "joyful",
+    "medium, 110 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "minor key"
+   ],
+   "duration_ms": 4900,
+   "lines": []
+  },
+  {
+   "section_name": "Remates",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 15200,
+   "lines": []
+  },
+  {
+   "section_name": "Bucle",
+   "positive_local_styles": [
+    "playful mysterious sting",
+    "celesta",
+    "pizzicato",
+    "ends on a clear final note",
+    "short sting",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "long fade"
+   ],
+   "duration_ms": 4710,
+   "lines": []
+  }
+ ]
+}

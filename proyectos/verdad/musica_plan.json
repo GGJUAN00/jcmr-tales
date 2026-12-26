@@ -1,0 +1,211 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "christmas holiday orchestral comedy",
+  "sleigh bells",
+  "warm"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "La ley",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 10600,
+   "lines": []
+  },
+  {
+   "section_name": "Mentiras",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 12650,
+   "lines": []
+  },
+  {
+   "section_name": "La bufanda",
+   "positive_local_styles": [
+    "mysterious",
+    "curious",
+    "pizzicato strings",
+    "soft celesta",
+    "sneaky",
+    "minor key",
+    "quiet under narration",
+    "slow to medium, around 80 bpm",
+    "christmas celesta",
+    "mysterious"
+   ],
+   "negative_local_styles": [
+    "happy",
+    "loud",
+    "big drums"
+   ],
+   "duration_ms": 9650,
+   "lines": []
+  },
+  {
+   "section_name": "Verdad o sorpresa",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising",
+    "christmas",
+    "ticking clock"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 13000,
+   "lines": []
+  },
+  {
+   "section_name": "Campanadas",
+   "positive_local_styles": [
+    "wonder",
+    "magical",
+    "awe",
+    "shimmering celesta",
+    "harp glissando",
+    "sweeping strings",
+    "major key",
+    "bright",
+    "medium, 90 bpm",
+    "christmas bells"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "scary"
+   ],
+   "duration_ms": 4700,
+   "lines": []
+  },
+  {
+   "section_name": "La abuela",
+   "positive_local_styles": [
+    "happy",
+    "warm",
+    "uplifting",
+    "major key",
+    "acoustic guitar",
+    "light percussion",
+    "glockenspiel",
+    "joyful",
+    "medium, 110 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "minor key"
+   ],
+   "duration_ms": 13000,
+   "lines": []
+  },
+  {
+   "section_name": "La foto",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling",
+    "christmas",
+    "warm",
+    "celesta"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 6200,
+   "lines": []
+  },
+  {
+   "section_name": "Remate",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 5600,
+   "lines": []
+  },
+  {
+   "section_name": "Bucle",
+   "positive_local_styles": [
+    "playful mysterious sting",
+    "celesta",
+    "pizzicato",
+    "ends on a clear final note",
+    "short sting",
+    "christmas",
+    "sleigh bells"
+   ],
+   "negative_local_styles": [
+    "long fade"
+   ],
+   "duration_ms": 4280,
+   "lines": []
+  }
+ ]
+}

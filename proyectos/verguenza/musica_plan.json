@@ -1,0 +1,152 @@
+{
+ "positive_global_styles": [
+  "instrumental",
+  "cinematic animated film score",
+  "modern family animation",
+  "christmas holiday orchestral comedy",
+  "sleigh bells",
+  "modern family animation",
+  "warm"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "singing",
+  "choir",
+  "lyrics",
+  "EDM",
+  "distortion"
+ ],
+ "sections": [
+  {
+   "section_name": "La ley",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 9400,
+   "lines": []
+  },
+  {
+   "section_name": "Peligros",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 15200,
+   "lines": []
+  },
+  {
+   "section_name": "Sofi",
+   "positive_local_styles": [
+    "tense",
+    "ticking clock",
+    "staccato strings ostinato",
+    "rising",
+    "minor key",
+    "building",
+    "medium-fast, 110 bpm, rising",
+    "christmas",
+    "heartbeat",
+    "romantic tension"
+   ],
+   "negative_local_styles": [
+    "calm",
+    "happy"
+   ],
+   "duration_ms": 11600,
+   "lines": []
+  },
+  {
+   "section_name": "Despegue",
+   "positive_local_styles": [
+    "wonder",
+    "magical",
+    "awe",
+    "shimmering celesta",
+    "harp glissando",
+    "sweeping strings",
+    "major key",
+    "bright",
+    "medium, 90 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "scary"
+   ],
+   "duration_ms": 7100,
+   "lines": []
+  },
+  {
+   "section_name": "El cielo",
+   "positive_local_styles": [
+    "heartfelt",
+    "warm",
+    "piano and strings",
+    "swelling",
+    "bittersweet",
+    "hopeful undertone",
+    "slow, 70 bpm, swelling",
+    "christmas",
+    "warm",
+    "celesta"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "dark",
+    "fast"
+   ],
+   "duration_ms": 6400,
+   "lines": []
+  },
+  {
+   "section_name": "Remate",
+   "positive_local_styles": [
+    "playful",
+    "comedic",
+    "bouncy pizzicato",
+    "bassoon",
+    "woodblock",
+    "staccato woodwinds",
+    "cartoon",
+    "light",
+    "bouncy, 120 bpm",
+    "christmas"
+   ],
+   "negative_local_styles": [
+    "sad",
+    "dark",
+    "epic"
+   ],
+   "duration_ms": 7050,
+   "lines": []
+  }
+ ]
+}

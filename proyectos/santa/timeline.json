@@ -1,0 +1,1826 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 2203,
+ "framesDir": "isla/santa/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "f0": 2,
+   "f1": 158
+  },
+  {
+   "id": "l01",
+   "speaker": "alcalde",
+   "f0": 168,
+   "f1": 272
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "f0": 284,
+   "f1": 423
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "f0": 431,
+   "f1": 537
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "f0": 556,
+   "f1": 702
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "f0": 719,
+   "f1": 805
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "f0": 839,
+   "f1": 933
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "f0": 943,
+   "f1": 1056
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "f0": 1069,
+   "f1": 1273
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "f0": 1288,
+   "f1": 1406
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "f0": 1420,
+   "f1": 1566
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "f0": 1579,
+   "f1": 1680
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "f0": 1702,
+   "f1": 1803
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "f0": 1843,
+   "f1": 1917
+  },
+  {
+   "id": "m02",
+   "speaker": "martin",
+   "f0": 1951,
+   "f1": 2035
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "f0": 2066,
+   "f1": 2162
+  }
+ ],
+ "captions": [
+  {
+   "w": "en",
+   "f": 2
+  },
+  {
+   "w": "este",
+   "f": 9
+  },
+  {
+   "w": "pueblo",
+   "f": 14
+  },
+  {
+   "w": "santa",
+   "f": 36
+  },
+  {
+   "w": "se",
+   "f": 50
+  },
+  {
+   "w": "elige",
+   "f": 55
+  },
+  {
+   "w": "por",
+   "f": 67
+  },
+  {
+   "w": "sorteo",
+   "f": 74
+  },
+  {
+   "w": "este",
+   "f": 98
+  },
+  {
+   "w": "año",
+   "f": 108
+  },
+  {
+   "w": "me",
+   "f": 136
+  },
+  {
+   "w": "tocó",
+   "f": 141
+  },
+  {
+   "w": "y",
+   "f": 168
+  },
+  {
+   "w": "el",
+   "f": 173
+  },
+  {
+   "w": "santa",
+   "f": 180
+  },
+  {
+   "w": "de",
+   "f": 192
+  },
+  {
+   "w": "este",
+   "f": 198
+  },
+  {
+   "w": "año",
+   "f": 207
+  },
+  {
+   "w": "es",
+   "f": 216
+  },
+  {
+   "w": "JC",
+   "f": 240
+  },
+  {
+   "w": "tengo",
+   "f": 284
+  },
+  {
+   "w": "doce",
+   "f": 298
+  },
+  {
+   "w": "años",
+   "f": 310
+  },
+  {
+   "w": "y",
+   "f": 334
+  },
+  {
+   "w": "una",
+   "f": 339
+  },
+  {
+   "w": "sola",
+   "f": 346
+  },
+  {
+   "w": "noche",
+   "f": 354
+  },
+  {
+   "w": "para",
+   "f": 366
+  },
+  {
+   "w": "repartir",
+   "f": 373
+  },
+  {
+   "w": "todo",
+   "f": 392
+  },
+  {
+   "w": "el",
+   "f": 402
+  },
+  {
+   "w": "pueblo",
+   "f": 405
+  },
+  {
+   "w": "problema",
+   "f": 431
+  },
+  {
+   "w": "uno",
+   "f": 450
+  },
+  {
+   "w": "el",
+   "f": 474
+  },
+  {
+   "w": "traje",
+   "f": 479
+  },
+  {
+   "w": "me",
+   "f": 491
+  },
+  {
+   "w": "quedaba",
+   "f": 496
+  },
+  {
+   "w": "gigante",
+   "f": 508
+  },
+  {
+   "w": "problema",
+   "f": 556
+  },
+  {
+   "w": "dos",
+   "f": 570
+  },
+  {
+   "w": "no",
+   "f": 597
+  },
+  {
+   "w": "hay",
+   "f": 602
+  },
+  {
+   "w": "renos",
+   "f": 610
+  },
+  {
+   "w": "hay",
+   "f": 633
+  },
+  {
+   "w": "un",
+   "f": 639
+  },
+  {
+   "w": "perro",
+   "f": 645
+  },
+  {
+   "w": "con",
+   "f": 657
+  },
+  {
+   "w": "cuernos",
+   "f": 664
+  },
+  {
+   "w": "de",
+   "f": 677
+  },
+  {
+   "w": "cartón",
+   "f": 681
+  },
+  {
+   "w": "problema",
+   "f": 719
+  },
+  {
+   "w": "tres",
+   "f": 736
+  },
+  {
+   "w": "la",
+   "f": 762
+  },
+  {
+   "w": "primera",
+   "f": 767
+  },
+  {
+   "w": "chimenea",
+   "f": 781
+  },
+  {
+   "w": "santa",
+   "f": 839
+  },
+  {
+   "w": "por",
+   "f": 868
+  },
+  {
+   "w": "qué",
+   "f": 877
+  },
+  {
+   "w": "santa",
+   "f": 885
+  },
+  {
+   "w": "usa",
+   "f": 897
+  },
+  {
+   "w": "crocs",
+   "f": 906
+  },
+  {
+   "w": "faltaban",
+   "f": 943
+  },
+  {
+   "w": "cien",
+   "f": 965
+  },
+  {
+   "w": "casas",
+   "f": 974
+  },
+  {
+   "w": "y",
+   "f": 1003
+  },
+  {
+   "w": "ya",
+   "f": 1008
+  },
+  {
+   "w": "era",
+   "f": 1014
+  },
+  {
+   "w": "casi",
+   "f": 1020
+  },
+  {
+   "w": "medianoche",
+   "f": 1029
+  },
+  {
+   "w": "la",
+   "f": 1069
+  },
+  {
+   "w": "última",
+   "f": 1076
+  },
+  {
+   "w": "era",
+   "f": 1093
+  },
+  {
+   "w": "la",
+   "f": 1099
+  },
+  {
+   "w": "de",
+   "f": 1103
+  },
+  {
+   "w": "mi",
+   "f": 1105
+  },
+  {
+   "w": "abuela",
+   "f": 1110
+  },
+  {
+   "w": "y",
+   "f": 1134
+  },
+  {
+   "w": "junto",
+   "f": 1139
+  },
+  {
+   "w": "a",
+   "f": 1147
+  },
+  {
+   "w": "su",
+   "f": 1148
+  },
+  {
+   "w": "chimenea",
+   "f": 1153
+  },
+  {
+   "w": "había",
+   "f": 1189
+  },
+  {
+   "w": "unas",
+   "f": 1202
+  },
+  {
+   "w": "botas",
+   "f": 1208
+  },
+  {
+   "w": "rojas",
+   "f": 1220
+  },
+  {
+   "w": "con",
+   "f": 1247
+  },
+  {
+   "w": "nieve",
+   "f": 1254
+  },
+  {
+   "w": "tranquilo",
+   "f": 1288
+  },
+  {
+   "w": "yo",
+   "f": 1329
+  },
+  {
+   "w": "fui",
+   "f": 1336
+  },
+  {
+   "w": "santa",
+   "f": 1344
+  },
+  {
+   "w": "cuarenta",
+   "f": 1358
+  },
+  {
+   "w": "años",
+   "f": 1384
+  },
+  {
+   "w": "el",
+   "f": 1420
+  },
+  {
+   "w": "sorteo",
+   "f": 1428
+  },
+  {
+   "w": "estaba",
+   "f": 1440
+  },
+  {
+   "w": "arreglado",
+   "f": 1450
+  },
+  {
+   "w": "ella",
+   "f": 1481
+  },
+  {
+   "w": "escribía",
+   "f": 1487
+  },
+  {
+   "w": "mi",
+   "f": 1499
+  },
+  {
+   "w": "nombre",
+   "f": 1506
+  },
+  {
+   "w": "en",
+   "f": 1515
+  },
+  {
+   "w": "todos",
+   "f": 1521
+  },
+  {
+   "w": "los",
+   "f": 1533
+  },
+  {
+   "w": "papelitos",
+   "f": 1536
+  },
+  {
+   "w": "ya",
+   "f": 1579
+  },
+  {
+   "w": "estabas",
+   "f": 1586
+  },
+  {
+   "w": "listo",
+   "f": 1601
+  },
+  {
+   "w": "ven",
+   "f": 1625
+  },
+  {
+   "w": "te",
+   "f": 1640
+  },
+  {
+   "w": "enseño",
+   "f": 1644
+  },
+  {
+   "w": "el",
+   "f": 1656
+  },
+  {
+   "w": "truco",
+   "f": 1662
+  },
+  {
+   "w": "el",
+   "f": 1702
+  },
+  {
+   "w": "truco",
+   "f": 1709
+  },
+  {
+   "w": "era",
+   "f": 1719
+  },
+  {
+   "w": "fácil",
+   "f": 1726
+  },
+  {
+   "w": "nunca",
+   "f": 1755
+  },
+  {
+   "w": "repartas",
+   "f": 1767
+  },
+  {
+   "w": "solo",
+   "f": 1785
+  },
+  {
+   "w": "terminamos",
+   "f": 1843
+  },
+  {
+   "w": "a",
+   "f": 1861
+  },
+  {
+   "w": "las",
+   "f": 1866
+  },
+  {
+   "w": "once",
+   "f": 1872
+  },
+  {
+   "w": "y",
+   "f": 1881
+  },
+  {
+   "w": "cincuenta",
+   "f": 1885
+  },
+  {
+   "w": "y",
+   "f": 1898
+  },
+  {
+   "w": "nueve",
+   "f": 1901
+  },
+  {
+   "w": "santa",
+   "f": 1951
+  },
+  {
+   "w": "usa",
+   "f": 1966
+  },
+  {
+   "w": "crocs",
+   "f": 1975
+  },
+  {
+   "w": "lo",
+   "f": 1999
+  },
+  {
+   "w": "sabía",
+   "f": 2007
+  },
+  {
+   "w": "en",
+   "f": 2066
+  },
+  {
+   "w": "este",
+   "f": 2074
+  },
+  {
+   "w": "pueblo",
+   "f": 2080
+  },
+  {
+   "w": "santa",
+   "f": 2102
+  },
+  {
+   "w": "se",
+   "f": 2116
+  },
+  {
+   "w": "elige",
+   "f": 2121
+  },
+  {
+   "w": "por",
+   "f": 2133
+  },
+  {
+   "w": "sorteo",
+   "f": 2140
+  }
+ ],
+ "groups": [
+  {
+   "t": "En este",
+   "f": 2,
+   "end": 14
+  },
+  {
+   "t": "pueblo",
+   "f": 14,
+   "end": 35
+  },
+  {
+   "t": "Santa",
+   "f": 35,
+   "end": 50,
+   "yellow": true
+  },
+  {
+   "t": "se elige",
+   "f": 50,
+   "end": 66
+  },
+  {
+   "t": "por",
+   "f": 66,
+   "end": 73
+  },
+  {
+   "t": "sorteo",
+   "f": 73,
+   "end": 98,
+   "yellow": true
+  },
+  {
+   "t": "Este",
+   "f": 98,
+   "end": 107
+  },
+  {
+   "t": "año...",
+   "f": 107,
+   "end": 136
+  },
+  {
+   "t": "me tocó",
+   "f": 136,
+   "end": 168,
+   "yellow": true
+  },
+  {
+   "t": "Y el",
+   "f": 168,
+   "end": 181
+  },
+  {
+   "t": "Santa",
+   "f": 181,
+   "end": 193,
+   "yellow": true
+  },
+  {
+   "t": "de este",
+   "f": 193,
+   "end": 207
+  },
+  {
+   "t": "año es...",
+   "f": 207,
+   "end": 241
+  },
+  {
+   "t": "JC",
+   "f": 241,
+   "end": 284
+  },
+  {
+   "t": "Tengo",
+   "f": 284,
+   "end": 298
+  },
+  {
+   "t": "doce",
+   "f": 298,
+   "end": 310,
+   "yellow": true
+  },
+  {
+   "t": "años",
+   "f": 310,
+   "end": 334
+  },
+  {
+   "t": "Y una",
+   "f": 334,
+   "end": 346
+  },
+  {
+   "t": "sola",
+   "f": 346,
+   "end": 353
+  },
+  {
+   "t": "noche",
+   "f": 353,
+   "end": 365
+  },
+  {
+   "t": "para",
+   "f": 365,
+   "end": 372
+  },
+  {
+   "t": "repartir",
+   "f": 372,
+   "end": 391
+  },
+  {
+   "t": "todo",
+   "f": 391,
+   "end": 401
+  },
+  {
+   "t": "el",
+   "f": 401,
+   "end": 405
+  },
+  {
+   "t": "pueblo",
+   "f": 405,
+   "end": 431
+  },
+  {
+   "t": "Problema",
+   "f": 431,
+   "end": 451
+  },
+  {
+   "t": "uno el",
+   "f": 451,
+   "end": 479
+  },
+  {
+   "t": "traje",
+   "f": 479,
+   "end": 491
+  },
+  {
+   "t": "me",
+   "f": 491,
+   "end": 496
+  },
+  {
+   "t": "quedaba",
+   "f": 496,
+   "end": 508
+  },
+  {
+   "t": "gigante",
+   "f": 508,
+   "end": 553,
+   "yellow": true
+  },
+  {
+   "t": "Problema",
+   "f": 556,
+   "end": 571
+  },
+  {
+   "t": "dos",
+   "f": 571,
+   "end": 597
+  },
+  {
+   "t": "no hay",
+   "f": 597,
+   "end": 610
+  },
+  {
+   "t": "renos",
+   "f": 610,
+   "end": 633
+  },
+  {
+   "t": "Hay un",
+   "f": 633,
+   "end": 645
+  },
+  {
+   "t": "perro",
+   "f": 645,
+   "end": 657,
+   "yellow": true
+  },
+  {
+   "t": "con",
+   "f": 657,
+   "end": 664
+  },
+  {
+   "t": "cuernos",
+   "f": 664,
+   "end": 677
+  },
+  {
+   "t": "de",
+   "f": 677,
+   "end": 681
+  },
+  {
+   "t": "cartón",
+   "f": 681,
+   "end": 719,
+   "yellow": true
+  },
+  {
+   "t": "Problema",
+   "f": 719,
+   "end": 736
+  },
+  {
+   "t": "tres",
+   "f": 736,
+   "end": 762
+  },
+  {
+   "t": "la",
+   "f": 762,
+   "end": 767
+  },
+  {
+   "t": "primera",
+   "f": 767,
+   "end": 781
+  },
+  {
+   "t": "chimenea",
+   "f": 781,
+   "end": 826,
+   "yellow": true
+  },
+  {
+   "t": "Santa",
+   "f": 839,
+   "end": 868,
+   "yellow": true
+  },
+  {
+   "t": "Por qué",
+   "f": 868,
+   "end": 885
+  },
+  {
+   "t": "Santa",
+   "f": 885,
+   "end": 897,
+   "yellow": true
+  },
+  {
+   "t": "usa Crocs",
+   "f": 897,
+   "end": 942,
+   "yellow": true
+  },
+  {
+   "t": "Faltaban",
+   "f": 943,
+   "end": 965
+  },
+  {
+   "t": "cien",
+   "f": 965,
+   "end": 974
+  },
+  {
+   "t": "casas",
+   "f": 974,
+   "end": 1003
+  },
+  {
+   "t": "Y ya",
+   "f": 1003,
+   "end": 1014
+  },
+  {
+   "t": "era casi",
+   "f": 1014,
+   "end": 1030
+  },
+  {
+   "t": "medianoche",
+   "f": 1030,
+   "end": 1069,
+   "yellow": true
+  },
+  {
+   "t": "La",
+   "f": 1069,
+   "end": 1076
+  },
+  {
+   "t": "última",
+   "f": 1076,
+   "end": 1093
+  },
+  {
+   "t": "era la",
+   "f": 1093,
+   "end": 1103
+  },
+  {
+   "t": "de mi",
+   "f": 1103,
+   "end": 1110
+  },
+  {
+   "t": "abuela",
+   "f": 1110,
+   "end": 1134
+  },
+  {
+   "t": "Y junto",
+   "f": 1134,
+   "end": 1147
+  },
+  {
+   "t": "a su",
+   "f": 1147,
+   "end": 1153
+  },
+  {
+   "t": "chimenea...",
+   "f": 1153,
+   "end": 1189,
+   "yellow": true
+  },
+  {
+   "t": "había",
+   "f": 1189,
+   "end": 1202
+  },
+  {
+   "t": "unas",
+   "f": 1202,
+   "end": 1208
+  },
+  {
+   "t": "botas",
+   "f": 1208,
+   "end": 1220,
+   "yellow": true
+  },
+  {
+   "t": "rojas",
+   "f": 1220,
+   "end": 1247,
+   "yellow": true
+  },
+  {
+   "t": "Con nieve",
+   "f": 1247,
+   "end": 1289
+  },
+  {
+   "t": "Tranquilo",
+   "f": 1289,
+   "end": 1330
+  },
+  {
+   "t": "Yo fui",
+   "f": 1330,
+   "end": 1344
+  },
+  {
+   "t": "Santa",
+   "f": 1344,
+   "end": 1358,
+   "yellow": true
+  },
+  {
+   "t": "cuarenta",
+   "f": 1358,
+   "end": 1385,
+   "yellow": true
+  },
+  {
+   "t": "años",
+   "f": 1385,
+   "end": 1420
+  },
+  {
+   "t": "El",
+   "f": 1420,
+   "end": 1428
+  },
+  {
+   "t": "sorteo",
+   "f": 1428,
+   "end": 1440,
+   "yellow": true
+  },
+  {
+   "t": "estaba",
+   "f": 1440,
+   "end": 1450
+  },
+  {
+   "t": "arreglado",
+   "f": 1450,
+   "end": 1481,
+   "yellow": true
+  },
+  {
+   "t": "ella",
+   "f": 1481,
+   "end": 1487
+  },
+  {
+   "t": "escribía",
+   "f": 1487,
+   "end": 1499
+  },
+  {
+   "t": "mi",
+   "f": 1499,
+   "end": 1506
+  },
+  {
+   "t": "nombre",
+   "f": 1506,
+   "end": 1514
+  },
+  {
+   "t": "en todos",
+   "f": 1514,
+   "end": 1532
+  },
+  {
+   "t": "los",
+   "f": 1532,
+   "end": 1536
+  },
+  {
+   "t": "papelitos",
+   "f": 1536,
+   "end": 1579
+  },
+  {
+   "t": "Ya",
+   "f": 1579,
+   "end": 1586
+  },
+  {
+   "t": "estabas",
+   "f": 1586,
+   "end": 1601
+  },
+  {
+   "t": "listo",
+   "f": 1601,
+   "end": 1625
+  },
+  {
+   "t": "Ven",
+   "f": 1625,
+   "end": 1640
+  },
+  {
+   "t": "te",
+   "f": 1640,
+   "end": 1644
+  },
+  {
+   "t": "enseño",
+   "f": 1644,
+   "end": 1656
+  },
+  {
+   "t": "el truco",
+   "f": 1656,
+   "end": 1701,
+   "yellow": true
+  },
+  {
+   "t": "El truco",
+   "f": 1702,
+   "end": 1719,
+   "yellow": true
+  },
+  {
+   "t": "era fácil",
+   "f": 1719,
+   "end": 1755
+  },
+  {
+   "t": "nunca",
+   "f": 1755,
+   "end": 1767
+  },
+  {
+   "t": "repartas",
+   "f": 1767,
+   "end": 1785
+  },
+  {
+   "t": "solo",
+   "f": 1785,
+   "end": 1830,
+   "yellow": true
+  },
+  {
+   "t": "Terminamos",
+   "f": 1843,
+   "end": 1861
+  },
+  {
+   "t": "a las",
+   "f": 1861,
+   "end": 1872
+  },
+  {
+   "t": "once",
+   "f": 1872,
+   "end": 1882
+  },
+  {
+   "t": "y",
+   "f": 1882,
+   "end": 1885
+  },
+  {
+   "t": "cincuenta",
+   "f": 1885,
+   "end": 1898
+  },
+  {
+   "t": "y nueve",
+   "f": 1898,
+   "end": 1943
+  },
+  {
+   "t": "Santa",
+   "f": 1951,
+   "end": 1966,
+   "yellow": true
+  },
+  {
+   "t": "usa Crocs",
+   "f": 1966,
+   "end": 1999,
+   "yellow": true
+  },
+  {
+   "t": "Lo",
+   "f": 1999,
+   "end": 2006
+  },
+  {
+   "t": "sabía",
+   "f": 2006,
+   "end": 2051
+  },
+  {
+   "t": "En este",
+   "f": 2066,
+   "end": 2081
+  },
+  {
+   "t": "pueblo",
+   "f": 2081,
+   "end": 2102
+  },
+  {
+   "t": "Santa",
+   "f": 2102,
+   "end": 2117,
+   "yellow": true
+  },
+  {
+   "t": "se elige",
+   "f": 2117,
+   "end": 2134
+  },
+  {
+   "t": "por",
+   "f": 2134,
+   "end": 2141
+  },
+  {
+   "t": "sorteo...",
+   "f": 2141,
+   "end": 2171,
+   "yellow": true
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/santa/audio/n01.mp3",
+   "from": 2,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/l01.mp3",
+   "from": 166,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n02.mp3",
+   "from": 284,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n03.mp3",
+   "from": 431,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n04.mp3",
+   "from": 556,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n05.mp3",
+   "from": 719,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/m01.mp3",
+   "from": 839,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n06.mp3",
+   "from": 943,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n07.mp3",
+   "from": 1069,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/a01.mp3",
+   "from": 1286,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n08.mp3",
+   "from": 1420,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/a02.mp3",
+   "from": 1579,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n09.mp3",
+   "from": 1702,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n10.mp3",
+   "from": 1843,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/m02.mp3",
+   "from": 1949,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/santa/audio/n11.mp3",
+   "from": 2066,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/tombola_gira.mp3",
+   "from": 0,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_vuela.mp3",
+   "from": 18,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 3,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_plaza.mp3",
+   "from": 0,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 426,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 45,
+   "volume": 0.03470265394641064,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/redoble.mp3",
+   "from": 102,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 135,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/megafono.mp3",
+   "from": 165,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 279,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_pueblo.mp3",
+   "from": 300,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 405,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 426,
+   "volume": 0.024567597568302967,
+   "durationInFrames": 288,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/gorro_cae.mp3",
+   "from": 483,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/resbalon_boing.mp3",
+   "from": 486,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 552,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ladrido.mp3",
+   "from": 630,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasitos_pantuflas.mp3",
+   "from": 621,
+   "volume": 0.05500000000000001,
+   "durationInFrames": 42,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 669,
+   "volume": 0.0692408976486792,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nieve_pasos.mp3",
+   "from": 717,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 36,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/salto_banca.mp3",
+   "from": 750,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/chimenea_atorado.mp3",
+   "from": 780,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/hollin_caida.mp3",
+   "from": 782,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_casa_noche.mp3",
+   "from": 837,
+   "volume": 0.021895894380442357,
+   "durationInFrames": 102,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/chimenea_atorado.mp3",
+   "from": 858,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/trineo_nieve.mp3",
+   "from": 939,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ladrido.mp3",
+   "from": 954,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick_fuerte.wav",
+   "from": 1002,
+   "volume": 0.1381537537330269,
+   "durationInFrames": 63,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/trineo_nieve.mp3",
+   "from": 1005,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/hollin_caida.mp3",
+   "from": 1089,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_casa_noche.mp3",
+   "from": 1065,
+   "volume": 0.021895894380442357,
+   "durationInFrames": 630,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/fire.wav",
+   "from": 1065,
+   "volume": 0.027565297849499973,
+   "durationInFrames": 630,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/latido.mp3",
+   "from": 1176,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 96,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/bell_pop.wav",
+   "from": 1281,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_nota.mp3",
+   "from": 1416,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1494,
+   "volume": 0.027565297849499973,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/silbido_abuela.mp3",
+   "from": 1656,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/ladrido.mp3",
+   "from": 1674,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/trineo_nieve.mp3",
+   "from": 1695,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 1710,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 1716,
+   "volume": 0.08716912558536125,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/amb_calle.mp3",
+   "from": 1692,
+   "volume": 0.024567597568302967,
+   "durationInFrames": 510,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/campanadas_medianoche.mp3",
+   "from": 1836,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crowd_cheer.wav",
+   "from": 1860,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 1860,
+   "volume": 0.1097394273232884,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 1950,
+   "volume": 0.04368805290983548,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/tombola_gira.mp3",
+   "from": 2058,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_vuela.mp3",
+   "from": 2079,
+   "volume": 0.2189589438044235,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/cascabeles.mp3",
+   "from": 2145,
+   "volume": 0.05500000000000001,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/santa/musica.mp3",
+   "from": 0,
+   "volume": 0.22387211385683395,
+   "fadeIn": 15,
+   "fadeOut": 45,
+   "durationInFrames": 2203,
+   "kind": "musica",
+   "duck": [
+    [
+     2,
+     158
+    ],
+    [
+     168,
+     272
+    ],
+    [
+     284,
+     423
+    ],
+    [
+     431,
+     537
+    ],
+    [
+     556,
+     702
+    ],
+    [
+     719,
+     805
+    ],
+    [
+     839,
+     933
+    ],
+    [
+     943,
+     1056
+    ],
+    [
+     1069,
+     1273
+    ],
+    [
+     1288,
+     1406
+    ],
+    [
+     1420,
+     1566
+    ],
+    [
+     1579,
+     1680
+    ],
+    [
+     1702,
+     1803
+    ],
+    [
+     1843,
+     1917
+    ],
+    [
+     1951,
+     2035
+    ],
+    [
+     2066,
+     2162
+    ]
+   ],
+   "duckDb": -8,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 162,
+   "text": "SANTA SALE POR SORTEO 🎅",
+   "sub": "…y este año me tocó a mí 😳",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "f0": 165,
+   "f1": 351,
+   "text": "EL ELEGIDO: JC",
+   "sub": "12 años · 1 noche",
+   "tone": "info"
+  },
+  {
+   "f0": 426,
+   "f1": 543,
+   "text": "PROBLEMA 1: EL TRAJE",
+   "tone": "broken"
+  },
+  {
+   "f0": 546,
+   "f1": 711,
+   "text": "PROBLEMA 2: SIN RENOS 🦌❌",
+   "sub": "hay un perro",
+   "tone": "broken"
+  },
+  {
+   "f0": 714,
+   "f1": 936,
+   "text": "PROBLEMA 3: LA CHIMENEA",
+   "tone": "broken"
+  },
+  {
+   "f0": 939,
+   "f1": 1062,
+   "text": "100 CASAS · 11:58 ⏰",
+   "tone": "rule"
+  },
+  {
+   "f0": 1170,
+   "f1": 1278,
+   "text": "¿BOTAS ROJAS? 👀",
+   "tone": "info"
+  },
+  {
+   "f0": 1281,
+   "f1": 1410,
+   "text": "LA ABUELA FUE SANTA 40 AÑOS 🎅",
+   "tone": "title"
+  },
+  {
+   "f0": 1413,
+   "f1": 1569,
+   "text": "EL SORTEO ESTABA ARREGLADO 📝",
+   "sub": "todos decían JC",
+   "tone": "rule"
+  },
+  {
+   "f0": 1692,
+   "f1": 1833,
+   "text": "EL TRUCO: NUNCA REPARTAS SOLO 🤝",
+   "tone": "info"
+  },
+  {
+   "f0": 1836,
+   "f1": 1935,
+   "text": "11:59 ✅",
+   "tone": "rule"
+  },
+  {
+   "f0": 2058,
+   "f1": 2203,
+   "text": "¿A QUIÉN ELEGIRÍAS TÚ COMO SANTA? 🎅",
+   "tone": "title"
+  }
+ ],
+ "fx": []
+}

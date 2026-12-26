@@ -1,0 +1,830 @@
+{
+ "title": "En este pueblo, el que pierde una discusión es el hijo",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "¡Hoy mi papá es mi hijo!",
+   "at": 0.02
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "En este pueblo, el que pierde una discusión es el hijo por veinticuatro horas.",
+   "at": 1.65
+  },
+  {
+   "id": "n0r",
+   "speaker": "narrador",
+   "text": "Hoy perdió él. Y la razón estaba escrita en una lista.",
+   "at": 5.47
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "La regla es simple: el que gana se queda con la corbata.",
+   "at": 8.41
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Mi abuela le discutió a mi hermanita. Ahora pide permiso para ir al baño.",
+   "at": 11.19
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Mi tío le discutió al perro. El perro tiene las llaves de la casa.",
+   "at": 14.6
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "¿Y mi mamá? Once años invicta. Nadie se atreve.",
+   "at": 17.65
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "Yo perdí cuatrocientas doce veces. Las tengo anotadas en la nevera.",
+   "at": 20.52
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Hasta esta mañana.",
+   "at": 24.07
+  },
+  {
+   "id": "p01",
+   "speaker": "papa",
+   "text": "[confident] El cielo es verde.",
+   "at": 25.21
+  },
+  {
+   "id": "j01",
+   "speaker": "jc",
+   "text": "[confused] Papá… es azul.",
+   "at": 26.67
+  },
+  {
+   "id": "p02",
+   "speaker": "papa",
+   "text": "[flatly] Ah. Tienes razón. Perdí.",
+   "at": 28.35
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Raro. Mi papá discute hasta con el microondas. Pero la corbata ya estaba en mi cuello.",
+   "at": 30.28
+  },
+  {
+   "id": "j02",
+   "speaker": "jc",
+   "text": "[excited] ¡A dormir a las siete!",
+   "at": 34.77
+  },
+  {
+   "id": "p03",
+   "speaker": "papa",
+   "text": "[whining] ¿Cinco minutos más?",
+   "at": 36.11
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Le serví brócoli: lo escondió en la planta. Le pedí ordenar su cuarto: metió todo debajo de la cama. Y en la tienda se tiró al piso por un cereal con juguete.",
+   "at": 37.82
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "Yo era el rey. Hasta que sonó su teléfono.",
+   "at": 45.25
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "El jefe. Las cuentas. La gotera. Otra vez el jefe.",
+   "at": 47.8
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Ser papá eran cuarenta y siete tareas y cero recreos.",
+   "at": 51.86
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "Las hice todas. Me faltaba una, la última de la lista. Llevaba tres años sin marcar.",
+   "at": 55.18
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Decía: «Jugar con JC».",
+   "at": 60.07
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "Corrí a su cuarto. Quedaban diez minutos. Mi papá estaba en el piso, con mis bloques y dos naves.",
+   "at": 61.98
+  },
+  {
+   "id": "p04",
+   "speaker": "papa",
+   "text": "[softly] ¿Juegas conmigo… papá?",
+   "at": 67.07
+  },
+  {
+   "id": "j03",
+   "speaker": "jc",
+   "text": "[quietly] Tú sabías que el cielo es azul.",
+   "at": 68.76
+  },
+  {
+   "id": "p05",
+   "speaker": "papa",
+   "text": "[warmly] Los papás nunca tienen tiempo. Los hijos, sí.",
+   "at": 70.46
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "Había perdido a propósito.",
+   "at": 73.97
+  },
+  {
+   "id": "n18",
+   "speaker": "narrador",
+   "text": "Apagué el teléfono. Y fueron los mejores diez minutos de los dos.",
+   "at": 75.64
+  },
+  {
+   "id": "n19",
+   "speaker": "narrador",
+   "text": "A las ocho, la corbata volvió a su cuello. Y el teléfono volvió a sonar.",
+   "at": 79.09
+  },
+  {
+   "id": "n20",
+   "speaker": "narrador",
+   "text": "Mi papá miró el teléfono. Me miró a mí.",
+   "at": 83.09
+  },
+  {
+   "id": "p06",
+   "speaker": "papa",
+   "text": "[playfully] Oye, JC… dos más dos son cinco.",
+   "at": 85.16
+  },
+  {
+   "id": "n21",
+   "speaker": "narrador",
+   "text": "En este pueblo, el que pierde una discusión es el hijo por veinticuatro horas.",
+   "at": 88.16
+  },
+  {
+   "id": "n22",
+   "speaker": "narrador",
+   "text": "Y mi papá ya perdió ocho veces este mes.",
+   "at": 91.99
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.2,
+   "text": "MI PAPÁ ES MI HIJO HOY 😳",
+   "tone": "title",
+   "y": 0.115,
+   "scale": 0.84
+  }
+ ],
+ "sfx": [
+  {
+   "name": "amb_patio",
+   "at": 0,
+   "gain": -30,
+   "dur": 30.88
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 3.2,
+   "gain": -26,
+   "dur": 4
+  },
+  {
+   "name": "helice_gorra",
+   "at": 0,
+   "gain": -13,
+   "dur": 1.6
+  },
+  {
+   "name": "pop",
+   "at": 1.7,
+   "gain": -12
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 6.74,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 3.2,
+   "gain": -15
+  },
+  {
+   "name": "corbata_vuela",
+   "at": 9.51,
+   "gain": -9
+  },
+  {
+   "name": "pop_b",
+   "at": 10.16,
+   "gain": -11
+  },
+  {
+   "name": "risas_ninos",
+   "at": 13.11,
+   "gain": -22,
+   "dur": 1.4
+  },
+  {
+   "name": "ladrido",
+   "at": 15.1,
+   "gain": -12
+  },
+  {
+   "name": "llavero_cae",
+   "at": 16.4,
+   "gain": -11
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 17.95,
+   "gain": -13
+  },
+  {
+   "name": "susto_golpe",
+   "at": 19.7,
+   "gain": -13
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 22.72,
+   "gain": -12,
+   "dur": 1
+  },
+  {
+   "name": "riser",
+   "at": 24.07,
+   "gain": -20,
+   "dur": 0.9
+  },
+  {
+   "name": "whoosh_air",
+   "at": 25.13,
+   "gain": -15
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 28.4,
+   "gain": -19,
+   "dur": 0.8
+  },
+  {
+   "name": "corbata_vuela",
+   "at": 29.7,
+   "gain": -8
+  },
+  {
+   "name": "microondas_beep",
+   "at": 31.08,
+   "gain": -13
+  },
+  {
+   "name": "sello",
+   "at": 33.55,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 34.73,
+   "gain": -13
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 36.16,
+   "gain": -17
+  },
+  {
+   "name": "pop_soft",
+   "at": 38.1,
+   "gain": -10
+  },
+  {
+   "name": "papel_crujido",
+   "at": 38.92,
+   "gain": -15,
+   "dur": 0.7
+  },
+  {
+   "name": "deslizar_cama",
+   "at": 41.22,
+   "gain": -13,
+   "dur": 1.3
+  },
+  {
+   "name": "amb_tienda",
+   "at": 42.8,
+   "gain": -24,
+   "dur": 2.450000000000003
+  },
+  {
+   "name": "susto_golpe",
+   "at": 43.15,
+   "gain": -15
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 44.12,
+   "gain": -15
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 46.5,
+   "gain": -9,
+   "dur": 1.15
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 47.8,
+   "gain": -15,
+   "dur": 0.8
+  },
+  {
+   "name": "papel_crujido",
+   "at": 48.8,
+   "gain": -12
+  },
+  {
+   "name": "drip",
+   "at": 49.97,
+   "gain": -6
+  },
+  {
+   "name": "drip",
+   "at": 50.37,
+   "gain": -8
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 50.67,
+   "gain": -10,
+   "dur": 1
+  },
+  {
+   "name": "papel_vuela",
+   "at": 51.91,
+   "gain": -13
+  },
+  {
+   "name": "clock_tick",
+   "at": 52.76,
+   "gain": -14
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 54.21,
+   "gain": -18
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 55.18,
+   "gain": -12,
+   "dur": 0.9
+  },
+  {
+   "name": "latido",
+   "at": 58.26,
+   "gain": -13,
+   "dur": 1.6
+  },
+  {
+   "name": "pop_soft",
+   "at": 60.07,
+   "gain": -14
+  },
+  {
+   "name": "pasos_correr",
+   "at": 61.86,
+   "gain": -13,
+   "dur": 0.95
+  },
+  {
+   "name": "clock_tick",
+   "at": 62.96,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 63.66,
+   "gain": -10
+  },
+  {
+   "name": "coin_cling",
+   "at": 65.68,
+   "gain": -24
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 73.89,
+   "gain": -17
+  },
+  {
+   "name": "apagar",
+   "at": 75.86,
+   "gain": -11
+  },
+  {
+   "name": "risas_ninos",
+   "at": 76.56,
+   "gain": -19,
+   "dur": 2.2
+  },
+  {
+   "name": "whoosh_air",
+   "at": 77.69,
+   "gain": -17
+  },
+  {
+   "name": "corbata_vuela",
+   "at": 79.73,
+   "gain": -9
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 81.44,
+   "gain": -9,
+   "dur": 1.4
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 83.15,
+   "gain": -17,
+   "dur": 1.6
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 87.01,
+   "gain": -19,
+   "dur": 0.8
+  },
+  {
+   "name": "corbata_vuela",
+   "at": 88.56,
+   "gain": -9
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 90.21,
+   "gain": -23,
+   "dur": 2
+  },
+  {
+   "name": "helice_gorra",
+   "at": 93.17,
+   "gain": -14,
+   "dur": 1.3
+  },
+  {
+   "name": "amb_patio",
+   "at": 79.03,
+   "gain": -28,
+   "dur": 15.620000000000005
+  }
+ ],
+ "duration": 94.65,
+ "hud": [
+  {
+   "from": 0,
+   "to": 11.19,
+   "left": "👶 HIJO: PAPÁ",
+   "c0": 86400,
+   "c1": 86391
+  },
+  {
+   "from": 11.19,
+   "to": 14.6,
+   "left": "👶 HIJA: ABUELA",
+   "c0": 69122,
+   "c1": 69118
+  },
+  {
+   "from": 14.6,
+   "to": 17.65,
+   "left": "👶 HIJO: TÍO",
+   "c0": 25265,
+   "c1": 25262
+  },
+  {
+   "from": 17.65,
+   "to": 20.52,
+   "left": "👑 MAMÁ",
+   "right": "INVICTA"
+  },
+  {
+   "from": 20.52,
+   "to": 25.13,
+   "left": "👶 HIJO: JC",
+   "right": "412 VECES"
+  },
+  {
+   "from": 32.8,
+   "to": 45.25,
+   "left": "👶 HIJO: PAPÁ",
+   "c0": 86400,
+   "c1": 50400
+  },
+  {
+   "from": 45.25,
+   "to": 51.86,
+   "left": "👔 PAPÁ: JC",
+   "c0": 46800,
+   "c1": 21600
+  },
+  {
+   "from": 51.86,
+   "to": 56.33,
+   "left": "📋 TAREAS",
+   "n0": 12,
+   "n1": 46,
+   "total": 47
+  },
+  {
+   "from": 56.33,
+   "to": 61.86,
+   "left": "📋 TAREAS",
+   "n0": 46,
+   "n1": 46,
+   "total": 47
+  },
+  {
+   "from": 61.86,
+   "to": 73.89,
+   "left": "👶 HIJO: PAPÁ",
+   "c0": 600,
+   "c1": 576
+  },
+  {
+   "from": 75.56,
+   "to": 79.03,
+   "left": "👶 HIJO: PAPÁ",
+   "c0": 560,
+   "c1": 0
+  },
+  {
+   "from": 88.06,
+   "to": 94.65,
+   "left": "👶 HIJO: PAPÁ",
+   "c0": 86400,
+   "c1": 86393
+  }
+ ],
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 94.65,
+   "y": 0.7
+  }
+ ],
+ "yellow": [
+  "hijo",
+  "razón",
+  "lista",
+  "perdió",
+  "corbata",
+  "perro",
+  "llaves",
+  "invicta",
+  "cuatrocientas",
+  "verde",
+  "azul",
+  "perdí",
+  "microondas",
+  "brócoli",
+  "cama",
+  "cereal",
+  "rey",
+  "teléfono",
+  "jefe",
+  "tareas",
+  "recreos",
+  "tres",
+  "jugar",
+  "diez",
+  "papá?",
+  "propósito",
+  "mejores",
+  "ocho",
+  "cinco"
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Regla",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 17.65
+   },
+   {
+    "name": "Invicta",
+    "emocion": "comedia",
+    "from": 17.65,
+    "to": 24.07
+   },
+   {
+    "name": "Duelo",
+    "emocion": "tension",
+    "from": 24.07,
+    "to": 30.23
+   },
+   {
+    "name": "Reyes",
+    "emocion": "comedia",
+    "from": 30.23,
+    "to": 46.45
+   },
+   {
+    "name": "Tareas",
+    "emocion": "persecucion",
+    "from": 46.45,
+    "to": 56.33
+   },
+   {
+    "name": "Última",
+    "emocion": "triste",
+    "from": 56.33,
+    "to": 61.86
+   },
+   {
+    "name": "Carrera",
+    "emocion": "climax",
+    "from": 61.86,
+    "to": 64.28
+   },
+   {
+    "name": "Juegas",
+    "emocion": "emotivo",
+    "from": 64.28,
+    "to": 75.56
+   },
+   {
+    "name": "Juegan",
+    "emocion": "alegria",
+    "from": 75.56,
+    "to": 81.34
+   },
+   {
+    "name": "Ocho",
+    "emocion": "intriga",
+    "from": 81.34,
+    "to": 88.06
+   },
+   {
+    "name": "Remate",
+    "emocion": "remate",
+    "from": 88.06,
+    "to": 94.65
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Regla",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 0,
+    "dur": 17.65,
+    "src": 42.5
+   },
+   {
+    "seccion": "Invicta",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 17.65,
+    "dur": 6.42,
+    "src": 57.8
+   },
+   {
+    "seccion": "Duelo",
+    "emocion": "tension",
+    "tramo": "dragon-mentiras#1",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 24.07,
+    "dur": 6.16,
+    "src": 0
+   },
+   {
+    "seccion": "Reyes",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 30.23,
+    "dur": 16.22,
+    "src": 3.88
+   },
+   {
+    "seccion": "Tareas",
+    "emocion": "persecucion",
+    "tramo": "reglas-abuela#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 46.45,
+    "dur": 9.88,
+    "src": 47.92
+   },
+   {
+    "seccion": "Última",
+    "emocion": "triste",
+    "tramo": "dragon-mentiras#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 56.33,
+    "dur": 5.53,
+    "src": 10
+   },
+   {
+    "seccion": "Carrera",
+    "emocion": "climax",
+    "tramo": "dragon-mentiras#13",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 61.86,
+    "dur": 2.42,
+    "src": 118.9
+   },
+   {
+    "seccion": "Juegas",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 64.28,
+    "dur": 11.28,
+    "src": 100.9
+   },
+   {
+    "seccion": "Juegan",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 75.56,
+    "dur": 5.78,
+    "src": 122.82
+   },
+   {
+    "seccion": "Ocho",
+    "emocion": "intriga",
+    "tramo": "dragon-mentiras#6",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 81.34,
+    "dur": 6.72,
+    "src": 34.6
+   },
+   {
+    "seccion": "Remate",
+    "emocion": "remate",
+    "tramo": "dragon-mentiras#16",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 88.06,
+    "dur": 6.59,
+    "src": 139.1
+   }
+  ]
+ }
+}

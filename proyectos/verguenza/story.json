@@ -1,0 +1,508 @@
+{
+  "title": "En este pueblo, todos ven tu barra de vergüenza",
+  "names": [
+    "JC",
+    "Martín",
+    "Sofi"
+  ],
+  "style": "pro",
+  "lines": [
+    {
+      "id": "n01",
+      "speaker": "narrador",
+      "text": "En este pueblo, todos ven tu barra de vergüenza.",
+      "at": 0.05
+    },
+    {
+      "id": "n02",
+      "speaker": "narrador",
+      "text": "Si llega a cien, sales disparado al cielo.",
+      "at": 3.36
+    },
+    {
+      "id": "n03",
+      "speaker": "narrador",
+      "text": "La mía estaba en noventa y nueve.",
+      "at": 6.67
+    },
+    {
+      "id": "n04",
+      "speaker": "narrador",
+      "text": "Mi vecino Martín se tropezó con el árbol… y adiós Martín.",
+      "at": 9.43
+    },
+    {
+      "id": "t01",
+      "speaker": "tia",
+      "text": "[excited] ¿Y la novia, JC?",
+      "at": 14.47
+    },
+    {
+      "id": "n05",
+      "speaker": "narrador",
+      "text": "Noventa y nueve coma cinco.",
+      "at": 16.52
+    },
+    {
+      "id": "a01",
+      "speaker": "abuela",
+      "text": "[excited] ¡Miren las fotos de JC en pañal!",
+      "at": 18.99
+    },
+    {
+      "id": "n06",
+      "speaker": "narrador",
+      "text": "Escondí el álbum en el horno.",
+      "at": 22.24
+    },
+    {
+      "id": "n07",
+      "speaker": "narrador",
+      "text": "Y entonces tocaron la puerta. Era Sofi, la vecina que me gusta.",
+      "at": 24.65
+    },
+    {
+      "id": "s01",
+      "speaker": "sofi",
+      "text": "[cheerful] ¡Feliz Navidad, JC!",
+      "at": 29.5
+    },
+    {
+      "id": "j01",
+      "speaker": "jc",
+      "text": "[nervous] Fe… feliz… ¡Navidad de pañal!",
+      "at": 31.92
+    },
+    {
+      "id": "n08",
+      "speaker": "narrador",
+      "text": "Cien.",
+      "at": 36.28
+    },
+    {
+      "id": "n09",
+      "speaker": "narrador",
+      "text": "Pero no subí solo. La barra de Sofi también estaba en noventa y nueve.",
+      "at": 38.65
+    },
+    {
+      "id": "s02",
+      "speaker": "sofi",
+      "text": "[laughs] La mía está así desde que te vi.",
+      "at": 43.31
+    },
+    {
+      "id": "n10",
+      "speaker": "narrador",
+      "text": "Ahora las dos están en cero.",
+      "at": 47.06
+    },
+    {
+      "id": "a02",
+      "speaker": "abuela",
+      "text": "[shouting] ¡Bajen, que traje más fotos!",
+      "at": 49.72
+    },
+    {
+      "id": "n11",
+      "speaker": "narrador",
+      "text": "En este pueblo, todos ven tu barra de vergüenza…",
+      "at": 52.98
+    }
+  ],
+  "duration": 56.75,
+  "sound_words": [],
+  "caption_y": [
+    {
+      "from": 0,
+      "to": 3.33,
+      "y": 0.75
+    },
+    {
+      "from": 6.6,
+      "to": 9.4,
+      "y": 0.75
+    },
+    {
+      "from": 16.4,
+      "to": 18.95,
+      "y": 0.75
+    },
+    {
+      "from": 31.9,
+      "to": 36.2,
+      "y": 0.75
+    },
+    {
+      "from": 38.6,
+      "to": 42,
+      "y": 0.75
+    },
+    {
+      "from": 52.9,
+      "to": 56.8,
+      "y": 0.7
+    }
+  ],
+  "fx": [],
+  "yellow": [
+    "vergüenza",
+    "cien",
+    "noventa",
+    "nueve",
+    "Martín",
+    "adiós",
+    "novia",
+    "pañal",
+    "horno",
+    "Sofi",
+    "gusta",
+    "Navidad",
+    "solo",
+    "cero",
+    "fotos"
+  ],
+  "banners": [
+    {
+      "from": 0,
+      "to": 3.3,
+      "text": "TODOS VEN TU BARRA DE VERGÜENZA 😳",
+      "tone": "title",
+      "y": 0.028,
+      "scale": 0.74
+    },
+    {
+      "from": 3.36,
+      "to": 6.6,
+      "text": "LA LEY: 100% = DESPEGAS 🚀",
+      "tone": "rule"
+    },
+    {
+      "from": 12.3,
+      "to": 14.4,
+      "text": "ADIÓS, MARTÍN 👋🚀",
+      "tone": "broken"
+    },
+    {
+      "from": 14.47,
+      "to": 16.45,
+      "text": "PELIGRO #1: LA TÍA 😬",
+      "tone": "info"
+    },
+    {
+      "from": 18.99,
+      "to": 22.15,
+      "text": "PELIGRO #2: FOTOS EN PAÑAL 👶",
+      "tone": "info"
+    },
+    {
+      "from": 27.3,
+      "to": 29.45,
+      "text": "PELIGRO #3: SOFI 💘",
+      "tone": "info"
+    },
+    {
+      "from": 36.28,
+      "to": 38.6,
+      "text": "100% 🚀",
+      "tone": "broken"
+    },
+    {
+      "from": 38.7,
+      "to": 40.45,
+      "text": "SOFI: 99% 💘",
+      "tone": "rule"
+    },
+    {
+      "from": 47.06,
+      "to": 49.6,
+      "text": "LAS DOS EN 0% 🎆",
+      "tone": "info"
+    },
+    {
+      "from": 52.98,
+      "to": 56.75,
+      "text": "¿EN CUÁNTO ESTÁ TU BARRA HOY? 😳👇",
+      "tone": "title",
+      "y": 0.765,
+      "scale": 0.74
+    }
+  ],
+  "sfx": [
+    {
+      "name": "amb_casa_noche",
+      "at": 0,
+      "gain": -28,
+      "dur": 36.3
+    },
+    {
+      "name": "fire",
+      "at": 0,
+      "gain": -28,
+      "dur": 36.3
+    },
+    {
+      "name": "barra_sube",
+      "at": 0.15,
+      "gain": -10
+    },
+    {
+      "name": "cascabeles",
+      "at": 0.2,
+      "gain": -22
+    },
+    {
+      "name": "riser_burst",
+      "at": 4.6,
+      "gain": -18
+    },
+    {
+      "name": "barra_sube",
+      "at": 7,
+      "gain": -12
+    },
+    {
+      "name": "resbalon_boing",
+      "at": 10.9,
+      "gain": -14
+    },
+    {
+      "name": "barra_sube",
+      "at": 11.4,
+      "gain": -12
+    },
+    {
+      "name": "despegue_cartoon",
+      "at": 12.4,
+      "gain": -8
+    },
+    {
+      "name": "risas_pueblo",
+      "at": 13.2,
+      "gain": -24
+    },
+    {
+      "name": "atrapar",
+      "at": 13.28,
+      "gain": -10
+    },
+    {
+      "name": "barra_sube",
+      "at": 16.3,
+      "gain": -10
+    },
+    {
+      "name": "latido",
+      "at": 16.6,
+      "gain": -16,
+      "dur": 2.2
+    },
+    {
+      "name": "papel_crujido",
+      "at": 19.4,
+      "gain": -16
+    },
+    {
+      "name": "barra_sube",
+      "at": 20.2,
+      "gain": -12
+    },
+    {
+      "name": "camera_shutter",
+      "at": 20.8,
+      "gain": -16
+    },
+    {
+      "name": "whoosh_quick",
+      "at": 22.4,
+      "gain": -16
+    },
+    {
+      "name": "puerta_cierra",
+      "at": 23.2,
+      "gain": -12
+    },
+    {
+      "name": "toc_toc_toc",
+      "at": 25.6,
+      "gain": -10
+    },
+    {
+      "name": "campanita_puerta",
+      "at": 26.9,
+      "gain": -16
+    },
+    {
+      "name": "puerta_cruje",
+      "at": 27,
+      "gain": -18
+    },
+    {
+      "name": "cascabeles",
+      "at": 27.3,
+      "gain": -20
+    },
+    {
+      "name": "latido",
+      "at": 29.5,
+      "gain": -14,
+      "dur": 6.5
+    },
+    {
+      "name": "barra_sube",
+      "at": 32.4,
+      "gain": -10
+    },
+    {
+      "name": "barra_sube",
+      "at": 34.6,
+      "gain": -8
+    },
+    {
+      "name": "riser",
+      "at": 35.2,
+      "gain": -16
+    },
+    {
+      "name": "despegue_cartoon",
+      "at": 37.1,
+      "gain": -6
+    },
+    {
+      "name": "whoosh_air",
+      "at": 38,
+      "gain": -16
+    },
+    {
+      "name": "barra_sube",
+      "at": 40.4,
+      "gain": -10
+    },
+    {
+      "name": "despegue_cartoon",
+      "at": 41.6,
+      "gain": -8
+    },
+    {
+      "name": "fuegos_artificiales",
+      "at": 44,
+      "gain": -20
+    },
+    {
+      "name": "pop",
+      "at": 47.4,
+      "gain": -14
+    },
+    {
+      "name": "pop_b",
+      "at": 47.7,
+      "gain": -14
+    },
+    {
+      "name": "fuegos_artificiales",
+      "at": 47.9,
+      "gain": -14
+    },
+    {
+      "name": "crowd_cheer",
+      "at": 48.4,
+      "gain": -24
+    },
+    {
+      "name": "puerta_cruje",
+      "at": 49.5,
+      "gain": -18
+    },
+    {
+      "name": "papel_crujido",
+      "at": 51.2,
+      "gain": -16
+    },
+    {
+      "name": "cascabeles",
+      "at": 53,
+      "gain": -20
+    },
+    {
+      "name": "barra_sube",
+      "at": 55.6,
+      "gain": -10
+    }
+  ],
+  "music": {
+    "file": "audio/musica.mp3",
+    "gain": -17,
+    "duck": true,
+    "boost": 4,
+    "duckDb": -8,
+    "sections": [
+      {
+        "name": "La ley",
+        "from": 0,
+        "to": 9.4,
+        "emocion": "comedia",
+        "extra": [
+          "christmas",
+          "sleigh bells",
+          "video game bleeps"
+        ]
+      },
+      {
+        "name": "Peligros",
+        "from": 9.4,
+        "to": 24.6,
+        "emocion": "comedia",
+        "extra": [
+          "christmas",
+          "pizzicato",
+          "clumsy bassoon"
+        ]
+      },
+      {
+        "name": "Sofi",
+        "from": 24.6,
+        "to": 36.2,
+        "emocion": "tension",
+        "extra": [
+          "christmas",
+          "heartbeat",
+          "romantic tension"
+        ]
+      },
+      {
+        "name": "Despegue",
+        "from": 36.2,
+        "to": 43.3,
+        "emocion": "asombro",
+        "extra": [
+          "christmas",
+          "soaring",
+          "flight"
+        ]
+      },
+      {
+        "name": "El cielo",
+        "from": 43.3,
+        "to": 49.7,
+        "emocion": "emotivo",
+        "extra": [
+          "christmas",
+          "warm",
+          "celesta",
+          "fireworks"
+        ]
+      },
+      {
+        "name": "Remate",
+        "from": 49.7,
+        "to": 56.75,
+        "emocion": "comedia",
+        "extra": [
+          "christmas",
+          "sleigh bells",
+          "playful"
+        ]
+      }
+    ]
+  }
+}

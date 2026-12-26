@@ -1,0 +1,1036 @@
+{
+ "title": "En este pueblo, la nota que sacas es tu edad",
+ "names": [
+  "JC",
+  "Martín"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "¡Saqué un sesenta y siete, y hoy tengo sesenta y siete años!",
+   "at": 0.02
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "En este pueblo, la nota que sacas es la edad con la que despiertas.",
+   "at": 3.9
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "Y mi abuela esconde un examen sin entregar. Nunca dice por qué.",
+   "at": 7.28
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "El más aplicado del salón sacó noventa y nueve. Ahora se duerme en clase… con permiso.",
+   "at": 10.46
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Martín no estudió. Sacó dos.",
+   "at": 14.38
+  },
+  {
+   "id": "b01",
+   "speaker": "martin",
+   "text": "[whining baby voice] ¡Quiero mi biberón!",
+   "at": 16.39
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "¿Mi papá? Cuatro. Y eso que copió.",
+   "at": 18.1
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "Por eso aquí todos estudiamos para sacar justo doce. Yo también. Pero se me olvidó fallar.",
+   "at": 20.26
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Al principio fue genial. En el bus me dieron el puesto. El director me dijo señor. Y mi mamá…",
+   "at": 25.07
+  },
+  {
+   "id": "m01",
+   "speaker": "mama",
+   "text": "[very polite] ¿Más sopa, don JC?",
+   "at": 30.22
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Pero subir la escalera me tomó cuarenta minutos.",
+   "at": 31.7
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Y en el recreo nadie me pasó el balón.",
+   "at": 34.36
+  },
+  {
+   "id": "k01",
+   "speaker": "martin",
+   "text": "[worried] ¡Cuidado, señor!",
+   "at": 36.44
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "Me senté solo. Y entonces se sentó mi abuela. Ella también tiene sesenta y siete.",
+   "at": 37.73
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "text": "[deadpan] ¿Primera vez?",
+   "at": 41.79
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Me enseñó a bajar escaleras de lado. A hacer trampa en el dominó. Y a dormir con los ojos abiertos.",
+   "at": 42.86
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Y por primera vez, caminamos al mismo paso.",
+   "at": 47.6
+  },
+  {
+   "id": "v01",
+   "speaker": "viejo",
+   "text": "[gently] Abuela… ¿siempre te duele así?",
+   "at": 50.4
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "text": "[softly] Solo cuando te vas muy rápido.",
+   "at": 52.61
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "Yo siempre me iba muy rápido.",
+   "at": 54.84
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Al otro día repetí el examen. Fallé justo lo necesario.",
+   "at": 56.91
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "¡Doce! Corrí a contarle. Pero su cama estaba vacía.",
+   "at": 59.87
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "Y su examen ya no estaba en el cajón.",
+   "at": 62.85
+  },
+  {
+   "id": "n18",
+   "speaker": "narrador",
+   "text": "En el recreo había una niña nueva. Con lentes. Y con un moño.",
+   "at": 65.08
+  },
+  {
+   "id": "g01",
+   "speaker": "nina",
+   "text": "[playful] ¿Juegas, o te duelen las rodillas?",
+   "at": 68.53
+  },
+  {
+   "id": "j01",
+   "speaker": "jc",
+   "text": "[amazed] ¿Abuela?",
+   "at": 71.1
+  },
+  {
+   "id": "n19",
+   "speaker": "narrador",
+   "text": "Guardó ese examen toda la vida… para sacar doce conmigo.",
+   "at": 72.2
+  },
+  {
+   "id": "n20",
+   "speaker": "narrador",
+   "text": "Me ganó nueve a cero.",
+   "at": 75.6
+  },
+  {
+   "id": "g02",
+   "speaker": "nina",
+   "text": "[laughing] ¡Corre, que ahora la rápida soy yo!",
+   "at": 77.21
+  },
+  {
+   "id": "n21",
+   "speaker": "narrador",
+   "text": "Mañana hay otro examen. Y esta vez me voy a concentrar.",
+   "at": 80.35
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.86,
+   "text": "SAQUÉ 67… Y TENGO 67 AÑOS 😳",
+   "tone": "title",
+   "y": 0.115,
+   "scale": 0.82
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0.05,
+   "gain": -15
+  },
+  {
+   "name": "baston_toc",
+   "at": 1.98,
+   "gain": -9
+  },
+  {
+   "name": "baston_toc",
+   "at": 2.88,
+   "gain": -10
+  },
+  {
+   "name": "amb_salon",
+   "at": 3.86,
+   "gain": -27,
+   "dur": 1.8
+  },
+  {
+   "name": "papel_nota",
+   "at": 3.96,
+   "gain": -10
+  },
+  {
+   "name": "ronquidos",
+   "at": 5.65,
+   "gain": -20,
+   "dur": 0.6
+  },
+  {
+   "name": "pop",
+   "at": 6.27,
+   "gain": -6
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 6.35,
+   "gain": -17
+  },
+  {
+   "name": "deslizar_cama",
+   "at": 7.74,
+   "gain": -18,
+   "dur": 0.8
+  },
+  {
+   "name": "papel_crujido",
+   "at": 8.14,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "name": "puerta_cierra",
+   "at": 9.62,
+   "gain": -20
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 11.32,
+   "gain": -14
+  },
+  {
+   "name": "ronquidos",
+   "at": 12.66,
+   "gain": -12,
+   "dur": 1.6
+  },
+  {
+   "name": "papel_nota",
+   "at": 15.54,
+   "gain": -11
+  },
+  {
+   "name": "bebe_risa",
+   "at": 14.54,
+   "gain": -20,
+   "dur": 1
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 16.39,
+   "gain": -19
+  },
+  {
+   "name": "pato_cuac",
+   "at": 18.71,
+   "gain": -15
+  },
+  {
+   "name": "pop_soft",
+   "at": 19.3,
+   "gain": -11
+  },
+  {
+   "name": "risas_ninos",
+   "at": 20.22,
+   "gain": -20,
+   "dur": 2.2
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 20.82,
+   "gain": -15,
+   "dur": 1
+  },
+  {
+   "name": "papel_nota",
+   "at": 23.08,
+   "gain": -12
+  },
+  {
+   "name": "pop",
+   "at": 24.07,
+   "gain": -7
+  },
+  {
+   "name": "silbido_abuela",
+   "at": 25.03,
+   "gain": -20,
+   "dur": 1.2
+  },
+  {
+   "name": "motor_bus",
+   "at": 26.43,
+   "gain": -18,
+   "dur": 1.4
+  },
+  {
+   "name": "sello",
+   "at": 28.47,
+   "gain": -13
+  },
+  {
+   "name": "olla",
+   "at": 29.45,
+   "gain": -18,
+   "dur": 1.2
+  },
+  {
+   "name": "baston_toc",
+   "at": 31.86,
+   "gain": -8
+  },
+  {
+   "name": "baston_toc",
+   "at": 32.41,
+   "gain": -8
+  },
+  {
+   "name": "clock_tick",
+   "at": 32.92,
+   "gain": -8
+  },
+  {
+   "name": "clock_tick",
+   "at": 33.32,
+   "gain": -8
+  },
+  {
+   "name": "pasos_correr",
+   "at": 33.12,
+   "gain": -13,
+   "dur": 0.9
+  },
+  {
+   "name": "timbre_escuela",
+   "at": 34.32,
+   "gain": -20,
+   "dur": 0.8
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 34.32,
+   "gain": -24,
+   "dur": 3
+  },
+  {
+   "name": "whoosh_air",
+   "at": 36.44,
+   "gain": -9
+  },
+  {
+   "name": "bonk_metal",
+   "at": 36.94,
+   "gain": -16
+  },
+  {
+   "name": "suspiro_papel",
+   "at": 37.97,
+   "gain": -15
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 37.57,
+   "gain": -26,
+   "dur": 5
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 38.61,
+   "gain": -13,
+   "dur": 1
+  },
+  {
+   "name": "nariz_ding",
+   "at": 40.91,
+   "gain": -13
+  },
+  {
+   "name": "baston_toc",
+   "at": 42.99,
+   "gain": -10
+  },
+  {
+   "name": "baston_toc",
+   "at": 43.64,
+   "gain": -10
+  },
+  {
+   "name": "click",
+   "at": 44.81,
+   "gain": -6
+  },
+  {
+   "name": "click",
+   "at": 45.21,
+   "gain": -6
+  },
+  {
+   "name": "ronquidos",
+   "at": 46.14,
+   "gain": -13,
+   "dur": 1.3
+  },
+  {
+   "name": "baston_toc",
+   "at": 47.86,
+   "gain": -13
+  },
+  {
+   "name": "baston_toc",
+   "at": 48.46,
+   "gain": -13
+  },
+  {
+   "name": "baston_toc",
+   "at": 49.1,
+   "gain": -13
+  },
+  {
+   "name": "baston_toc",
+   "at": 49.7,
+   "gain": -13
+  },
+  {
+   "name": "latido",
+   "at": 52.51,
+   "gain": -16,
+   "dur": 1.6
+  },
+  {
+   "name": "pasos_correr",
+   "at": 54.54,
+   "gain": -13,
+   "dur": 1.6
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 56.66,
+   "gain": -10,
+   "dur": 1.4
+  },
+  {
+   "name": "sello",
+   "at": 58.74,
+   "gain": -9
+  },
+  {
+   "name": "pop",
+   "at": 59.88,
+   "gain": -7
+  },
+  {
+   "name": "pasos_correr",
+   "at": 60.47,
+   "gain": -12,
+   "dur": 0.9
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 61.32,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "susto_golpe",
+   "at": 62.12,
+   "gain": -19
+  },
+  {
+   "name": "deslizar_cama",
+   "at": 62.91,
+   "gain": -16,
+   "dur": 0.6
+  },
+  {
+   "name": "riser",
+   "at": 63.61,
+   "gain": -22,
+   "dur": 1.2
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 64.96,
+   "gain": -26,
+   "dur": 3
+  },
+  {
+   "name": "ojos_pop",
+   "at": 66.94,
+   "gain": -12
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 67.69,
+   "gain": -13
+  },
+  {
+   "name": "llaves_cuello",
+   "at": 68.5,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 70.9,
+   "gain": -15
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 74.26,
+   "gain": -16
+  },
+  {
+   "name": "papel_nota",
+   "at": 72.22,
+   "gain": -11
+  },
+  {
+   "name": "pistoletazo",
+   "at": 75.81,
+   "gain": -19
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 76.16,
+   "gain": -17,
+   "dur": 1.3
+  },
+  {
+   "name": "pasos_correr",
+   "at": 77.18,
+   "gain": -13,
+   "dur": 3
+  },
+  {
+   "name": "risas_ninos",
+   "at": 77.18,
+   "gain": -19,
+   "dur": 2.6
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 80.31,
+   "gain": -12,
+   "dur": 1.5
+  },
+  {
+   "name": "clock_tick",
+   "at": 82.3,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 82.8,
+   "gain": -10
+  },
+  {
+   "name": "riser",
+   "at": 82.92,
+   "gain": -20,
+   "dur": 0.9
+  }
+ ],
+ "duration": 83.82,
+ "hud": [
+  {
+   "from": 0,
+   "to": 3.86,
+   "left": "🎂 EDAD DE JC",
+   "right": "67"
+  },
+  {
+   "from": 3.86,
+   "to": 6.27,
+   "left": "🎂 EDAD DE JC",
+   "right": "12"
+  },
+  {
+   "from": 6.27,
+   "to": 7.24,
+   "left": "🎂 EDAD DE JC",
+   "right": "67"
+  },
+  {
+   "from": 7.24,
+   "to": 10.42,
+   "left": "🎂 EDAD DE ABUELA",
+   "right": "67"
+  },
+  {
+   "from": 10.42,
+   "to": 14.34,
+   "left": "🎂 EL APLICADO",
+   "right": "99"
+  },
+  {
+   "from": 14.34,
+   "to": 18.06,
+   "left": "🎂 EDAD DE MARTÍN",
+   "right": "2"
+  },
+  {
+   "from": 18.06,
+   "to": 20.22,
+   "left": "🎂 EDAD DE PAPÁ",
+   "right": "4"
+  },
+  {
+   "from": 20.22,
+   "to": 22.98,
+   "left": "🎂 LA EDAD IDEAL",
+   "right": "12"
+  },
+  {
+   "from": 22.98,
+   "to": 24.02,
+   "left": "🎂 EDAD DE JC",
+   "right": "12"
+  },
+  {
+   "from": 24.02,
+   "to": 40.21,
+   "left": "🎂 EDAD DE JC",
+   "right": "67"
+  },
+  {
+   "from": 40.21,
+   "to": 50.15,
+   "left": "🎂 LOS DOS",
+   "right": "67"
+  },
+  {
+   "from": 50.15,
+   "to": 52.41,
+   "left": "🎂 EDAD DE JC",
+   "right": "67"
+  },
+  {
+   "from": 52.41,
+   "to": 54.54,
+   "left": "🎂 EDAD DE ABUELA",
+   "right": "67"
+  },
+  {
+   "from": 54.54,
+   "to": 56.66,
+   "left": "🎂 EDAD DE JC",
+   "right": "12"
+  },
+  {
+   "from": 56.66,
+   "to": 58.39,
+   "left": "🎂 EDAD DE JC",
+   "right": "67"
+  },
+  {
+   "from": 58.39,
+   "to": 64.96,
+   "left": "🎂 EDAD DE JC",
+   "right": "12"
+  },
+  {
+   "from": 64.96,
+   "to": 70.9,
+   "left": "🎂 LA NIÑA NUEVA",
+   "right": "¿?"
+  },
+  {
+   "from": 70.9,
+   "to": 75.56,
+   "left": "🎂 EDAD DE ABUELA",
+   "right": "12"
+  },
+  {
+   "from": 75.56,
+   "to": 77.18,
+   "left": "⚽ JC 0",
+   "right": "ABUELA 9"
+  },
+  {
+   "from": 77.18,
+   "to": 80.31,
+   "left": "🎂 EDAD DE ABUELA",
+   "right": "12"
+  },
+  {
+   "from": 80.31,
+   "to": 83.82,
+   "left": "🎂 EDAD DE JC",
+   "right": "12"
+  }
+ ],
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 1.68,
+   "y": 0.545
+  },
+  {
+   "from": 1.68,
+   "to": 83.82,
+   "y": 0.7
+  }
+ ],
+ "yellow": [
+  "sesenta",
+  "siete,",
+  "siete",
+  "años!",
+  "nota",
+  "edad",
+  "despiertas.",
+  "esconde",
+  "noventa",
+  "nueve.",
+  "permiso.",
+  "dos.",
+  "Cuatro.",
+  "copió.",
+  "doce.",
+  "fallar.",
+  "señor.",
+  "JC?",
+  "cuarenta",
+  "minutos.",
+  "siete.",
+  "vez?",
+  "trampa",
+  "dominó.",
+  "abiertos.",
+  "mismo",
+  "paso.",
+  "rápido.",
+  "necesario.",
+  "¡Doce!",
+  "vacía.",
+  "cajón.",
+  "niña",
+  "lentes.",
+  "moño.",
+  "rodillas?",
+  "¿Abuela?",
+  "doce",
+  "conmigo.",
+  "nueve",
+  "cero.",
+  "rápida",
+  "concentrar."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Gancho",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 10.42
+   },
+   {
+    "name": "Notas",
+    "emocion": "comedia",
+    "from": 10.42,
+    "to": 25.03
+   },
+   {
+    "name": "Genial",
+    "emocion": "alegria",
+    "from": 25.03,
+    "to": 31.66
+   },
+   {
+    "name": "Escalera",
+    "emocion": "intriga",
+    "from": 31.66,
+    "to": 37.57
+   },
+   {
+    "name": "Solo",
+    "emocion": "triste",
+    "from": 37.57,
+    "to": 42.74
+   },
+   {
+    "name": "Lecciones",
+    "emocion": "comedia",
+    "from": 42.74,
+    "to": 47.56
+   },
+   {
+    "name": "Paso",
+    "emocion": "emotivo",
+    "from": 47.56,
+    "to": 54.54
+   },
+   {
+    "name": "Flash",
+    "emocion": "triste",
+    "from": 54.54,
+    "to": 56.66
+   },
+   {
+    "name": "Examen",
+    "emocion": "aventura",
+    "from": 56.66,
+    "to": 61.37
+   },
+   {
+    "name": "Cama",
+    "emocion": "tension",
+    "from": 61.37,
+    "to": 64.96
+   },
+   {
+    "name": "Nina",
+    "emocion": "intriga",
+    "from": 64.96,
+    "to": 70.9
+   },
+   {
+    "name": "Abuela",
+    "emocion": "asombro",
+    "from": 70.9,
+    "to": 72.02
+   },
+   {
+    "name": "Doce",
+    "emocion": "emotivo",
+    "from": 72.02,
+    "to": 75.56
+   },
+   {
+    "name": "Gol",
+    "emocion": "alegria",
+    "from": 75.56,
+    "to": 80.31
+   },
+   {
+    "name": "Otro",
+    "emocion": "remate",
+    "from": 80.31,
+    "to": 83.82
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Gancho",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 10.42,
+    "src": 6
+   },
+   {
+    "seccion": "Notas",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 10.42,
+    "dur": 14.61,
+    "src": 42.5
+   },
+   {
+    "seccion": "Genial",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 25.03,
+    "dur": 6.63,
+    "src": 121.97
+   },
+   {
+    "seccion": "Escalera",
+    "emocion": "intriga",
+    "tramo": "reglas-abuela#1",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 31.66,
+    "dur": 5.91,
+    "src": 0
+   },
+   {
+    "seccion": "Solo",
+    "emocion": "triste",
+    "tramo": "dragon-mentiras#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 37.57,
+    "dur": 5.17,
+    "src": 10
+   },
+   {
+    "seccion": "Lecciones",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 42.74,
+    "dur": 4.82,
+    "src": 44.6
+   },
+   {
+    "seccion": "Paso",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 47.56,
+    "dur": 6.98,
+    "src": 64.02
+   },
+   {
+    "seccion": "Flash",
+    "emocion": "triste",
+    "tramo": "dragon-mentiras#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 54.54,
+    "dur": 2.12,
+    "src": 82.6
+   },
+   {
+    "seccion": "Examen",
+    "emocion": "aventura",
+    "tramo": "dragon-mentiras#8",
+    "exacta": false,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 56.66,
+    "dur": 4.71,
+    "src": 65.2
+   },
+   {
+    "seccion": "Cama",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 61.37,
+    "dur": 3.59,
+    "src": 79.2
+   },
+   {
+    "seccion": "Nina",
+    "emocion": "intriga",
+    "tramo": "dragon-mentiras#6",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 64.96,
+    "dur": 5.94,
+    "src": 34.6
+   },
+   {
+    "seccion": "Abuela",
+    "emocion": "asombro",
+    "tramo": "dragon-mentiras#5",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 70.9,
+    "dur": 1.12,
+    "src": 29.8
+   },
+   {
+    "seccion": "Doce",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 72.02,
+    "dur": 3.54,
+    "src": 100.9
+   },
+   {
+    "seccion": "Gol",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 75.56,
+    "dur": 4.75,
+    "src": 123.85
+   },
+   {
+    "seccion": "Otro",
+    "emocion": "remate",
+    "tramo": "reglas-abuela#13",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 80.31,
+    "dur": 3.51,
+    "src": 83.8
+   }
+  ]
+ }
+}

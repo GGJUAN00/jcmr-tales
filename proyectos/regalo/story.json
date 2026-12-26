@@ -1,0 +1,683 @@
+{
+ "title": "Si pones cara fea a tu regalo, se escapa",
+ "names": [
+  "JC",
+  "Martín"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "En este pueblo, si pones cara fea a tu regalo… se escapa.",
+   "at": 0.05
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "Y la abuela me regaló esto.",
+   "at": 4.84
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "No pude evitarlo.",
+   "at": 7.58
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "text": "[gasps] ¡Ay, no! ¡Atrápalo!",
+   "at": 10.52
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Plan uno: fingir una sonrisa.",
+   "at": 13.37
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "text": "Esa sonrisa no la cree ni el perro.",
+   "at": 16.93
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "Plan dos: buscarlo en el árbol. Se había disfrazado de adorno.",
+   "at": 20.02
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Y su bolsillo… se movía.",
+   "at": 24.79
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Escapó por la ventana. Y no iba solo.",
+   "at": 28.23
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Calcetines, colonias, un libro de matemáticas… todos huyendo al bosque.",
+   "at": 31.4
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "text": "¡Mis calcetines! ¡Vuelvan!",
+   "at": 37.38
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Y ahí entendí: no quería una sonrisa falsa.",
+   "at": 40.98
+  },
+  {
+   "id": "j01",
+   "speaker": "narrador",
+   "text": "Está bien. Me lo pongo.",
+   "at": 44.89
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "En el bolsillo había otro regalo. Y una nota de la abuela.",
+   "at": 48.37
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "text": "[warmly] Solo para quien se lo ponga.",
+   "at": 52.82
+  },
+  {
+   "id": "j02",
+   "speaker": "narrador",
+   "text": "[excited] ¡Una consola de bloques!",
+   "at": 55.34
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "Los regalos feos… eran una prueba.",
+   "at": 57.73
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "Y el perro… todavía no me cree la sonrisa.",
+   "at": 61.35
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Ahora lo uso todos los días. Hasta en verano.",
+   "at": 65.31
+  },
+  {
+   "id": "m02",
+   "speaker": "martin",
+   "text": "¿Calcetines… otra vez?",
+   "at": 69.23
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "En este pueblo, si pones cara fea a tu regalo…",
+   "at": 72.91
+  }
+ ],
+ "sound_words": [],
+ "yellow": [
+  "cara",
+  "fea",
+  "regalo",
+  "escapa",
+  "abuela",
+  "sonrisa",
+  "árbol",
+  "adorno",
+  "bolsillo",
+  "solo",
+  "rechazados",
+  "bosque",
+  "pongo",
+  "nota",
+  "consola",
+  "prueba",
+  "verano",
+  "perro",
+  "calcetines"
+ ],
+ "caption_y": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 4.5,
+   "text": "CARA FEA = TU REGALO SE ESCAPA 🎁",
+   "sub": "en este pueblo es ley",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "from": 4.6,
+   "to": 9.2,
+   "text": "EL REGALO DE LA ABUELA 👵",
+   "sub": "un suéter… con reno 🦌",
+   "tone": "info"
+  },
+  {
+   "from": 10.5,
+   "to": 13.2,
+   "text": "¡SE ESCAPÓ! 🏃",
+   "tone": "broken"
+  },
+  {
+   "from": 13.3,
+   "to": 19.9,
+   "text": "PLAN 1: SONRISA FALSA 😁",
+   "sub": "✕ no se la creyó",
+   "tone": "rule"
+  },
+  {
+   "from": 20,
+   "to": 24.6,
+   "text": "PLAN 2: EL ÁRBOL 🎄",
+   "tone": "rule"
+  },
+  {
+   "from": 24.7,
+   "to": 28.1,
+   "text": "¿Y ESE BOLSILLO? 👀",
+   "tone": "info"
+  },
+  {
+   "from": 31.3,
+   "to": 37.2,
+   "text": "ESTAMPIDA DE REGALOS 🧦📚🎁",
+   "sub": "todos los rechazados",
+   "tone": "title"
+  },
+  {
+   "from": 40.4,
+   "to": 44.8,
+   "text": "BOSQUE DE LOS REGALOS RECHAZADOS 🌲",
+   "tone": "rule"
+  },
+  {
+   "from": 44.9,
+   "to": 48.2,
+   "text": "¿Y SI ME LO PONGO? 🧶",
+   "tone": "title"
+  },
+  {
+   "from": 48.3,
+   "to": 55.2,
+   "text": "EN EL BOLSILLO: 🎮 + 💌",
+   "tone": "info"
+  },
+  {
+   "from": 57.7,
+   "to": 61.2,
+   "text": "ERA UNA PRUEBA 😉",
+   "tone": "rule"
+  },
+  {
+   "from": 65.2,
+   "to": 69,
+   "text": "HASTA EN VERANO ☀️🧶",
+   "tone": "broken"
+  },
+  {
+   "from": 72.9,
+   "to": 77.61,
+   "text": "¿QUÉ REGALO TUYO YA SE HABRÍA ESCAPADO? 🎁",
+   "tone": "title"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "cascabeles",
+   "at": 0,
+   "gain": -22
+  },
+  {
+   "name": "tela_correr",
+   "at": 0.05,
+   "gain": -9
+  },
+  {
+   "name": "ojos_pop",
+   "at": 0.1,
+   "gain": -14
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 1.5,
+   "gain": -13
+  },
+  {
+   "name": "amb_calle",
+   "at": 1.6,
+   "gain": -26,
+   "dur": 3
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 1.7,
+   "gain": -16
+  },
+  {
+   "name": "nieve_pasos",
+   "at": 2.2,
+   "gain": -20,
+   "dur": 2.4
+  },
+  {
+   "name": "amb_casa_noche",
+   "at": 4.6,
+   "gain": -30,
+   "dur": 23.6
+  },
+  {
+   "name": "papel_regalo",
+   "at": 4.7,
+   "gain": -12
+  },
+  {
+   "name": "cascabeles",
+   "at": 5.2,
+   "gain": -24
+  },
+  {
+   "name": "ojos_pop",
+   "at": 9.3,
+   "gain": -8
+  },
+  {
+   "name": "pop_soft",
+   "at": 9.35,
+   "gain": -12
+  },
+  {
+   "name": "tela_correr",
+   "at": 9.6,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_short",
+   "at": 10,
+   "gain": -14
+  },
+  {
+   "name": "tela_correr",
+   "at": 10.6,
+   "gain": -11
+  },
+  {
+   "name": "pasos_correr",
+   "at": 11,
+   "gain": -17,
+   "dur": 2.3
+  },
+  {
+   "name": "vaso_cae",
+   "at": 12.4,
+   "gain": -20
+  },
+  {
+   "name": "tela_correr",
+   "at": 13.4,
+   "gain": -16
+  },
+  {
+   "name": "perro_bufido",
+   "at": 18.5,
+   "gain": -9
+  },
+  {
+   "name": "tela_correr",
+   "at": 19.1,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 19.3,
+   "gain": -12
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 20.1,
+   "gain": -20,
+   "dur": 1.8
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 23.4,
+   "gain": -14
+  },
+  {
+   "name": "crujido_pan",
+   "at": 25.4,
+   "gain": -18
+  },
+  {
+   "name": "bell_pop",
+   "at": 27.3,
+   "gain": -14
+  },
+  {
+   "name": "tela_correr",
+   "at": 28.3,
+   "gain": -11
+  },
+  {
+   "name": "pasos_correr",
+   "at": 28.8,
+   "gain": -18,
+   "dur": 1.6
+  },
+  {
+   "name": "whoosh_air",
+   "at": 29.8,
+   "gain": -9
+  },
+  {
+   "name": "vaso_cae",
+   "at": 30.1,
+   "gain": -18
+  },
+  {
+   "name": "amb_calle",
+   "at": 31.3,
+   "gain": -25,
+   "dur": 9.1
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 31.3,
+   "gain": -9
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 33.6,
+   "gain": -11
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 35.9,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 34.25,
+   "gain": -12
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 37.4,
+   "gain": -15
+  },
+  {
+   "name": "pasos_correr",
+   "at": 37.9,
+   "gain": -17,
+   "dur": 2.4
+  },
+  {
+   "name": "tela_correr",
+   "at": 37.5,
+   "gain": -14
+  },
+  {
+   "name": "amb_patio",
+   "at": 40.4,
+   "gain": -32,
+   "dur": 2
+  },
+  {
+   "name": "nieve_pasos",
+   "at": 40.5,
+   "gain": -14,
+   "dur": 2.4
+  },
+  {
+   "name": "fire",
+   "at": 40.4,
+   "gain": -24,
+   "dur": 17.3
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 47.3,
+   "gain": -7
+  },
+  {
+   "name": "pop",
+   "at": 47.45,
+   "gain": -12
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 47.7,
+   "gain": -26
+  },
+  {
+   "name": "papel_nota",
+   "at": 49.95,
+   "gain": -12
+  },
+  {
+   "name": "consola_encender",
+   "at": 49.35,
+   "gain": -10
+  },
+  {
+   "name": "cascabeles",
+   "at": 52.9,
+   "gain": -22
+  },
+  {
+   "name": "consola_encender",
+   "at": 55.4,
+   "gain": -14
+  },
+  {
+   "name": "risas_ninos",
+   "at": 55.5,
+   "gain": -26
+  },
+  {
+   "name": "salto_banca",
+   "at": 55.6,
+   "gain": -18
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 58,
+   "gain": -18
+  },
+  {
+   "name": "cascabeles",
+   "at": 57.8,
+   "gain": -20
+  },
+  {
+   "name": "perro_bufido",
+   "at": 63.6,
+   "gain": -8
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 64.2,
+   "gain": -20,
+   "dur": 1
+  },
+  {
+   "name": "amb_plaza",
+   "at": 65.2,
+   "gain": -24,
+   "dur": 3.9
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 65.2,
+   "gain": -26,
+   "dur": 3.9
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 66.5,
+   "gain": -22
+  },
+  {
+   "name": "amb_calle",
+   "at": 69.1,
+   "gain": -26,
+   "dur": 8.5
+  },
+  {
+   "name": "papel_regalo",
+   "at": 69.2,
+   "gain": -14
+  },
+  {
+   "name": "ojos_pop",
+   "at": 71.95,
+   "gain": -8
+  },
+  {
+   "name": "pop_soft",
+   "at": 72,
+   "gain": -14
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 72.4,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 72.85,
+   "gain": -12
+  },
+  {
+   "name": "cascabeles",
+   "at": 73,
+   "gain": -22
+  }
+ ],
+ "fx": [],
+ "duration": 77.61,
+ "music": {
+  "file": "audio/musica.mp3",
+  "gain": -17,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -8,
+  "sections": [
+   {
+    "name": "Gancho: la ley",
+    "from": 0,
+    "to": 10.5,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "Persecucion en la sala",
+    "from": 10.5,
+    "to": 19.9,
+    "emocion": "persecucion",
+    "extra": [
+     "christmas",
+     "sleigh bells"
+    ]
+   },
+   {
+    "name": "El arbol y el bolsillo",
+    "from": 19.9,
+    "to": 28.2,
+    "emocion": "intriga",
+    "extra": [
+     "christmas celesta",
+     "sneaky pizzicato"
+    ]
+   },
+   {
+    "name": "Estampida",
+    "from": 28.2,
+    "to": 40.4,
+    "emocion": "persecucion",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "galloping"
+    ]
+   },
+   {
+    "name": "El bosque",
+    "from": 40.4,
+    "to": 45,
+    "emocion": "triste",
+    "extra": [
+     "christmas music box",
+     "soft"
+    ]
+   },
+   {
+    "name": "El abrazo",
+    "from": 45,
+    "to": 52.8,
+    "emocion": "emotivo",
+    "extra": [
+     "christmas",
+     "warm",
+     "celesta"
+    ]
+   },
+   {
+    "name": "La consola",
+    "from": 52.8,
+    "to": 57.7,
+    "emocion": "alegria",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "Remates",
+    "from": 57.7,
+    "to": 72.9,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "playful"
+    ]
+   },
+   {
+    "name": "Bucle",
+    "from": 72.9,
+    "to": 77.61,
+    "emocion": "remate",
+    "extra": [
+     "christmas",
+     "sleigh bells"
+    ]
+   }
+  ]
+ }
+}

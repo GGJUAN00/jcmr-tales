@@ -1,0 +1,15 @@
+[
+ {"name": "coin_cling", "text": "single bright gold coin cling, cartoon cash register ding, short and crisp", "dur": 1},
+ {"name": "sello", "text": "heavy rubber stamp slamming on paper on a wooden bank counter, one thump", "dur": 1},
+ {"name": "lluvia_monedas", "text": "hundreds of gold coins raining and pouring onto the ground, jingling cascade, cartoon jackpot", "dur": 5},
+ {"name": "inflar_cara", "text": "cartoon cheeks puffing up like a balloon, comedic rubbery inflating squeak", "dur": 1.5},
+ {"name": "frasco_pop", "text": "big glass jar lid pops open with a cork pop and magical whoosh of air", "dur": 1.5},
+ {"name": "banco_revienta", "text": "metal bank vault door bursting open from pressure, creak, bang, then coins spilling", "dur": 3},
+ {"name": "amb_banco", "text": "quiet old bank lobby ambience, soft clock ticking, faint paper shuffling, hushed murmurs", "dur": 12},
+ {"name": "amb_plaza", "text": "small town square outdoor ambience with a waiting crowd murmuring, light wind, birds", "dur": 12},
+ {"name": "redoble", "text": "snare drum roll building suspense, ending with a cymbal crash", "dur": 3},
+ {"name": "pato_cuac", "text": "rubber duck squeak quacks twice, comedic", "dur": 1},
+ {"name": "risas_pueblo", "text": "whole crowd of people bursting into happy laughter together outdoors, joyful", "dur": 5},
+ {"name": "resbalon_boing", "text": "cartoon slip on a banana peel, whoosh then a boing and soft thud", "dur": 1.5},
+ {"name": "estornudo", "text": "woman sneezes loudly, achoo, followed by a party confetti popper burst", "dur": 2}
+]

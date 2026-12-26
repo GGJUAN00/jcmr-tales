@@ -1,5 +1,11 @@
 # Bitácora
 
+## 26 de diciembre de 2026
+
+- **Nicho nuevo propuesto:** recuerdos de infancia con giro. Más de 100 búsquedas y unos 240 canales medidos ([guía](investigacion/guias/recuerdos-infancia.md)).
+- **«Saqué 67 en el examen»** es el video más visto del canal: 3.100 vistas en unas 7 horas.
+- **Descartado:** el sketch de la gorra, antes de publicarse.
+
 ## 22 de diciembre de 2026
 
 - **«Saqué 67 en el examen»** terminado: 83,8 segundos, 3,2 palabras por segundo, un plano nuevo cada 1,5 segundos. Programado para el sábado, 26 de diciembre, 11:00 a. m.

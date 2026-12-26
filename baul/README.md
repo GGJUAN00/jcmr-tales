@@ -4,6 +4,14 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| ¡Saqué 67 en el examen… y hoy tengo 67 AÑOS! 😳👴 | 26 dic 2026 | 131 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sesentaysiete) | [Ver](https://youtu.be/Mr-9xCYn2K8) |
+| Hoy mi papá es mi HIJO… y la razón estaba en una lista 😳👔 | 25 dic 2026 | 155 MB | 25 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-papahijo) | [Ver](https://youtu.be/fzqTJureaA4) |
+| Hay 23 COPIAS de mí… y mi familia las PREFIERE 😳 | 25 dic 2026 | 166 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-copias) | [Ver](https://youtu.be/Z8PrwTlnZ5Y) |
+| En este pueblo, en Nochebuena NADIE puede MENTIR 🎄😳 | 24 dic 2026 | 105 MB | 21 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-verdad) | [Ver](https://youtu.be/BXUuS7681kM) |
+| Todos ven tu barra de VERGÜENZA… y la mía está al 99% 😳🚀 | 24 dic 2026 | 81 MB | 15 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-verguenza) | [Ver](https://youtu.be/xZ-VGVOby2E) |
+| Si pones CARA FEA a tu regalo… se ESCAPA 🎁😳 | 23 dic 2026 | 91 MB | 20 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-regalo) | [Ver](https://youtu.be/KGRxS0B1cRM) |
+| En este pueblo, SANTA sale por sorteo… y me tocó a mí 🎅😳 | 23 dic 2026 | 81 MB | 20 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-santa) | [Ver](https://youtu.be/7axJ0914COs) |
+| En este mundo, REÍRSE cuesta dinero… y yo debo mil 💰😂 | 22 dic 2026 | 118 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-risa) | [Ver](https://youtu.be/xZipJJfDtro) |
 | En este mundo, los ABUELOS son los más rápidos… y yo tengo 12 👵⚡ | 22 dic 2026 | 99 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-abuelos) | [Ver](https://youtu.be/GrUgMkp1_tw) |
 | Mi superpoder es rebobinar 3 segundos… y lo usé 41 veces ⏪😱 | 21 dic 2026 | 115 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-rebobinar) | [Ver](https://youtu.be/94Ghi9JCNC4) |
 | Mi SOMBRA se fue de vacaciones… y me dejó una nota 😳🏖️ | 21 dic 2026 | 101 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sombra) | [Ver](https://youtu.be/oz-Uca5_qEA) |
@@ -12,14 +20,3 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 | Un botón que NO debería existir… y el portero sabe por qué 😨🛗 | 19 dic 2026 | 109 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-boton-13) | [Ver](https://youtu.be/bTxJk3ZOuO0) |
 | Una nube se COME los colores… y está prohibido hacer ruido 😱🌫️ | 19 dic 2026 | 158 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-bruma-largo) | [Ver](https://youtu.be/69RXXBOOyMw) |
 | Piloto: Isla Guacamaya | 17 dic 2026 | 59 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-piloto_isla_guacamaya) | — |
-
-## Guardados en privado hasta su estreno
-
-- En este mundo, REÍRSE cuesta dinero… y yo debo mil 💰😂 — 22 dic 2026
-- En este pueblo, SANTA sale por sorteo… y me tocó a mí 🎅😳 — 23 dic 2026
-- Si pones CARA FEA a tu regalo… se ESCAPA 🎁😳 — 23 dic 2026
-- Todos ven tu barra de VERGÜENZA… y la mía está al 99% 😳🚀 — 24 dic 2026
-- En este pueblo, en Nochebuena NADIE puede MENTIR 🎄😳 — 24 dic 2026
-- Hay 23 COPIAS de mí… y mi familia las PREFIERE 😳 — 25 dic 2026
-- Hoy mi papá es mi HIJO… y la razón estaba en una lista 😳👔 — 25 dic 2026
-- ¡Saqué 67 en el examen… y hoy tengo 67 AÑOS! 😳👴 — 26 dic 2026

@@ -1,0 +1,10 @@
+[
+ {"name": "tombola_gira", "text": "lottery drum spinning with paper slips tumbling inside, then stops with a click", "dur": 2},
+ {"name": "papel_vuela", "text": "small paper slip fluttering through the air toward the listener, light whoosh", "dur": 1.2},
+ {"name": "chimenea_atorado", "text": "someone stuck in a brick chimney, muffled grunts and kicking feet on bricks, comedic", "dur": 2},
+ {"name": "hollin_caida", "text": "falling down a chimney with a soft thump and a puff of soot dust, cartoon", "dur": 1.5},
+ {"name": "trineo_nieve", "text": "wooden sled sliding fast over snow with jingling sleigh bells", "dur": 2.5},
+ {"name": "campanadas_medianoche", "text": "town clock tower bell chiming at midnight, festive, with distant cheers", "dur": 3},
+ {"name": "gorro_cae", "text": "floppy fabric hat flopping down over someone's face, soft comedic flump", "dur": 0.8},
+ {"name": "silbido_abuela", "text": "grandma whistling a short sharp two-note whistle to call a dog", "dur": 1}
+]

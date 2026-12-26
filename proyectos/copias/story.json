@@ -1,0 +1,998 @@
+{
+ "title": "En este pueblo, si dices «ya voy» y no vas, aparece otro tú",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "¡Hay veintitrés copias de mí en mi casa!",
+   "at": 0.02
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "En este pueblo, si dices «ya voy» y no vas, aparece otro tú. Y ese sí va.",
+   "at": 2.18
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "La número uno sale cada domingo con una flor. Y nadie sabe adónde.",
+   "at": 6.92
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Mi tío le dijo «ya voy» al gimnasio. Su copia ya tiene abdominales.",
+   "at": 10.69
+  },
+  {
+   "id": "n05",
+   "speaker": "narrador",
+   "text": "Mi papá se lo dijo a la gotera. La gotera está arreglada. Él sigue en el sofá.",
+   "at": 14.67
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "¿El plomero? Trescientas copias. Y todas llegan tarde.",
+   "at": 18.32
+  },
+  {
+   "id": "n07",
+   "speaker": "narrador",
+   "text": "¿Y mi mamá? Cero. Mi mamá siempre va.",
+   "at": 21.19
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Yo estaba feliz. La siete saca la basura. La doce hace mi tarea. La quince se baña por mí.",
+   "at": 23.51
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Pero la doce sacó la mejor nota, y mi mamá la pegó en la nevera.",
+   "at": 28.95
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Y a la quince no la soltaba.",
+   "at": 32.46
+  },
+  {
+   "id": "m01",
+   "speaker": "mama",
+   "text": "[delighted] ¡Este sí huele rico!",
+   "at": 34.24
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "Esa noche nos llamó a cenar.",
+   "at": 36.03
+  },
+  {
+   "id": "m02",
+   "speaker": "mama",
+   "text": "[shouting] ¡A comer!",
+   "at": 37.55
+  },
+  {
+   "id": "j01",
+   "speaker": "jc",
+   "text": "[lazily] ¡Ya voy!",
+   "at": 38.41
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Veinticuatro.",
+   "at": 39.72
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Cuando llegué, no quedaba ni una silla.",
+   "at": 40.53
+  },
+  {
+   "id": "j02",
+   "speaker": "jc",
+   "text": "[desperate] ¡Mamá! ¡El de verdad soy yo!",
+   "at": 42.78
+  },
+  {
+   "id": "m03",
+   "speaker": "mama",
+   "text": "[gently] Mi amor… el de verdad es el que nunca viene.",
+   "at": 44.73
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "Auch.",
+   "at": 47.65
+  },
+  {
+   "id": "n15",
+   "speaker": "narrador",
+   "text": "Al otro día era domingo. La número uno cortó una flor… y esta vez la seguí.",
+   "at": 48.48
+  },
+  {
+   "id": "n16",
+   "speaker": "narrador",
+   "text": "Cruzó el pueblo, tocó una puerta, y abrió mi abuela.",
+   "at": 52.69
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "text": "[warmly] ¡Puntual, como siempre!",
+   "at": 55.52
+  },
+  {
+   "id": "n17",
+   "speaker": "narrador",
+   "text": "Adentro había flores de todos los domingos. Y la mesa puesta para dos.",
+   "at": 57.37
+  },
+  {
+   "id": "n18",
+   "speaker": "narrador",
+   "text": "Hace tres años me preguntó: «¿Vienes el domingo?». Y yo le dije…",
+   "at": 61.11
+  },
+  {
+   "id": "j03",
+   "speaker": "jc",
+   "text": "[quietly] Ya voy.",
+   "at": 64.22
+  },
+  {
+   "id": "n19",
+   "speaker": "narrador",
+   "text": "Fue el primero de todos.",
+   "at": 65.19
+  },
+  {
+   "id": "n20",
+   "speaker": "narrador",
+   "text": "Mi copia me vio. Me dio la flor. Y desapareció.",
+   "at": 66.65
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "text": "[softly] Por fin vino el que yo esperaba.",
+   "at": 69.79
+  },
+  {
+   "id": "j04",
+   "speaker": "jc",
+   "text": "[surprised] ¿Sabías que no era yo?",
+   "at": 71.76
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "text": "[laughing] ¡Claro! Ese sí lavaba los platos.",
+   "at": 73.22
+  },
+  {
+   "id": "n21",
+   "speaker": "narrador",
+   "text": "Ese día los lavé yo. Y por cada «ya voy» que cumplía, una copia se iba.",
+   "at": 76.57
+  },
+  {
+   "id": "n22",
+   "speaker": "narrador",
+   "text": "Solo dejé a la doce. Por la tarea.",
+   "at": 80.45
+  },
+  {
+   "id": "n23",
+   "speaker": "narrador",
+   "text": "Y esa noche cociné yo.",
+   "at": 82.21
+  },
+  {
+   "id": "j05",
+   "speaker": "jc",
+   "text": "[shouting happily] ¡Mamá! ¡A comer!",
+   "at": 83.64
+  },
+  {
+   "id": "m04",
+   "speaker": "mama",
+   "text": "[relaxed] Ya voy.",
+   "at": 85.04
+  },
+  {
+   "id": "n24",
+   "speaker": "narrador",
+   "text": "Y por primera vez hubo dos mamás. Una, por fin, sentada.",
+   "at": 86.18
+  },
+  {
+   "id": "n25",
+   "speaker": "narrador",
+   "text": "¿Mi papá? Va por cuarenta.",
+   "at": 90.03
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 2.14,
+   "text": "HAY 23 COPIAS DE MÍ 😳",
+   "tone": "title",
+   "y": 0.115,
+   "scale": 0.84
+  }
+ ],
+ "sfx": [
+  {
+   "name": "amb_patio",
+   "at": 0,
+   "gain": -30,
+   "dur": 2.14
+  },
+  {
+   "name": "risas_ninos",
+   "at": 0,
+   "gain": -21,
+   "dur": 1.6
+  },
+  {
+   "name": "pop",
+   "at": 0.05,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 1.12,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "at": 5.08,
+   "gain": -7
+  },
+  {
+   "name": "pasos_correr",
+   "at": 5.88,
+   "gain": -14,
+   "dur": 0.9
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 6.88,
+   "gain": -24,
+   "dur": 3.5
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 6.88,
+   "gain": -17,
+   "dur": 2.2
+  },
+  {
+   "name": "pesas_caen",
+   "at": 11.16,
+   "gain": -15
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 13.06,
+   "gain": -12
+  },
+  {
+   "name": "drip",
+   "at": 14.69,
+   "gain": -9
+  },
+  {
+   "name": "clang",
+   "at": 16.19,
+   "gain": -15
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 17.37,
+   "gain": -18
+  },
+  {
+   "name": "toc_toc_toc",
+   "at": 18.29,
+   "gain": -12,
+   "dur": 0.6
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 18.92,
+   "gain": -13,
+   "dur": 1.6
+  },
+  {
+   "name": "clock_tick",
+   "at": 20.1,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 20.55,
+   "gain": -10
+  },
+  {
+   "name": "sello",
+   "at": 21.91,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 22.34,
+   "gain": -14
+  },
+  {
+   "name": "tarareo",
+   "at": 23.48,
+   "gain": -20,
+   "dur": 1.3
+  },
+  {
+   "name": "papel_crujido",
+   "at": 24.97,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 26.27,
+   "gain": -11,
+   "dur": 1
+  },
+  {
+   "name": "splash",
+   "at": 27.59,
+   "gain": -15
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 29.62,
+   "gain": -12
+  },
+  {
+   "name": "papel_nota",
+   "at": 31.3,
+   "gain": -10
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 32.43,
+   "gain": -15
+  },
+  {
+   "name": "olfateo",
+   "at": 34.24,
+   "gain": -13,
+   "dur": 0.7
+  },
+  {
+   "name": "megafono",
+   "at": 37.47,
+   "gain": -22,
+   "dur": 0.5
+  },
+  {
+   "name": "pop",
+   "at": 39.67,
+   "gain": -5
+  },
+  {
+   "name": "estampida_pequena",
+   "at": 40.4,
+   "gain": -17,
+   "dur": 1.2
+  },
+  {
+   "name": "pop_soft",
+   "at": 41.75,
+   "gain": -10
+  },
+  {
+   "name": "latido",
+   "at": 46.09,
+   "gain": -13,
+   "dur": 1.6
+  },
+  {
+   "name": "susto_golpe",
+   "at": 47.63,
+   "gain": -17
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 48.26,
+   "gain": -22,
+   "dur": 4.5
+  },
+  {
+   "name": "pop_soft",
+   "at": 50.68,
+   "gain": -9
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 49.88,
+   "gain": -15,
+   "dur": 1.5
+  },
+  {
+   "name": "whoosh_short",
+   "at": 51.43,
+   "gain": -15
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 52.66,
+   "gain": -15,
+   "dur": 0.9
+  },
+  {
+   "name": "toc_toc_toc",
+   "at": 53.67,
+   "gain": -8,
+   "dur": 0.8
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 54.48,
+   "gain": -13,
+   "dur": 0.9
+  },
+  {
+   "name": "campanita_puerta",
+   "at": 57.32,
+   "gain": -21
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 61.06,
+   "gain": -19,
+   "dur": 0.7
+  },
+  {
+   "name": "riser",
+   "at": 63.26,
+   "gain": -22,
+   "dur": 0.9
+  },
+  {
+   "name": "pop",
+   "at": 65.11,
+   "gain": -10
+  },
+  {
+   "name": "susto_golpe",
+   "at": 66.67,
+   "gain": -19
+  },
+  {
+   "name": "papel_doblar",
+   "at": 67.59,
+   "gain": -22,
+   "dur": 0.6
+  },
+  {
+   "name": "pop_soft",
+   "at": 68.6,
+   "gain": -5
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 68.75,
+   "gain": -19
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 74.62,
+   "gain": -29,
+   "dur": 1.5
+  },
+  {
+   "name": "splash",
+   "at": 76.62,
+   "gain": -19
+  },
+  {
+   "name": "vaso_cae",
+   "at": 77.27,
+   "gain": -24
+  },
+  {
+   "name": "pop",
+   "at": 77.75,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 77.91,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 78.07,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 78.23,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 78.39,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 78.55,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 78.71,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 78.87,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 79.03,
+   "gain": -10
+  },
+  {
+   "name": "papel_crujido",
+   "at": 79.02,
+   "gain": -14,
+   "dur": 0.5
+  },
+  {
+   "name": "pop_b",
+   "at": 79.72,
+   "gain": -7
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 80.52,
+   "gain": -12,
+   "dur": 1.2
+  },
+  {
+   "name": "olla",
+   "at": 82.18,
+   "gain": -17,
+   "dur": 1.2
+  },
+  {
+   "name": "pop",
+   "at": 86.3,
+   "gain": -6
+  },
+  {
+   "name": "suspiro_papel",
+   "at": 88.46,
+   "gain": -18
+  },
+  {
+   "name": "pop_c",
+   "at": 89.98,
+   "gain": -8
+  },
+  {
+   "name": "pop",
+   "at": 90.53,
+   "gain": -11
+  },
+  {
+   "name": "pop_b",
+   "at": 90.65,
+   "gain": -11
+  },
+  {
+   "name": "pop",
+   "at": 90.77,
+   "gain": -11
+  },
+  {
+   "name": "pop_b",
+   "at": 90.89,
+   "gain": -11
+  },
+  {
+   "name": "pop",
+   "at": 91.01,
+   "gain": -11
+  },
+  {
+   "name": "amb_patio",
+   "at": 89.93,
+   "gain": -28,
+   "dur": 1.6899999999999977
+  }
+ ],
+ "duration": 91.62,
+ "hud": [
+  {
+   "from": 0,
+   "to": 10.66,
+   "left": "👥 COPIAS DE JC",
+   "right": "23"
+  },
+  {
+   "from": 10.66,
+   "to": 14.64,
+   "left": "👥 COPIAS DEL TÍO",
+   "right": "1"
+  },
+  {
+   "from": 14.64,
+   "to": 18.29,
+   "left": "👥 COPIAS DE PAPÁ",
+   "right": "4"
+  },
+  {
+   "from": 18.29,
+   "to": 21.16,
+   "left": "👥 DEL PLOMERO",
+   "n0": 80,
+   "n1": 300
+  },
+  {
+   "from": 21.16,
+   "to": 23.48,
+   "left": "👥 COPIAS DE MAMÁ",
+   "right": "0"
+  },
+  {
+   "from": 23.48,
+   "to": 39.67,
+   "left": "👥 COPIAS DE JC",
+   "right": "23"
+  },
+  {
+   "from": 39.67,
+   "to": 61.08,
+   "left": "👥 COPIAS DE JC",
+   "right": "24"
+  },
+  {
+   "from": 61.08,
+   "to": 64.99,
+   "left": "👥 COPIAS DE JC",
+   "right": "0"
+  },
+  {
+   "from": 64.99,
+   "to": 66.57,
+   "left": "👥 COPIAS DE JC",
+   "right": "1"
+  },
+  {
+   "from": 66.57,
+   "to": 68.6,
+   "left": "👥 COPIAS DE JC",
+   "right": "24"
+  },
+  {
+   "from": 68.6,
+   "to": 77.65,
+   "left": "👥 COPIAS DE JC",
+   "right": "23"
+  },
+  {
+   "from": 77.65,
+   "to": 80.42,
+   "left": "👥 COPIAS DE JC",
+   "n0": 23,
+   "n1": 2
+  },
+  {
+   "from": 80.42,
+   "to": 84.96,
+   "left": "👥 COPIAS DE JC",
+   "right": "1"
+  },
+  {
+   "from": 84.96,
+   "to": 86.33,
+   "left": "👥 COPIAS DE MAMÁ",
+   "right": "0"
+  },
+  {
+   "from": 86.33,
+   "to": 89.93,
+   "left": "👥 COPIAS DE MAMÁ",
+   "right": "1"
+  },
+  {
+   "from": 89.93,
+   "to": 91.62,
+   "left": "👥 COPIAS DE PAPÁ",
+   "right": "40"
+  }
+ ],
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 91.62,
+   "y": 0.7
+  }
+ ],
+ "yellow": [
+  "veintitrés",
+  "copias",
+  "voy»",
+  "voy!",
+  "voy.",
+  "otro",
+  "uno",
+  "flor.",
+  "abdominales.",
+  "sofá.",
+  "Trescientas",
+  "tarde.",
+  "Cero.",
+  "basura.",
+  "tarea.",
+  "nota,",
+  "rico!",
+  "Veinticuatro.",
+  "silla.",
+  "verdad",
+  "nunca",
+  "flor…",
+  "abuela.",
+  "domingos.",
+  "dos.",
+  "domingo?».",
+  "primero",
+  "desapareció.",
+  "esperaba.",
+  "platos.",
+  "mamás.",
+  "sentada.",
+  "cuarenta."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Copias",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 10.66
+   },
+   {
+    "name": "Pueblo",
+    "emocion": "comedia",
+    "from": 10.66,
+    "to": 23.48
+   },
+   {
+    "name": "Perfecto",
+    "emocion": "alegria",
+    "from": 23.48,
+    "to": 28.92
+   },
+   {
+    "name": "Celos",
+    "emocion": "intriga",
+    "from": 28.92,
+    "to": 37.47
+   },
+   {
+    "name": "Cena",
+    "emocion": "persecucion",
+    "from": 37.47,
+    "to": 44.65
+   },
+   {
+    "name": "Verdad",
+    "emocion": "triste",
+    "from": 44.65,
+    "to": 48.26
+   },
+   {
+    "name": "Sigo",
+    "emocion": "intriga",
+    "from": 48.26,
+    "to": 54.53
+   },
+   {
+    "name": "Abuela",
+    "emocion": "emotivo",
+    "from": 54.53,
+    "to": 61.08
+   },
+   {
+    "name": "Primero",
+    "emocion": "triste",
+    "from": 61.08,
+    "to": 66.57
+   },
+   {
+    "name": "Flor",
+    "emocion": "emotivo",
+    "from": 66.57,
+    "to": 73.16
+   },
+   {
+    "name": "Platos",
+    "emocion": "alegria",
+    "from": 73.16,
+    "to": 86.03
+   },
+   {
+    "name": "Mamá",
+    "emocion": "emotivo",
+    "from": 86.03,
+    "to": 89.93
+   },
+   {
+    "name": "Remate",
+    "emocion": "remate",
+    "from": 89.93,
+    "to": 91.62
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Copias",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 10.66,
+    "src": 6
+   },
+   {
+    "seccion": "Pueblo",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 10.66,
+    "dur": 12.82,
+    "src": 42.5
+   },
+   {
+    "seccion": "Perfecto",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 23.48,
+    "dur": 5.44,
+    "src": 123.16
+   },
+   {
+    "seccion": "Celos",
+    "emocion": "intriga",
+    "tramo": "dragon-mentiras#4",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 28.92,
+    "dur": 8.55,
+    "src": 16.3
+   },
+   {
+    "seccion": "Cena",
+    "emocion": "persecucion",
+    "tramo": "reglas-abuela#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 37.47,
+    "dur": 7.18,
+    "src": 50.3
+   },
+   {
+    "seccion": "Verdad",
+    "emocion": "triste",
+    "tramo": "dragon-mentiras#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 44.65,
+    "dur": 3.61,
+    "src": 10
+   },
+   {
+    "seccion": "Sigo",
+    "emocion": "intriga",
+    "tramo": "dragon-mentiras#6",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 48.26,
+    "dur": 6.27,
+    "src": 34.6
+   },
+   {
+    "seccion": "Abuela",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 54.53,
+    "dur": 6.55,
+    "src": 64.3
+   },
+   {
+    "seccion": "Primero",
+    "emocion": "triste",
+    "tramo": "dragon-mentiras#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 61.08,
+    "dur": 5.49,
+    "src": 82.6
+   },
+   {
+    "seccion": "Flor",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 66.57,
+    "dur": 6.59,
+    "src": 100.9
+   },
+   {
+    "seccion": "Platos",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 73.16,
+    "dur": 12.87,
+    "src": 115.73
+   },
+   {
+    "seccion": "Mamá",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 86.03,
+    "dur": 3.9,
+    "src": 64.3
+   },
+   {
+    "seccion": "Remate",
+    "emocion": "remate",
+    "tramo": "reglas-abuela#13",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 89.93,
+    "dur": 1.69,
+    "src": 83.8
+   }
+  ]
+ }
+}

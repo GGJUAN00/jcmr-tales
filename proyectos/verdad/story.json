@@ -1,0 +1,537 @@
+{
+ "title": "En este pueblo, en Nochebuena nadie puede mentir",
+ "names": [
+  "JC",
+  "Martín"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrador",
+   "text": "En este pueblo, en Nochebuena nadie puede mentir.",
+   "at": 0.05
+  },
+  {
+   "id": "n02",
+   "speaker": "narrador",
+   "text": "Si mientes, se te prende la nariz.",
+   "at": 4.16
+  },
+  {
+   "id": "n03",
+   "speaker": "narrador",
+   "text": "Y yo tenía que esconder el regalo de mi abuela toda la noche.",
+   "at": 6.96
+  },
+  {
+   "id": "t01",
+   "speaker": "tia",
+   "text": "[excited] ¿Les gustó el suéter que les tejí?",
+   "at": 10.67
+  },
+  {
+   "id": "n04",
+   "speaker": "narrador",
+   "text": "Mi tío dijo que sí.",
+   "at": 13.42
+  },
+  {
+   "id": "p01",
+   "speaker": "papa",
+   "text": "Yo no me comí las galletas de Santa.",
+   "at": 15.61
+  },
+  {
+   "id": "m01",
+   "speaker": "martin",
+   "text": "Yo solo vine a saludar. No por la comida.",
+   "at": 19.05
+  },
+  {
+   "id": "n06",
+   "speaker": "narrador",
+   "text": "La única con bufanda era mi abuela. Decía que tenía frío… junto a la chimenea.",
+   "at": 23.26
+  },
+  {
+   "id": "a01",
+   "speaker": "abuela",
+   "text": "Este año no compré nada para nadie.",
+   "at": 28.94
+  },
+  {
+   "id": "a02",
+   "speaker": "abuela",
+   "text": "[curious] JC… ¿tú me compraste algo?",
+   "at": 32.92
+  },
+  {
+   "id": "n08",
+   "speaker": "narrador",
+   "text": "Si decía que no: nariz roja. Si decía que sí: adiós sorpresa.",
+   "at": 36.12
+  },
+  {
+   "id": "j01",
+   "speaker": "jc",
+   "text": "[nervous] Abuela… es algo que nunca vas a adivinar.",
+   "at": 41.67
+  },
+  {
+   "id": "n09",
+   "speaker": "narrador",
+   "text": "Mi nariz no se prendió. Y sonaron las doce.",
+   "at": 45.93
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "Mi abuela se quitó la bufanda. Su nariz llevaba toda la noche prendida.",
+   "at": 50.64
+  },
+  {
+   "id": "n11",
+   "speaker": "narrador",
+   "text": "Debajo del árbol había regalos para todos.",
+   "at": 55.73
+  },
+  {
+   "id": "a03",
+   "speaker": "abuela",
+   "text": "[laughs] Yo también sé guardar sorpresas, cariño.",
+   "at": 59.25
+  },
+  {
+   "id": "n12",
+   "speaker": "narrador",
+   "text": "Mi regalo era una foto de los dos.",
+   "at": 63.69
+  },
+  {
+   "id": "a04",
+   "speaker": "abuela",
+   "text": "[warmly] Es el mejor regalo de mi vida.",
+   "at": 66.57
+  },
+  {
+   "id": "n13",
+   "speaker": "narrador",
+   "text": "Y su nariz no se prendió. Aunque, bueno… ya era veinticinco.",
+   "at": 69.87
+  },
+  {
+   "id": "n14",
+   "speaker": "narrador",
+   "text": "En este pueblo, en Nochebuena nadie puede mentir…",
+   "at": 75.42
+  }
+ ],
+ "duration": 79.68,
+ "sound_words": [],
+ "caption_y": [],
+ "fx": [],
+ "yellow": [
+  "Nochebuena",
+  "mentir",
+  "nariz",
+  "regalo",
+  "abuela",
+  "suéter",
+  "sí",
+  "galletas",
+  "comida",
+  "bufanda",
+  "frío",
+  "nada",
+  "algo",
+  "adivinar",
+  "doce",
+  "prendida",
+  "todos",
+  "sorpresas",
+  "foto",
+  "veinticinco"
+ ],
+ "banners": [
+  {
+   "from": 0,
+   "to": 4.1,
+   "text": "EN NOCHEBUENA NADIE PUEDE MENTIR 🎄",
+   "sub": "…o se te prende la nariz 👃🔴",
+   "tone": "title",
+   "y": 0.03,
+   "scale": 0.82
+  },
+  {
+   "from": 4.15,
+   "to": 6.9,
+   "text": "LA LEY: MIENTES = NARIZ ROJA 🔴",
+   "tone": "rule"
+  },
+  {
+   "from": 6.95,
+   "to": 10.6,
+   "text": "MI MISIÓN: ESCONDER EL REGALO 🎁",
+   "tone": "info"
+  },
+  {
+   "from": 13.4,
+   "to": 15.5,
+   "text": "MENTIRA #1 🔴",
+   "sub": "el tío",
+   "tone": "broken"
+  },
+  {
+   "from": 17.9,
+   "to": 19,
+   "text": "MENTIRA #2 🔴",
+   "sub": "papá",
+   "tone": "broken"
+  },
+  {
+   "from": 22.1,
+   "to": 23.2,
+   "text": "MENTIRA #3 🔴",
+   "sub": "Martín",
+   "tone": "broken"
+  },
+  {
+   "from": 23.3,
+   "to": 28.9,
+   "text": "¿POR QUÉ LA BUFANDA? 👀",
+   "tone": "info"
+  },
+  {
+   "from": 32.9,
+   "to": 36.1,
+   "text": "11:58 ⏰",
+   "tone": "rule"
+  },
+  {
+   "from": 36.15,
+   "to": 41.6,
+   "text": "¿VERDAD O SORPRESA? 😳",
+   "tone": "broken"
+  },
+  {
+   "from": 45.9,
+   "to": 50.6,
+   "text": "12:00 🔔",
+   "tone": "rule"
+  },
+  {
+   "from": 50.65,
+   "to": 55.7,
+   "text": "LA ABUELA MINTIÓ TODA LA NOCHE 🔴",
+   "tone": "title"
+  },
+  {
+   "from": 55.75,
+   "to": 59.2,
+   "text": "REGALOS PARA TODOS 🎁",
+   "tone": "info"
+  },
+  {
+   "from": 69.9,
+   "to": 75.3,
+   "text": "…YA ERA 25 🎄",
+   "tone": "rule"
+  },
+  {
+   "from": 75.4,
+   "to": 79.68,
+   "text": "¿QUÉ MENTIRA SE TE PRENDERÍA A TI? 👃🔴",
+   "tone": "title"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "amb_casa_noche",
+   "at": 0,
+   "gain": -28,
+   "dur": 79.68
+  },
+  {
+   "name": "fire",
+   "at": 0,
+   "gain": -27,
+   "dur": 79.68
+  },
+  {
+   "name": "nariz_ding",
+   "at": 0.3,
+   "gain": -10
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 0.6,
+   "gain": -24
+  },
+  {
+   "name": "cascabeles",
+   "at": 0.1,
+   "gain": -22
+  },
+  {
+   "name": "nariz_ding",
+   "at": 5.4,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_short",
+   "at": 6.9,
+   "gain": -18
+  },
+  {
+   "name": "papel_regalo",
+   "at": 7.6,
+   "gain": -14
+  },
+  {
+   "name": "tela_correr",
+   "at": 10.6,
+   "gain": -18
+  },
+  {
+   "name": "nariz_ding",
+   "at": 14.6,
+   "gain": -8
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 14.9,
+   "gain": -24
+  },
+  {
+   "name": "mordisco",
+   "at": 15.4,
+   "gain": -14
+  },
+  {
+   "name": "nariz_ding",
+   "at": 18.3,
+   "gain": -8
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 18.5,
+   "gain": -18
+  },
+  {
+   "name": "olla",
+   "at": 19,
+   "gain": -22
+  },
+  {
+   "name": "nariz_ding",
+   "at": 22.5,
+   "gain": -8
+  },
+  {
+   "name": "risas_ninos",
+   "at": 22.8,
+   "gain": -24
+  },
+  {
+   "name": "whoosh_air",
+   "at": 23.2,
+   "gain": -20
+  },
+  {
+   "name": "bell_pop",
+   "at": 24.5,
+   "gain": -16
+  },
+  {
+   "name": "clock_tick",
+   "at": 32.9,
+   "gain": -16,
+   "dur": 13
+  },
+  {
+   "name": "latido",
+   "at": 38.5,
+   "gain": -16,
+   "dur": 3.2
+  },
+  {
+   "name": "riser",
+   "at": 43.6,
+   "gain": -18
+  },
+  {
+   "name": "campanadas_medianoche",
+   "at": 46.6,
+   "gain": -8
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 48.5,
+   "gain": -22
+  },
+  {
+   "name": "tela_correr",
+   "at": 50.7,
+   "gain": -14
+  },
+  {
+   "name": "nariz_ding",
+   "at": 52.3,
+   "gain": -6
+  },
+  {
+   "name": "riser_burst",
+   "at": 51.9,
+   "gain": -18
+  },
+  {
+   "name": "papel_regalo",
+   "at": 55.9,
+   "gain": -14
+  },
+  {
+   "name": "caja_abre",
+   "at": 56.8,
+   "gain": -14
+  },
+  {
+   "name": "risas_ninos",
+   "at": 57.5,
+   "gain": -24
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 63.8,
+   "gain": -16
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 66.6,
+   "gain": -14
+  },
+  {
+   "name": "campanadas_medianoche",
+   "at": 73.6,
+   "gain": -20
+  },
+  {
+   "name": "bell_pop",
+   "at": 74.3,
+   "gain": -14
+  },
+  {
+   "name": "cascabeles",
+   "at": 75.4,
+   "gain": -20
+  },
+  {
+   "name": "nariz_ding",
+   "at": 78.9,
+   "gain": -10
+  }
+ ],
+ "music": {
+  "file": "audio/musica.mp3",
+  "gain": -17,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -8,
+  "sections": [
+   {
+    "name": "La ley",
+    "from": 0,
+    "to": 10.6,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "Mentiras",
+    "from": 10.6,
+    "to": 23.25,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "pizzicato",
+     "clumsy bassoon"
+    ]
+   },
+   {
+    "name": "La bufanda",
+    "from": 23.25,
+    "to": 32.9,
+    "emocion": "intriga",
+    "extra": [
+     "christmas celesta",
+     "mysterious"
+    ]
+   },
+   {
+    "name": "Verdad o sorpresa",
+    "from": 32.9,
+    "to": 45.9,
+    "emocion": "tension",
+    "extra": [
+     "christmas",
+     "ticking clock"
+    ]
+   },
+   {
+    "name": "Campanadas",
+    "from": 45.9,
+    "to": 50.6,
+    "emocion": "asombro",
+    "extra": [
+     "christmas bells",
+     "celesta"
+    ]
+   },
+   {
+    "name": "La abuela",
+    "from": 50.6,
+    "to": 63.6,
+    "emocion": "alegria",
+    "extra": [
+     "christmas",
+     "sleigh bells",
+     "festive holiday"
+    ]
+   },
+   {
+    "name": "La foto",
+    "from": 63.6,
+    "to": 69.8,
+    "emocion": "emotivo",
+    "extra": [
+     "christmas",
+     "warm",
+     "celesta"
+    ]
+   },
+   {
+    "name": "Remate",
+    "from": 69.8,
+    "to": 75.4,
+    "emocion": "comedia",
+    "extra": [
+     "christmas",
+     "playful"
+    ]
+   },
+   {
+    "name": "Bucle",
+    "from": 75.4,
+    "to": 79.68,
+    "emocion": "remate",
+    "extra": [
+     "christmas",
+     "sleigh bells"
+    ]
+   }
+  ]
+ }
+}
