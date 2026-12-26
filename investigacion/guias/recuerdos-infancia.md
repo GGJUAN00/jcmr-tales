@@ -46,3 +46,15 @@ Un mismo canal pequeño (4.590 suscriptores), con la misma animación sencilla, 
 
 ## Próximas ideas
 Control desconectado (en curso) · la lata de galletas con hilos · «ya casi llego» sin salir de casa · mamá contando hasta tres · la abuela que da dinero a escondidas (muy usado: buscar giro) · el amigo que se mudó · la bolsa llena de bolsas · apagar la tele y tocarla para que no esté caliente.
+
+## Aviso: el tema solo no basta
+Midiendo todos los canales pequeños que tocan recuerdos y familia (no solo el ganador), el canal típico saca 1.300 vistas en español y 1.600 en inglés. Lo que separa al ganador es la ejecución: situación exacta, segunda persona, giro de cariño, salto en el tiempo y cierre para compartir. Hay que cumplir las 10 reglas.
+
+## Idioma (26-dic-2026)
+| Canales de menos de 10.000 suscriptores, mismo tema | Español (30) | Inglés (40) |
+|---|---|---|
+| Vista típica del canal | 1.300 | 1.600 |
+| Con algún video de más de 100.000 | 10 % | 15 % |
+| Videos de más de 10.000 | 37 % | 32 % |
+
+Casi empate con muestras pequeñas. Decisión: canal en español y, en cada video, segunda pista de voz en inglés más título en inglés. No mezclar idiomas en el audio principal.
