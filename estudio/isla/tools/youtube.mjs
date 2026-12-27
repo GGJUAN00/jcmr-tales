@@ -284,6 +284,13 @@ async function retencion(outFile) {
   }
 }
 
+// De dónde llega la gente (todo el canal): fuente, país, edad y suscriptores.
+async function audiencia() {
+  const base = "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-12-17&endDate=" + new Date().toISOString().slice(0, 10);
+  const q = { fuente: "&dimensions=insightTrafficSourceType&metrics=views,engagedViews,averageViewPercentage&sort=-views", pais: "&dimensions=country&metrics=views,engagedViews,averageViewPercentage&sort=-views&maxResults=12", edad: "&dimensions=ageGroup,gender&metrics=viewerPercentage", suscritos: "&dimensions=subscribedStatus&metrics=views,engagedViews", dia: "&dimensions=day&metrics=views,engagedViews,likes,shares,comments,subscribersGained" };
+  await Promise.all(Object.entries(q).map(async ([k, v]) => { try { const r = await (await api(base + v)).json(); console.log(k + ": " + (r.rows ?? []).map((x) => x.join("/")).join("  ")); } catch (e) { console.log(k + ": " + e.message.slice(0, 200)); } }));
+}
+
 async function estado(id) {
   const j = await (await api(`https://www.googleapis.com/youtube/v3/videos?part=status,processingDetails,snippet&id=${id}`)).json();
   const v = j.items?.[0];
@@ -367,6 +374,7 @@ try {
   else if (cmd === "subir") await upload(arg);
   else if (cmd === "estado") await estado(arg);
   else if (cmd === "stats") await stats();
+  else if (cmd === "audiencia") await audiencia();
   else if (cmd === "retencion") await retencion(arg);
   else if (cmd === "canales") await canales(arg, process.argv[4]);
   else if (cmd === "mercado") await mercado(arg, process.argv[4]);

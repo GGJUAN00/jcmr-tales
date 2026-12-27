@@ -24,3 +24,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 ## Guardados en privado hasta su estreno
 
 - Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia — 27 dic 2026
+- Oías las llaves de tu mamá y APAGABAS LA TELE 📺🔑 #historias #animacion #infancia — 27 dic 2026

@@ -1,4 +1,6 @@
 # Fórmula vigente (desde el 21-dic-2026, noche)
+
+> **Dato propio (27-dic-2026):** el 67 % de quienes nos ven tiene entre 25 y 44 años y la caída fuerte está en los segundos 5–8. Escribir para adultos con nostalgia y poner un segundo gancho antes del segundo 5. Detalle en `recuerdos-infancia.md`.
 Manda sobre las demás guías cuando se contradigan. Evidencia: `reports/Nichos virales de Shorts animados.md` y `research_notes/Nichos virales de Shorts animados/datos_youtube.md`. Son correlaciones: se comprueba con los números del canal.
 
 > **26-dic-2026:** nicho nuevo propuesto: **recuerdos de infancia con giro**, 23–37 s, narrador en segunda persona: ver [recuerdos-infancia.md](recuerdos-infancia.md). Sustituye a «En este pueblo…» y al sketch familiar.

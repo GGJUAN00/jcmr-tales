@@ -1,6 +1,8 @@
 # Bitácora
 
 ## 27 de diciembre de 2026
+- **Estadísticas propias:** ya se lee la retención. El 67 % del público tiene de 25 a 44 años, casi la mitad desliza y la caída fuerte está en los segundos 5–8.
+- **Nuevo video programado:** segundo del nicho «recuerdos de infancia», 38 s y 32 planos, para las 5:00 p. m. Incluye pista de voz en inglés para agregar a mano.
 
 - **«Le dabas el control DESCONECTADO»** terminado: 37,3 segundos, 34 planos, uno nuevo cada 1,1 segundos. Es el primero del nicho de recuerdos de infancia. Programado para hoy a las 11:00 a. m., con título y pista de voz en inglés preparados.
 - **Vistas a las 3:37 a. m.:** «Saqué 67» 3.774, «23 copias» 2.011, «Mi papá es mi hijo» 1.672.

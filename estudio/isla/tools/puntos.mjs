@@ -1,0 +1,3 @@
+// Fotogramas de un plano en varios puntos: node isla/tools/puntos.mjs isla/projects/<p> plano:0.2,0.9 …
+import fs from 'node:fs';const [p,...r]=process.argv.slice(2),sh=JSON.parse(fs.readFileSync(p+'/shots.json')).shots;
+console.log(r.flatMap(x=>{const [n,q='0.6']=x.split(':'),[a,b]=sh.find(s=>s[2]===n);return q.split(',').map(t=>Math.round((a+(b-a)*+t)*30)+1)}).join(','));

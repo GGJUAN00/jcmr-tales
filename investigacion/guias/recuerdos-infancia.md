@@ -58,3 +58,12 @@ Midiendo todos los canales pequeños que tocan recuerdos y familia (no solo el g
 | Videos de más de 10.000 | 37 % | 32 % |
 
 Casi empate con muestras pequeñas. Decisión: canal en español y, en cada video, segunda pista de voz en inglés más título en inglés. No mezclar idiomas en el audio principal.
+
+## Lo que dicen NUESTRAS estadísticas (27-dic-2026, YouTube Analytics, 12 videos, unas 17.600 vistas)
+- **El público es adulto:** 67 % tiene entre 25 y 44 años y solo 4 % entre 13 y 17. Mitad mujeres. Colombia 49 % y México 21 %. Los temas de adolescentes apuntaban a quien no nos ve; los recuerdos sí encajan.
+- **Casi la mitad desliza:** solo 44–62 % de las vistas son «con interés». Es el freno principal.
+- **Quien se queda, ve bastante:** promedio de 50–73 % en videos de 74–90 s. El de «Nochebuena» es el mejor (73 %).
+- **La caída fuerte está en los segundos 5–8** en todos los videos: justo cuando termina la primera frase. Hace falta un SEGUNDO gancho antes del segundo 5 (complicación o burla visual), no explicación.
+- **Casi nadie comparte:** 0–2 veces al día en todo el canal. El cierre para compartir es lo que hay que probar.
+- Las vistas llegan en 97 % del feed de Shorts; suscriptores casi nada.
+- Comandos: `youtube.mjs retencion [archivo]` y `youtube.mjs audiencia`. Los datos tardan unos 2 días.
