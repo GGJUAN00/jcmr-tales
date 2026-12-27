@@ -260,6 +260,30 @@ async function stats() {
   }
 }
 
+// Retención real por video (YouTube Analytics): % medio visto y cuánta gente sigue en cada punto.
+async function retencion(outFile) {
+  const ch = await (await api("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true")).json();
+  const pl = ch.items[0].contentDetails.relatedPlaylists.uploads;
+  const l = await (await api(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=${pl}`)).json();
+  const v = await (await api(`https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,status&id=${l.items.map((i) => i.contentDetails.videoId).join(",")}`)).json();
+  const hoy = new Date().toISOString().slice(0, 10), base = "https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-12-17&endDate=" + hoy;
+  const res = await Promise.all(v.items.filter((i) => i.status.privacyStatus === "public").map(async (i) => {
+    const f = "&filters=video==" + i.id;
+    try {
+      const a = await (await api(base + f + "&metrics=views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares")).json();
+      const r = await (await api(base + f + "&dimensions=elapsedVideoTimeRatio&metrics=audienceWatchRatio")).json();
+      const m = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(i.contentDetails.duration);
+      return { id: i.id, t: i.snippet.title, s: (+m[1] || 0) * 60 + (+m[2] || 0), a: a.rows?.[0] ?? null, curva: r.rows ?? [] };
+    } catch (e) { return { id: i.id, t: i.snippet.title, error: String(e.message).slice(0, 300) }; }
+  }));
+  if (outFile) fs.writeFileSync(outFile, JSON.stringify(res));
+  for (const x of res) {
+    if (x.error || !x.a) { log(`${x.t.slice(0, 40)} · ${x.error ?? "sin datos aún"}`); continue; }
+    const en = (q) => { const c = x.curva.find((k) => k[0] >= q); return c ? Math.round(c[1] * 100) + "%" : "-"; };
+    log(`${x.t.slice(0, 40)} | ${x.s}s | vistas ${x.a[0]} con interés ${x.a[1]} | media ${x.a[2]}s = ${Math.round(x.a[3])}% | a los 3 s ${en(3 / x.s)} · 25% ${en(.25)} · 50% ${en(.5)} · 75% ${en(.75)} · final ${en(.97)} | subs ${x.a[4]} comp ${x.a[5]}`);
+  }
+}
+
 async function estado(id) {
   const j = await (await api(`https://www.googleapis.com/youtube/v3/videos?part=status,processingDetails,snippet&id=${id}`)).json();
   const v = j.items?.[0];
@@ -343,6 +367,7 @@ try {
   else if (cmd === "subir") await upload(arg);
   else if (cmd === "estado") await estado(arg);
   else if (cmd === "stats") await stats();
+  else if (cmd === "retencion") await retencion(arg);
   else if (cmd === "canales") await canales(arg, process.argv[4]);
   else if (cmd === "mercado") await mercado(arg, process.argv[4]);
   else console.log("uso: auth | whoami | hora [youtube|tiktok] [slug] | reservar youtube|tiktok <slug> [auto|ISO] [título] | calendario | subir <proyecto> | estado <videoId>");

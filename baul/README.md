@@ -20,3 +20,7 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 | Un botón que NO debería existir… y el portero sabe por qué 😨🛗 | 19 dic 2026 | 109 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-boton-13) | [Ver](https://youtu.be/bTxJk3ZOuO0) |
 | Una nube se COME los colores… y está prohibido hacer ruido 😱🌫️ | 19 dic 2026 | 158 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-bruma-largo) | [Ver](https://youtu.be/69RXXBOOyMw) |
 | Piloto: Isla Guacamaya | 17 dic 2026 | 59 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-piloto_isla_guacamaya) | — |
+
+## Guardados en privado hasta su estreno
+
+- Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia — 27 dic 2026

@@ -1,5 +1,11 @@
 # Bitácora
 
+## 27 de diciembre de 2026
+
+- **«Le dabas el control DESCONECTADO»** terminado: 37,3 segundos, 34 planos, uno nuevo cada 1,1 segundos. Es el primero del nicho de recuerdos de infancia. Programado para hoy a las 11:00 a. m., con título y pista de voz en inglés preparados.
+- **Vistas a las 3:37 a. m.:** «Saqué 67» 3.774, «23 copias» 2.011, «Mi papá es mi hijo» 1.672.
+- **Conexión con YouTube** renovada. La retención por video todavía no se puede leer: falta activar YouTube Analytics en Google Cloud.
+
 ## 26 de diciembre de 2026
 
 - **Nicho nuevo propuesto:** recuerdos de infancia con giro. Más de 100 búsquedas y unos 240 canales medidos ([guía](investigacion/guias/recuerdos-infancia.md)).
