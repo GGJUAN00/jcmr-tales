@@ -6,7 +6,8 @@ import fs from "node:fs";import path from "node:path";import {spawnSync} from "n
 const DUENO="GGJUAN00",REPO="jcmr-tales",FULL=`${DUENO}/${REPO}`,D=path.resolve("..",REPO),J=f=>JSON.parse(fs.readFileSync(f,"utf8"));
 const ahora=Date.now(),cal=J("isla/calendario.json").youtube;
 const estreno=Object.fromEntries(cal.map(e=>[e.slug,Date.parse(e.at)]));
-const publico=s=>!(s in estreno)?!fs.existsSync(`isla/projects/${s}/publicar.json`)&&s!=="papahijo"&&s!=="examen":estreno[s]<=ahora;
+// una pista de idioma (<video>_en) sale solo cuando ya salió su video
+const publico=s=>/_en$/.test(s)?publico(s.slice(0,-3)):!(s in estreno)?!fs.existsSync(`isla/projects/${s}/publicar.json`)&&s!=="papahijo"&&s!=="examen":estreno[s]<=ahora;
 const EXTRA=[{slug:"piloto_isla_guacamaya",titulo:"Piloto: Isla Guacamaya",at:"2026-12-17T23:00:00Z"}];
 const videos=[...EXTRA,...cal].filter(v=>fs.existsSync(`out/${v.slug}.mp4`));
 const run=(c,a,o={})=>{const r=spawnSync(c,a,{encoding:"utf8",maxBuffer:1e8,...o});if(r.status!==0&&!o.ok)throw Error(`${c} ${a.slice(0,4).join(" ")}: ${r.stderr||r.error}`);return(r.stdout||"").trim()};
