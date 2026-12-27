@@ -4,6 +4,8 @@
 // y copia los audios a public/isla/<proyecto>/ para que Remotion los encuentre.
 import fs from "node:fs";
 import path from "node:path";
+// Quita las indicaciones de voz, también las de varias palabras: [fake sick, on the phone]
+const sinEtiquetas = (ws) => { let en = false; return ws.filter((w) => { if (w.w.startsWith("[")) en = true; const q = en; if (/\]$/.test(w.w)) en = false; return !q; }); };
 
 const args = process.argv.slice(2);
 const proj = args.find((a) => !a.startsWith("--"));
@@ -45,7 +47,7 @@ story.lines.forEach((ln, k) => {
   const meta = path.join(proj, "audio", ln.id + ".json");
   if (!fs.existsSync(meta)) throw new Error(`Falta la voz de ${ln.id}: corre isla/voice.mjs primero`);
   const m = JSON.parse(fs.readFileSync(meta, "utf8"));
-  m.words = m.words.filter((w) => !/^\[.*\]$/.test(w.w));  // etiquetas de emoción de ElevenLabs ([sad], [crying]...) no van en subtítulos
+  m.words = sinEtiquetas(m.words);  // etiquetas de emoción de ElevenLabs ([sad], [crying]...) no van en subtítulos
   standin ||= !!m.standin;
   fs.copyFileSync(path.join(proj, "audio", m.file), path.join(pub, "audio", m.file));
   const f0 = fr(ln.at), f1 = fr(ln.at + m.duration);
@@ -135,7 +137,7 @@ if (story.style === "minimal") {
   groups.length = 0;
   story.lines.forEach((ln) => {
     const m = JSON.parse(fs.readFileSync(path.join(proj, "audio", ln.id + ".json"), "utf8"));
-    const ws = m.words.filter((w) => !/^\[.*\]$/.test(w.w));
+    const ws = sinEtiquetas(m.words);
     let cur = null;
     const flush = (end) => { if (cur) { cur.end = end; cur.t = cur.parts.map((p) => p.t).join(" "); groups.push(cur); cur = null; } };
     ws.forEach((w, i) => {
@@ -164,7 +166,7 @@ if (story.style === "word" || story.style === "pro") {
   const all = [];
   story.lines.forEach((ln) => {
     const m = JSON.parse(fs.readFileSync(path.join(proj, "audio", ln.id + ".json"), "utf8"));
-    for (const w of m.words) if (!/^\[.*\]$/.test(w.w)) all.push({ w: w.w, start: ln.at + w.start, end: ln.at + w.end });
+    for (const w of sinEtiquetas(m.words)) all.push({ w: w.w, start: ln.at + w.start, end: ln.at + w.end });
   });
   groups.length = 0;
   for (let i = 0; i < all.length; i++) {

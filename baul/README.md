@@ -25,3 +25,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 - Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia — 27 dic 2026
 - Oías las llaves de tu mamá y APAGABAS LA TELE 📺🔑 #historias #animacion #infancia — 27 dic 2026
+- Fingías estar ENFERMO y el termómetro marcaba 67 GRADOS 🤒🌡️ #historias #animacion #infancia — 28 dic 2026

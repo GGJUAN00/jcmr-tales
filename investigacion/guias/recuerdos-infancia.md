@@ -67,3 +67,13 @@ Casi empate con muestras pequeñas. Decisión: canal en español y, en cada vide
 - **Casi nadie comparte:** 0–2 veces al día en todo el canal. El cierre para compartir es lo que hay que probar.
 - Las vistas llegan en 97 % del feed de Shorts; suscriptores casi nada.
 - Comandos: `youtube.mjs retencion [archivo]` y `youtube.mjs audiencia`. Los datos tardan unos 2 días.
+
+## Saturación de ideas (27-dic-2026)
+- **Lata de galletas con hilos: descartada.** Más de 30 videos, casi todos de este mes, la mayoría entre 1.000 y 3.000 vistas.
+- Antes de escribir, buscar la idea exacta en YouTube.
+
+## Revisión antes de subir
+1. Leer la lista completa de subtítulos del `timeline.json`: sin corchetes ni palabras en inglés.
+2. Mirar dos fotogramas por plano del video final.
+3. Ningún subtítulo debe tapar un número o texto importante (bajar con `caption_y`).
+4. Comprobar las voces con `isla/tools/oir.mjs`.

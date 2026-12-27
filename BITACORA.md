@@ -1,6 +1,9 @@
 # Bitácora
 
 ## 27 de diciembre de 2026
+- **Tercer video de recuerdos programado** para el lunes 28: 42 s y 36 planos.
+- **Error corregido:** los subtítulos podían mostrar indicaciones internas de voz de varias palabras. Afecta a los videos programados para hoy; las versiones corregidas están listas y esperan aprobación.
+- **Revisión más estricta:** dos fotogramas por plano, lista completa de subtítulos y transcripción de voces (`oir.mjs`).
 - **Estadísticas propias:** ya se lee la retención. El 67 % del público tiene de 25 a 44 años, casi la mitad desliza y la caída fuerte está en los segundos 5–8.
 - **Nuevo video programado:** segundo del nicho «recuerdos de infancia», 38 s y 32 planos, para las 5:00 p. m. Incluye pista de voz en inglés para agregar a mano.
 
