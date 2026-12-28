@@ -1,6 +1,8 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **«Ya nos vamos»** terminado: 38,8 segundos, 27 planos. Programado para el jueves 31 a las 6:00 p. m. Incluye pista de voz en inglés.
+- **Vistas a la 1:47 p. m.:** «Apagabas la tele» 46.980; «El control desconectado» 29.409; «El piso se volvía LAVA» 1.037 en su primera hora y 47 minutos. Suscriptores: 174.
 - **«El jarrón de mamá»** terminado: 39,6 segundos, 26 planos. Programado para el miércoles 30 a las 12:00 p. m. Incluye pista de voz en inglés.
 - **Vistas al mediodía:** «Apagabas la tele» 39.005; «El control desconectado» 29.245.
 - **«La luz prohibida del carro»** terminado: 38,4 segundos, 23 planos. Programado para el miércoles 30 a las 6:00 p. m. Incluye pista de voz en inglés.
