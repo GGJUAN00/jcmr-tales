@@ -1,0 +1,78 @@
+{
+ "title": "The unplugged controller",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful] You always gave your little brother the unplugged controller."
+  },
+  {
+   "id": "h1",
+   "speaker": "nino",
+   "text": "[shouting, overjoyed] I won! I won!"
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[flat, sarcastic] Yeah, yeah… you're a pro."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused] One time he celebrated a goal. It was a racing game."
+  },
+  {
+   "id": "h2",
+   "speaker": "nino",
+   "text": "[bragging, excited] I'm beating you sixty-seven to zero!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[warm] You played like that all summer. And you never told him the truth."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[nostalgic] Fifteen years later, you're moving out. And at the bottom of a box, there's that controller. With a note."
+  },
+  {
+   "id": "h3",
+   "speaker": "nino",
+   "text": "[soft, sincere, tender] I know it's not plugged in. But if I tell you, you'll stop playing with me."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[quiet, moved] So you text him one thing: wanna play?"
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[surprised, amused] And now he's taller than you."
+  },
+  {
+   "id": "a1",
+   "speaker": "mayor",
+   "text": "[casual, hiding a smile] Here. This one's yours."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[suspicious] Hey… the cable?"
+  },
+  {
+   "id": "a2",
+   "speaker": "mayor",
+   "text": "[mischievous, warm] Today, I win."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

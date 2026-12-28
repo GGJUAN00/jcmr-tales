@@ -1,0 +1,103 @@
+{
+ "title": "Apagabas la tele",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful] You heard your mom's keys… and shut that TV off fast!"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[alarmed, funny] But it was still hot."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[amused, fast] So you blew on it. With a notebook. With the fan!"
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, slow] Were you watching TV?"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[nervous, too innocent] Me? Studying."
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[deadpan] It's upside down."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[intrigued] She'd touch the TV… and say nothing."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you get home. And from the door, you hear the TV."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] You grab your keys… and finally get it."
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[warm] Your mom wasn't slow at the door."
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[whispering, tender, smiling] One… two… three."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[moved, soft] She was giving you time."
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[playful] So you shake those keys. Real loud!"
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[shouting, panicked] He's here!"
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[whispering, amused] One… two… three."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[mock serious] Were you watching TV?"
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[nervous, too innocent] Me? Studying."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[deadpan, affectionate] It's upside down."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

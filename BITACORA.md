@@ -1,6 +1,14 @@
 # Bitácora
 
+## 28 de diciembre de 2026
+- **«El piso se volvía LAVA»** terminado: 33,6 segundos, 27 planos. Programado para hoy a las 12:00 p. m.
+- **Corregido antes de subirlo:** en dos planos el palo del trapero tapaba la cara de JC. Ahora pasa por su mano, y solo se repitieron esos 99 fotogramas.
+- **Números de la madrugada:** «El control desconectado» 28.640 vistas; «Apagabas la tele» 20.032.
+
 ## 27 de diciembre de 2026
+- **El nicho funciona:** «El control desconectado» 28.029 vistas en 10,5 horas y «Apagabas la tele» 13.300 en 4,5 horas (107 % visto de media). Suscriptores: de 51 a 141.
+- **Videos del 27 sin cambiar:** se dejan como están aunque tengan el destello en subtítulos; reemplazarlos perdería las vistas.
+- **Nueva investigación de temas y memes** en la guía de recuerdos de infancia.
 - **Tercer video de recuerdos programado** para el lunes 28: 42 s y 36 planos.
 - **Error corregido:** los subtítulos podían mostrar indicaciones internas de voz de varias palabras. Afecta a los videos programados para hoy; las versiones corregidas están listas y esperan aprobación.
 - **Revisión más estricta:** dos fotogramas por plano, lista completa de subtítulos y transcripción de voces (`oir.mjs`).

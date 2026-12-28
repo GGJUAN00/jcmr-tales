@@ -1,0 +1,445 @@
+{
+ "title": "Le dabas el control DESCONECTADO",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful] Le dabas a tu hermano menor el control desconectado.",
+   "at": 0.02
+  },
+  {
+   "id": "h1",
+   "speaker": "nino",
+   "text": "[shouting, overjoyed] ¡Gané! ¡Gané!",
+   "at": 2.45
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[flat, sarcastic] Sí, sí… qué crack.",
+   "at": 4.22
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused] Una vez celebró un gol. Era un juego de carreras.",
+   "at": 6.62
+  },
+  {
+   "id": "h2",
+   "speaker": "nino",
+   "text": "[bragging, excited] ¡Te gano sesenta y siete a cero!",
+   "at": 9.51
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[warm] Jugaron así todas las vacaciones. Y nunca le dijiste la verdad.",
+   "at": 11.98
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[nostalgic] Quince años después, te mudas. Y en el fondo de una caja está ese control. Con una nota.",
+   "at": 15.67
+  },
+  {
+   "id": "h3",
+   "speaker": "nino",
+   "text": "[soft, sincere, tender] Ya sé que no está conectado. Pero si te digo, ya no juegas conmigo.",
+   "at": 20.56
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[quiet, moved] Le escribes una sola palabra: ¿jugamos?",
+   "at": 24.8
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[surprised, amused] Y ahora es más alto que tú.",
+   "at": 28.79
+  },
+  {
+   "id": "a1",
+   "speaker": "mayor",
+   "text": "[casual, hiding a smile] Toma. Este es el tuyo.",
+   "at": 30.63
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[suspicious] Oye… ¿y el cable?",
+   "at": 32.62
+  },
+  {
+   "id": "a2",
+   "speaker": "mayor",
+   "text": "[mischievous, warm] Hoy gano yo.",
+   "at": 34.16
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.34,
+   "text": "EL CONTROL DESCONECTADO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 15.47,
+   "to": 17.66,
+   "text": "15 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 35.68,
+   "to": 37.28,
+   "text": "MÁNDASELO A TU HERMANO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  }
+ ],
+ "sfx": [
+  {
+   "name": "consola_encender",
+   "at": 0.02,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 1.37,
+   "gain": -13
+  },
+  {
+   "name": "nariz_ding",
+   "at": 2.13,
+   "gain": -13
+  },
+  {
+   "name": "salto_banca",
+   "at": 2.4,
+   "gain": -13
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 2.5,
+   "gain": -24,
+   "dur": 1.5
+  },
+  {
+   "name": "susto_golpe",
+   "at": 3.34,
+   "gain": -20
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 5.17,
+   "gain": -12
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 6.77,
+   "gain": -15
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 7.52,
+   "gain": -22,
+   "dur": 1
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 8.23,
+   "gain": -14
+  },
+  {
+   "name": "pop",
+   "at": 9.46,
+   "gain": -12
+  },
+  {
+   "name": "pop_b",
+   "at": 9.96,
+   "gain": -14
+  },
+  {
+   "name": "pop_c",
+   "at": 10.41,
+   "gain": -14
+  },
+  {
+   "name": "whoosh_short",
+   "at": 10.96,
+   "gain": -14
+  },
+  {
+   "name": "pajaros_manana",
+   "at": 11.88,
+   "gain": -20,
+   "dur": 1.6
+  },
+  {
+   "name": "ronquidos",
+   "at": 12.73,
+   "gain": -18,
+   "dur": 1.2
+  },
+  {
+   "name": "latido",
+   "at": 14.66,
+   "gain": -14,
+   "dur": 0.9
+  },
+  {
+   "name": "clock_tick",
+   "at": 15.52,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 16.02,
+   "gain": -10
+  },
+  {
+   "name": "cremallera",
+   "at": 17.1,
+   "gain": -18,
+   "dur": 0.6
+  },
+  {
+   "name": "caja_abre",
+   "at": 17.66,
+   "gain": -9
+  },
+  {
+   "name": "papel_crujido",
+   "at": 18.11,
+   "gain": -15,
+   "dur": 0.6
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 18.8,
+   "gain": -10
+  },
+  {
+   "name": "papel_doblar",
+   "at": 19.66,
+   "gain": -9,
+   "dur": 0.7
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 21.18,
+   "gain": -13,
+   "dur": 1
+  },
+  {
+   "name": "latido",
+   "at": 23.21,
+   "gain": -15,
+   "dur": 1
+  },
+  {
+   "name": "click",
+   "at": 25.91,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_air",
+   "at": 26.36,
+   "gain": -15
+  },
+  {
+   "name": "toc_toc_toc",
+   "at": 27.31,
+   "gain": -6,
+   "dur": 0.9
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 28.04,
+   "gain": -10,
+   "dur": 0.7
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 28.79,
+   "gain": -13
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 29.88,
+   "gain": -17
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 31.3,
+   "gain": -15
+  },
+  {
+   "name": "deslizar_cama",
+   "at": 32.27,
+   "gain": -16,
+   "dur": 0.4
+  },
+  {
+   "name": "susto_golpe",
+   "at": 33.26,
+   "gain": -13
+  },
+  {
+   "name": "nariz_ding",
+   "at": 35.06,
+   "gain": -11
+  },
+  {
+   "name": "consola_encender",
+   "at": 35.43,
+   "gain": -13,
+   "dur": 1
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 35.63,
+   "gain": -13,
+   "dur": 1.6
+  }
+ ],
+ "duration": 37.28,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 37.28,
+   "y": 0.72
+  }
+ ],
+ "yellow": [
+  "desconectado.",
+  "¡Gané!",
+  "crack.",
+  "gol.",
+  "carreras.",
+  "sesenta",
+  "siete",
+  "cero!",
+  "nunca",
+  "verdad.",
+  "después,",
+  "control.",
+  "nota.",
+  "conectado.",
+  "juegas",
+  "conmigo.",
+  "¿jugamos?",
+  "alto",
+  "tuyo.",
+  "cable?",
+  "gano",
+  "yo."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Juego",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 11.88
+   },
+   {
+    "name": "Vacaciones",
+    "emocion": "calma",
+    "from": 11.88,
+    "to": 15.47
+   },
+   {
+    "name": "Años después",
+    "emocion": "emotivo",
+    "from": 15.47,
+    "to": 27.29
+   },
+   {
+    "name": "Reencuentro",
+    "emocion": "emotivo",
+    "from": 27.29,
+    "to": 30.51
+   },
+   {
+    "name": "Revancha",
+    "emocion": "alegria",
+    "from": 30.51,
+    "to": 37.28
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Juego",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 11.88,
+    "src": 6
+   },
+   {
+    "seccion": "Vacaciones",
+    "emocion": "calma",
+    "tramo": "dragon-mentiras#15",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 11.88,
+    "dur": 3.59,
+    "src": 128.6
+   },
+   {
+    "seccion": "Años después",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 15.47,
+    "dur": 11.82,
+    "src": 100.9
+   },
+   {
+    "seccion": "Reencuentro",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 27.29,
+    "dur": 3.22,
+    "src": 64.3
+   },
+   {
+    "seccion": "Revancha",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 30.51,
+    "dur": 6.77,
+    "src": 121.83
+   }
+  ]
+ }
+}

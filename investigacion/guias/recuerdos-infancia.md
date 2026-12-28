@@ -77,3 +77,32 @@ Casi empate con muestras pequeñas. Decisión: canal en español y, en cada vide
 2. Mirar dos fotogramas por plano del video final.
 3. Ningún subtítulo debe tapar un número o texto importante (bajar con `caption_y`).
 4. Comprobar las voces con `isla/tools/oir.mjs`.
+
+## Primeros resultados (27-dic-2026, 9:27 p. m.)
+| Video | Horas | Vistas | Me gusta |
+|---|---|---|---|
+| El control desconectado | 10,5 | 28.029 | 563 |
+| Apagabas la tele | 4,5 | 13.300 (107 % visto de media) | 202 |
+| Saqué 67 (formato anterior) | 34 | 4.017 | 66 |
+
+El formato de recuerdo de infancia de 38 s supera varias veces a todo lo anterior. Suscriptores: 51 → 141 en un día. **Queda como formato principal.**
+
+## Qué se ve ahora (medido el 27-dic-2026)
+- **Canal modelo del mismo formato:** desde que cambió a recuerdos, sus videos van de 4.330 a 4,2 millones. Lo más alto: «te hacías el dormido en el coche» (4,2 M), «te dormías en el sofá» (374 mil), «cambias un 3 por un 8» (294 mil), «finges estar enfermo» (166 mil), «le ganabas el pulso a tu padre» (80 mil).
+- **Comedia de mamá latina:** «mamá limpia porque viene visita» (533 mil), «ven un momentico» (253 mil), «te manda a la nevera» (233 mil), «mamá trapea» (116 mil). Mediana del canal: 28.940.
+- **Memes sueltos** (recopilaciones y trends de fin de año): vistas altas, pero dependen de audios y personajes ajenos y caducan en días. No se usan como formato; sí un guiño propio (el 67).
+- **El piso es lava + mamá trapeando:** pocos videos en español (106 mil el mejor).
+
+## Receta
+1. Una trampa o juego que casi todos hicieron de niños, visible en el primer fotograma.
+2. Exagerarlo con imaginación (lava, 67 grados) y al menos dos chistes antes del segundo 14.
+3. «Veinte años después» hacia el 40 %.
+4. Descubrir que mamá o papá lo sabían o ayudaban, con una pista escondida desde el principio.
+5. Último chiste que repite uno anterior y pega con el inicio (para que se repita).
+
+## Siguientes ideas
+- Viene visita: «esas galletas son para la visita».
+- Te hacías el dormido para que papá te cargara (ya muy hecha: necesita giro propio).
+- «Ve a traer eso»… y nunca lo encontrabas (la nevera infinita).
+- Mamá contando hasta tres (¿qué pasaba en el tres?).
+- Ir por el control remoto sin tocar el piso, el monstruo debajo de la cama.

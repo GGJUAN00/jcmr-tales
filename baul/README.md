@@ -4,6 +4,8 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| Oías las llaves de tu mamá y APAGABAS LA TELE 📺🔑 #historias #animacion #infancia | 27 dic 2026 | 65 MB | 10 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-tele) | [Ver](https://youtu.be/_GieXt2ap7I) |
+| Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia | 27 dic 2026 | 63 MB | 10 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-control) | [Ver](https://youtu.be/Du7KYWuxAb4) |
 | ¡Saqué 67 en el examen… y hoy tengo 67 AÑOS! 😳👴 | 26 dic 2026 | 131 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sesentaysiete) | [Ver](https://youtu.be/Mr-9xCYn2K8) |
 | Hoy mi papá es mi HIJO… y la razón estaba en una lista 😳👔 | 25 dic 2026 | 155 MB | 25 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-papahijo) | [Ver](https://youtu.be/fzqTJureaA4) |
 | Hay 23 COPIAS de mí… y mi familia las PREFIERE 😳 | 25 dic 2026 | 166 MB | 24 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-copias) | [Ver](https://youtu.be/Z8PrwTlnZ5Y) |
@@ -23,6 +25,5 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia — 27 dic 2026
-- Oías las llaves de tu mamá y APAGABAS LA TELE 📺🔑 #historias #animacion #infancia — 27 dic 2026
+- Tu mamá trapeaba… y el piso se volvía LAVA 🌋🧹 #historias #animacion #infancia — 28 dic 2026
 - Fingías estar ENFERMO y el termómetro marcaba 67 GRADOS 🤒🌡️ #historias #animacion #infancia — 28 dic 2026

@@ -1,0 +1,37 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC recordando, cercano)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.12
+  },
+  "jc": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC en escena, nervioso)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.65,
+   "speed": 1.15
+  },
+  "nino": {
+   "voice_id": "iFhPOZcajR7W3sDL39qJ",
+   "_nombre": "Blackie (el hermano menor, de niño)",
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "speed": 1.1
+  },
+  "mayor": {
+   "voice_id": "la6RPabI2cxKM6nIEr7B",
+   "_nombre": "Leo Timoteo (el hermano, ya grande)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.65,
+   "speed": 1.05
+  }
+ }
+}
