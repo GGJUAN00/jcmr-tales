@@ -58,7 +58,7 @@ async function accessToken() {
   return t.access_token;
 }
 
-async function api(url, opts = {}) {
+export async function api(url, opts = {}) {
   const res = await fetch(url, { ...opts, headers: { Authorization: `Bearer ${await accessToken()}`, ...(opts.headers ?? {}) } });
   if (!res.ok) throw new Error(`YouTube ${res.status}: ${(await res.text()).slice(0, 500)}`);
   return res;
@@ -378,7 +378,7 @@ try {
   else if (cmd === "retencion") await retencion(arg);
   else if (cmd === "canales") await canales(arg, process.argv[4]);
   else if (cmd === "mercado") await mercado(arg, process.argv[4]);
-  else console.log("uso: auth | whoami | hora [youtube|tiktok] [slug] | reservar youtube|tiktok <slug> [auto|ISO] [título] | calendario | subir <proyecto> | estado <videoId>");
+  else if (/youtube\.mjs$/.test(process.argv[1] ?? "")) console.log("uso: auth | whoami | hora [youtube|tiktok] [slug] | reservar youtube|tiktok <slug> [auto|ISO] [título] | calendario | subir <proyecto> | estado <videoId>");
 } catch (e) {
   console.error(`[youtube] ERROR: ${e.message}`);
   process.exit(1);

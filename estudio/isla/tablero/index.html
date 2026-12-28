@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estadísticas JCMR Tales</title>
+<style>
+:root{color-scheme:light;--plano:#f5f5f3;--sup:#fff;--t1:#191919;--t2:#666;--linea:#e6e6e3;--s0:#257de0;--s1:#f47230;--s2:#00b894;--s3:#f2a600;--bien:#0aac23;--aviso:#fbb315;--serio:#f18a59;--gris:#9c9c9c}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--plano:#111;--sup:#191919;--t1:#efefef;--t2:#9c9c9c;--linea:#2e2e2e;--s0:#338ced;--s1:#e76624;--s2:#00a888;--s3:#d28e05;--gris:#6f6f6f}}
+*{box-sizing:border-box}body{margin:0;background:var(--plano);color:var(--t1);font:15px/1.45 system-ui,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:0 auto;padding:24px 20px 48px;display:grid;gap:16px}
+header{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between}
+h1{font-size:24px;margin:0;letter-spacing:-.01em}h2{font-size:16px;margin:0 0 2px}p{margin:0}.nota{color:var(--t2);font-size:13px}
+#error{background:var(--sup);border-left:3px solid var(--serio);padding:10px 14px;border-radius:6px}
+.caja{background:var(--sup);border:1px solid var(--linea);border-radius:10px;padding:16px;min-width:0}
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.cifra b{display:block;font-size:30px;line-height:1.15;font-weight:650;letter-spacing:-.02em}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#analisis{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}#analisis b{display:block;font-size:13px;color:var(--t2);font-weight:600}
+.tabla{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:12px;color:var(--t2);font-weight:600;text-align:right;padding:6px 10px;border-bottom:1px solid var(--linea);white-space:nowrap}td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--linea);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0;white-space:normal;min-width:240px}td a{color:inherit;text-decoration:none}td a:hover{text-decoration:underline}tr:last-child td{border-bottom:0}
+.est{display:inline-flex;gap:6px;align-items:center}.est i{font-style:normal;font-weight:700}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:13px;color:var(--t2)}.ley span::before{content:"";display:inline-block;width:14px;height:2px;background:var(--c);vertical-align:middle;margin-right:6px}
+svg{display:block;width:100%;height:auto;outline-offset:2px;touch-action:pan-y}svg text{fill:var(--t2);font-size:12px}
+.graf{position:relative}.globo{position:absolute;pointer-events:none;background:var(--sup);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 16px #0002;top:8px;max-width:260px;z-index:2}.globo b{margin-right:6px}.globo div::before{content:"";display:inline-block;width:12px;height:2px;background:var(--c,transparent);vertical-align:middle;margin-right:6px}
+select{font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linea);border-radius:6px;padding:6px 8px;max-width:100%;margin:8px 0}
+.barra{display:grid;grid-template-columns:110px 1fr 52px;gap:10px;align-items:center;font-size:13px;margin-top:8px}.barra div{height:12px;border-radius:0 4px 4px 0;background:var(--s0);min-width:2px}.barra span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#prox{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+@media(max-width:760px){.cifras{grid-template-columns:1fr 1fr}.dos{grid-template-columns:1fr}main{padding:16px 12px 32px}}
+</style></head><body><main>
+<header><h1>Estadísticas de JCMR Tales</h1><p class="nota" id="hora" aria-live="off">Cargando…</p></header>
+<p id="error" hidden></p>
+<section class="cifras" id="cifras"></section>
+<section class="dos"><div class="caja"><h2>Lo que dicen los números</h2><ul id="analisis"></ul></div>
+<div class="caja"><h2>Cómo crecen tus últimos videos</h2><p class="nota">Vistas según las horas desde que salió cada uno</p><div id="crece"></div></div></section>
+<section class="caja"><h2>Tus videos ahora</h2><p class="nota">«Última hora» se calcula con las lecturas que guarda este tablero.</p><div class="tabla"><table id="videos"></table></div></section>
+<section class="caja"><h2>En qué segundo se va la gente</h2><p class="nota" id="retnota"></p><div id="retencion"></div></section>
+<section class="dos"><div class="caja"><h2>Desde dónde te ven</h2><p class="nota" id="audnota"></p><div id="paises"></div></div><div class="caja"><h2>Edades de tu público</h2><p class="nota">Parte del público de cada edad</p><div id="edades"></div></div></section>
+<section class="caja"><h2>Próximos estrenos</h2><ul id="prox"></ul></section>
+</main><script>
+const $=i=>document.getElementById(i),n=x=>Math.round(x).toLocaleString('es-CO',{useGrouping:'always'}),d1=x=>x.toFixed(1).replace('.',',');
+const el=(t,o={},...h)=>{const e=document.createElement(t);for(const k in o)k==='style'?e.setAttribute('style',o[k]):k in e?e[k]=o[k]:e.setAttribute(k,o[k]);e.append(...h);return e};
+const sv=(t,o={},x)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in o)e.setAttribute(k,o[k]);if(x!=null)e.textContent=x;return e};
+const cuando=t=>new Date(t).toLocaleString('es-CO',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'});
+const edad=h=>h<1?Math.round(h*60)+' min':h<48?Math.round(h)+' h':Math.round(h/24)+' días';
+const E={fuerte:['▲','Creciendo fuerte','--bien'],crece:['▲','Sigue creciendo','--bien'],arrancando:['●','Arrancando','--aviso'],quieto:['■','Casi quieto','--gris'],midiendo:['…','Midiendo','--gris']};
+let D=null,sel=null;
+const paso=m=>{const p=10**Math.floor(Math.log10(m/3||1));return [1,2,5,10].map(k=>k*p).find(k=>m/k<=4)};
+// Gráfica de líneas con guía vertical: series=[{c,nombre,p:[[x,y]]}]
+function lineas(caja,series,{xmax,ymax,fx,fy,globo,ref,etq,desc}){
+  const W=620,A=270,L=52,R=16,T=14,B=30,X=v=>L+v/xmax*(W-L-R),Y=v=>A-B-v/ymax*(A-T-B);
+  const s=sv('svg',{viewBox:`0 0 ${W} ${A}`,role:'img','aria-label':desc,tabindex:0}),g=el('div',{className:'graf'}),py=paso(ymax),px=paso(xmax);
+  for(let y=0;y<=ymax+1e-9;y+=py){s.append(sv('line',{x1:L,x2:W-R,y1:Y(y),y2:Y(y),stroke:'var(--linea)'}),sv('text',{x:L-8,y:Y(y)+4,'text-anchor':'end'},fy(y)))}
+  for(let x=0;x<=xmax+1e-9;x+=px)s.append(sv('text',{x:X(x),y:A-8,'text-anchor':'middle'},fx(x)));
+  for(const q of series){s.append(sv('path',{d:'M'+q.p.map(([x,y])=>X(x).toFixed(1)+' '+Y(y).toFixed(1)).join('L'),fill:'none',stroke:q.c,'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'}));if(q.punto!==false){const u=q.p.at(-1);s.append(sv('circle',{cx:X(u[0]),cy:Y(u[1]),r:4,fill:q.c,stroke:'var(--sup)','stroke-width':2}))}}
+  if(ref){s.append(sv('line',{x1:L,x2:W-R,y1:Y(ref.y),y2:Y(ref.y),stroke:'var(--t2)','stroke-width':1.5,'stroke-dasharray':'6 4'}),sv('text',{x:W-R,y:Y(ref.y)-6,'text-anchor':'end'},ref.t))}
+  if(etq)s.append(sv('circle',{cx:X(etq.x),cy:Y(etq.y),r:5,fill:'var(--sup)',stroke:'var(--t1)','stroke-width':2}));
+  const guia=sv('line',{y1:T,y2:A-B,stroke:'var(--t2)',visibility:'hidden'});s.append(guia);const b=el('div',{className:'globo',hidden:true});g.append(s,b);
+  const xs=[...new Set(series.flatMap(q=>q.p.map(p=>p[0])))].sort((a,b)=>a-b);let k=0;
+  const ver=x=>{guia.setAttribute('x1',X(x));guia.setAttribute('x2',X(x));guia.setAttribute('visibility','visible');b.replaceChildren(...globo(x));b.hidden=false;const f=X(x)/W;b.style.left=f<.5?`calc(${f*100}% + 12px)`:'auto';b.style.right=f<.5?'auto':`calc(${100-f*100}% + 12px)`};
+  const no=()=>{guia.setAttribute('visibility','hidden');b.hidden=true};
+  s.onpointermove=ev=>{const r=s.getBoundingClientRect(),v=((ev.clientX-r.left)/r.width*W-L)/(W-L-R)*xmax;k=xs.reduce((m,x,i)=>Math.abs(x-v)<Math.abs(xs[m]-v)?i:m,0);ver(xs[k])};s.onpointerleave=no;s.onblur=no;s.onfocus=()=>ver(xs[k]);
+  s.onkeydown=ev=>{const q={ArrowRight:1,ArrowLeft:-1}[ev.key];if(q){ev.preventDefault();k=Math.max(0,Math.min(xs.length-1,k+q));ver(xs[k])}};
+  caja.append(g)}
+const en=(p,x)=>{for(let i=1;i<p.length;i++)if(p[i][0]>=x){const[a,b]=[p[i-1],p[i]];return a[1]+(b[1]-a[1])*(b[0]===a[0]?1:(x-a[0])/(b[0]-a[0]))}return null};
+const corto=t=>t.length>42?t.slice(0,40).trim()+'…':t;
+function cifra(v,t,x){return el('div',{className:'caja cifra'},el('span',{className:'nota'},t),el('b',{},v),el('span',{className:'nota'},x))}
+function pinta(){
+  if(D.cargando){$('hora').textContent='Leyendo YouTube…'}
+  $('error').hidden=!D.error;if(D.error)$('error').textContent='YouTube no respondió en la última lectura. Se muestran los últimos datos guardados. Detalle: '+D.error;
+  if(D.cargando)return;
+  const V=D.videos,m=V.filter(x=>x.hora!=null).sort((a,b)=>b.hora-a.hora)[0];
+  $('cifras').replaceChildren(cifra(D.horaTot==null?'—':'+'+n(D.horaTot),'Vistas en la última hora',D.horaTot==null?'Aparece tras unos 20 minutos':'Todos los videos juntos'),cifra(n(D.total),'Vistas en total',V.length+' videos publicados'),cifra(n(D.subs),'Suscriptores',D.subsDesde?`${D.subsDesde.n>=0?'+':''}${n(D.subsDesde.n)} desde el ${new Date(D.subsDesde.at).toLocaleString('es-CO',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}`:'Sin comparación todavía'),cifra(m&&m.hora?'+'+n(m.hora):'—','El que más crece, por hora',m&&m.hora?corto(m.t):'Midiendo'));
+  const th=['Video','Salió hace','Vistas','Última hora','Por hora de vida','Me gusta','% visto','Estado'];
+  $('videos').replaceChildren(el('thead',{},el('tr',{},...th.map(t=>el('th',{scope:'col'},t)))),el('tbody',{},...V.map(x=>{const[i,t,c]=E[x.estado];return el('tr',{},el('td',{},el('a',{href:'https://youtu.be/'+x.id,target:'_blank',rel:'noopener'},x.t)),el('td',{},edad(x.horas)),el('td',{},n(x.v)),el('td',{},x.hora==null?'—':'+'+n(x.hora)),el('td',{},n(x.v/Math.max(x.horas,.25))),el('td',{},`${n(x.l)} (${x.v?d1(x.l/x.v*100):0} %)`),el('td',{},x.pct==null?'—':Math.round(x.pct)+' %'),el('td',{},el('span',{className:'est'},el('i',{style:`color:var(${c})`},i),t)))})));
+  $('analisis').replaceChildren(...D.analisis.map(([t,x])=>el('li',{},el('b',{},t),x)));
+  const U=V.slice(0,4).filter(x=>x.serie[1]?.[0]<=12).sort((a,b)=>a.ranura-b.ranura);$('crece').replaceChildren();
+  if(U.length){$('crece').append(el('div',{className:'ley'},...U.map(x=>el('span',{style:`--c:var(--s${x.ranura})`},corto(x.t)))));
+    const xm=Math.min(72,Math.max(...U.map(x=>x.serie.at(-1)[0]))),ser=U.map(x=>({c:`var(--s${x.ranura})`,x,p:x.serie.filter(p=>p[0]<=xm)}));
+    lineas($('crece'),ser,{xmax:xm,ymax:Math.max(...ser.map(q=>q.p.at(-1)[1]))*1.06||1,fx:v=>Math.round(v*10)/10+' h',fy:v=>v>=1000?n(v/1000)+' mil':n(v),desc:'Vistas de los últimos videos según las horas desde su estreno',globo:x=>[el('span',{className:'nota'},`A las ${d1(x)} h`),...ser.map(q=>[q,en(q.p,x)]).filter(q=>q[1]!=null).map(([q,v])=>el('div',{style:`--c:${q.c}`},el('b',{},n(v)),corto(q.x.t)))]});
+    $('crece').append(el('p',{className:'nota'},'Entre una lectura y otra se dibuja una línea recta. Solo aparecen los videos seguidos desde sus primeras horas.'))}
+  reten();
+  const barras=(c,f,tot)=>c.replaceChildren(...f.map(([t,v])=>el('div',{className:'barra',title:`${t}: ${d1(v)} %`},el('span',{},t),el('div',{style:`width:${v/tot*100}%`}),el('span',{},Math.round(v)+' %'))));
+  const nota=D.retHasta?`Datos de YouTube hasta el ${new Date(D.retHasta+'T12:00').toLocaleDateString('es-CO',{day:'numeric',month:'long'})}`:'Leyendo…';$('audnota').textContent=nota;
+  if(D.aud){const P=D.aud.pais.map(r=>[new Intl.DisplayNames('es',{type:'region'}).of(r[0]),r[1]]),s=D.aud.fuente.reduce((a,r)=>a+r[1],0);const q=P.slice(0,7).map(([t,v])=>[t,v/s*100]);barras($('paises'),q,Math.max(...q.map(r=>r[1])));
+    const e=D.aud.edad.map(r=>[r[0].replace('age','').replace(/-$/,' o más').replace('-',' a '),r[1]]);barras($('edades'),e,Math.max(...e.map(r=>r[1])))}
+  $('prox').replaceChildren(...(D.prox.length?D.prox.map(x=>el('li',{},el('b',{},cuando(x.at)),' · '+x.t)):[el('li',{},'No hay videos programados.')]));
+}
+function reten(){
+  const c=$('retencion'),L=D.videos.filter(x=>D.ret[x.id]?.curva.length);if(c.contains(document.activeElement)&&document.activeElement.tagName==='SELECT')return;c.replaceChildren();
+  const falta=D.videos.filter(x=>!D.ret[x.id]);
+  $('retnota').textContent=D.retError?'YouTube no entregó estos datos: '+D.retError:!D.retAt?'Leyendo…':'YouTube entrega esta parte con unos dos días de retraso.'+(falta.length?` Todavía ${falta.length===1?'falta':'faltan'}: ${falta.map(x=>'«'+corto(x.t)+'»').join(', ')}.`:'');
+  if(!L.length)return;if(!L.some(x=>x.id===sel))sel=L[0].id;
+  const v=L.find(x=>x.id===sel),R=D.ret[sel],p=R.curva.map(([a,b])=>[a*v.s,b*100]),dice=s=>{const q=R.frases.filter(f=>f[0]<=s+.05).slice(-4);return q.map(f=>f[1]).join(' ')};
+  c.append(el('select',{'aria-label':'Elegir video',onchange:e=>{sel=e.target.value;e.target.blur();reten()}},...L.map(x=>el('option',{value:x.id,selected:x.id===sel},x.t))));
+  let pe=null;for(let i=0;i<p.length;i++){const j=p.findIndex(q=>q[0]>=p[i][0]+2);if(j<0||p[i][0]<1)continue;const k=p[i][1]-p[j][1];if(!pe||k>pe.k)pe={k,a:p[i],b:p[j]}}
+  if(pe&&pe.k>0)c.append(el('p',{},`La caída más fuerte va del segundo ${Math.round(pe.a[0])} al ${Math.round(pe.b[0])}: la curva baja ${Math.round(pe.k)} puntos${dice(pe.b[0])?`, mientras se oye «…${dice(pe.b[0])}»`:''}. De media ven ${Math.round(R.pct)} % del video y se quedan ${Math.round(R.quedan*100)} de cada 100.`));
+  lineas(c,[{c:'var(--s0)',p,punto:false}],{xmax:v.s,ymax:Math.max(110,...p.map(q=>q[1])),fx:x=>x+' s',fy:y=>y+' %',etq:pe&&{x:pe.a[0],y:pe.a[1]},desc:'Porcentaje de gente que sigue viendo en cada segundo de '+v.t,globo:x=>[el('span',{className:'nota'},`Segundo ${d1(x)}`),el('div',{style:'--c:var(--s0)'},el('b',{},Math.round(en(p,x)??p[0][1])+' %'),'sigue viendo'),...(dice(x)?[el('span',{className:'nota'},'«…'+dice(x)+'»')]:[])]})
+}
+async function lee(){try{const a=!D||!D.at?null:D.at,r=await(await fetch('/datos')).json();D=r;if(r.at!==a||!r.retAt||!lee.ret){pinta();lee.ret=r.retAt}}catch{$('error').hidden=false;$('error').textContent='El tablero se cerró en el computador. Vuelve a abrirlo con el acceso «Estadisticas JCMR».'}}
+setInterval(()=>{if(D?.at){const s=Math.round((Date.now()-D.at)/1000);$('hora').textContent='Leído de YouTube hace '+(s<60?s+' s':Math.round(s/60)+' min')+' · se actualiza cada minuto'}},1000);
+lee();setInterval(lee,5000);
+</script></body></html>

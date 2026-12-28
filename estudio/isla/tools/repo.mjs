@@ -28,6 +28,7 @@ function armar(){
   copia("../guia-canal-aventuras.md","investigacion/guias/inicio-del-canal.md");copia("isla/guia-cuentas-y-publicacion.md","investigacion/guias/cuentas-y-publicacion.md");
   for(const f of fs.readdirSync("isla/guiones"))if(todosFuera||!/^temporada/.test(f))copia(`isla/guiones/${f}`,`guiones/${f}`);
   arbol("isla/blender","estudio/isla/blender",p=>/\.py$/.test(p));arbol("isla/tools","estudio/isla/tools",p=>/\.(mjs|ps1)$/.test(p));arbol("isla/sonido","estudio/isla/sonido",p=>/\.(mjs|json)$/.test(p));
+  for(const f of ["servidor.mjs","index.html"])copia(`isla/tablero/${f}`,`estudio/isla/tablero/${f}`);
   for(const f of fs.readdirSync("isla"))if(/\.mjs$|^LEEME\.md$|^voices\.json$/.test(f))copia(`isla/${f}`,`estudio/isla/${f}`);
   arbol("src/isla","estudio/src/isla",p=>/\.tsx?$/.test(p));for(const f of["package.json","tsconfig.json"])copia(f,`estudio/${f}`);
   if(fs.existsSync("sfx/credits.json"))copia("sfx/credits.json","estudio/creditos-de-sonido.json");
