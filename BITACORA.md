@@ -1,6 +1,7 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **Quinto video de recuerdos** terminado: 36 segundos, 27 planos, uno nuevo cada 1,3. Programado para el martes 29 a las 6:00 p. m. Incluye pista de voz en inglés.
 - **«El piso se volvía LAVA»** terminado: 33,6 segundos, 27 planos. Programado para hoy a las 12:00 p. m.
 - **Corregido antes de subirlo:** en dos planos el palo del trapero tapaba la cara de JC. Ahora pasa por su mano, y solo se repitieron esos 99 fotogramas.
 - **Números de la madrugada:** «El control desconectado» 28.640 vistas; «Apagabas la tele» 20.032.

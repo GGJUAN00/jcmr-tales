@@ -106,3 +106,8 @@ El formato de recuerdo de infancia de 38 s supera varias veces a todo lo anterio
 - «Ve a traer eso»… y nunca lo encontrabas (la nevera infinita).
 - Mamá contando hasta tres (¿qué pasaba en el tres?).
 - Ir por el control remoto sin tocar el piso, el monstruo debajo de la cama.
+
+## «Mamá cuenta hasta tres»: medición del 28 de diciembre
+- 107 videos parecidos de hasta 90 s; 83 son de diciembre: el tema está subiendo.
+- Canales de menos de 2.000 suscriptores: 18.349 vistas típicas, y 34 de 54 videos pasan de 10.000. Entre 2.000 y 10.000 suscriptores: 37.773 típicas.
+- Hay muchas versiones, así que lo que cuenta es el giro. En las 18 descripciones revisadas no apareció el nuestro: de adulto cuentas tú y descubres que mamá tampoco sabía qué pasaba en el tres, por eso inventó el «dos y medio».

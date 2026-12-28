@@ -27,3 +27,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 - Tu mamá trapeaba… y el piso se volvía LAVA 🌋🧹 #historias #animacion #infancia — 28 dic 2026
 - Fingías estar ENFERMO y el termómetro marcaba 67 GRADOS 🤒🌡️ #historias #animacion #infancia — 28 dic 2026
+- Tu mamá decía "DOS Y MEDIO"… y 20 años después descubres por qué ☝️😱 #historias #animacion #infancia — 29 dic 2026
