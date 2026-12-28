@@ -86,7 +86,7 @@ function datos() {
   });
   const horaTot = videos.some((x) => x.hora != null) ? videos.reduce((a, x) => a + (x.hora ?? 0), 0) : null, total = videos.reduce((a, x) => a + x.v, 0);
   const an = [], M = [...videos].filter((x) => x.hora).sort((a, b) => b.hora - a.hora)[0];
-  if (M && horaTot) an.push(["Qué mueve el canal ahora", `«${M.t}» trae ${Math.round(M.hora / horaTot * 100)} % de las vistas de la última hora (${num(M.hora)} por hora).`]);
+  if (M && horaTot) an.push(["Qué mueve el canal ahora", `«${M.t}» trae ${Math.round(M.hora / horaTot * 100)} % de las vistas nuevas (unas ${num(M.hora)} por hora).`]);
   const c = videos.filter((x) => x.s <= 45 && x.horas > 8), l = videos.filter((x) => x.s > 45 && x.horas > 8);
   if (c.length && l.length) an.push(["Cortos contra largos", `Tus videos de hasta 45 s tienen ${num(med(c.map((x) => x.v)))} vistas típicas (${c.length} ${c.length === 1 ? "video" : "videos"}); los más largos, ${num(med(l.map((x) => x.v)))} (${l.length}). Los cortos son también los de recuerdos de infancia, así que no se sabe cuánto pone cada cosa.`]);
   const lk = videos.filter((x) => x.v > 500).sort((a, b) => b.l / b.v - a.l / a.v);

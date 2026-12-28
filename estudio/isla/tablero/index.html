@@ -29,7 +29,7 @@ select{font:inherit;color:inherit;background:var(--sup);border:1px solid var(--l
 <section class="cifras" id="cifras"></section>
 <section class="dos"><div class="caja"><h2>Lo que dicen los números</h2><ul id="analisis"></ul></div>
 <div class="caja"><h2>Cómo crecen tus últimos videos</h2><p class="nota">Vistas según las horas desde que salió cada uno</p><div id="crece"></div></div></section>
-<section class="caja"><h2>Tus videos ahora</h2><p class="nota">«Última hora» se calcula con las lecturas que guarda este tablero.</p><div class="tabla"><table id="videos"></table></div></section>
+<section class="caja"><h2>Tus videos ahora</h2><p class="nota">«Ritmo por hora» compara la lectura de ahora con la más cercana a hace una hora. YouTube suma las vistas a saltos, así que puede moverse de golpe.</p><div class="tabla"><table id="videos"></table></div></section>
 <section class="caja"><h2>En qué segundo se va la gente</h2><p class="nota" id="retnota"></p><div id="retencion"></div></section>
 <section class="dos"><div class="caja"><h2>Desde dónde te ven</h2><p class="nota" id="audnota"></p><div id="paises"></div></div><div class="caja"><h2>Edades de tu público</h2><p class="nota">Parte del público de cada edad</p><div id="edades"></div></div></section>
 <section class="caja"><h2>Próximos estrenos</h2><ul id="prox"></ul></section>
@@ -66,8 +66,8 @@ function pinta(){
   $('error').hidden=!D.error;if(D.error)$('error').textContent='YouTube no respondió en la última lectura. Se muestran los últimos datos guardados. Detalle: '+D.error;
   if(D.cargando)return;
   const V=D.videos,m=V.filter(x=>x.hora!=null).sort((a,b)=>b.hora-a.hora)[0];
-  $('cifras').replaceChildren(cifra(D.horaTot==null?'—':'+'+n(D.horaTot),'Vistas en la última hora',D.horaTot==null?'Aparece tras unos 20 minutos':'Todos los videos juntos'),cifra(n(D.total),'Vistas en total',V.length+' videos publicados'),cifra(n(D.subs),'Suscriptores',D.subsDesde?`${D.subsDesde.n>=0?'+':''}${n(D.subsDesde.n)} desde el ${new Date(D.subsDesde.at).toLocaleString('es-CO',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}`:'Sin comparación todavía'),cifra(m&&m.hora?'+'+n(m.hora):'—','El que más crece, por hora',m&&m.hora?corto(m.t):'Midiendo'));
-  const th=['Video','Salió hace','Vistas','Última hora','Por hora de vida','Me gusta','% visto','Estado'];
+  $('cifras').replaceChildren(cifra(D.horaTot==null?'—':'+'+n(D.horaTot),'Ritmo actual, por hora',D.horaTot==null?'Aparece tras unos 20 minutos':'Todos los videos juntos'),cifra(n(D.total),'Vistas en total',V.length+' videos publicados'),cifra(n(D.subs),'Suscriptores',D.subsDesde?`${D.subsDesde.n>=0?'+':''}${n(D.subsDesde.n)} desde el ${new Date(D.subsDesde.at).toLocaleString('es-CO',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}`:'Sin comparación todavía'),cifra(m&&m.hora?'+'+n(m.hora):'—','El que más crece, por hora',m&&m.hora?corto(m.t):'Midiendo'));
+  const th=['Video','Salió hace','Vistas','Ritmo por hora','Media por hora','Me gusta','% visto','Estado'];
   $('videos').replaceChildren(el('thead',{},el('tr',{},...th.map(t=>el('th',{scope:'col'},t)))),el('tbody',{},...V.map(x=>{const[i,t,c]=E[x.estado];return el('tr',{},el('td',{},el('a',{href:'https://youtu.be/'+x.id,target:'_blank',rel:'noopener'},x.t)),el('td',{},edad(x.horas)),el('td',{},n(x.v)),el('td',{},x.hora==null?'—':'+'+n(x.hora)),el('td',{},n(x.v/Math.max(x.horas,.25))),el('td',{},`${n(x.l)} (${x.v?d1(x.l/x.v*100):0} %)`),el('td',{},x.pct==null?'—':Math.round(x.pct)+' %'),el('td',{},el('span',{className:'est'},el('i',{style:`color:var(${c})`},i),t)))})));
   $('analisis').replaceChildren(...D.analisis.map(([t,x])=>el('li',{},el('b',{},t),x)));
   const U=V.slice(0,4).filter(x=>x.serie[1]?.[0]<=12).sort((a,b)=>a.ranura-b.ranura);$('crece').replaceChildren();
