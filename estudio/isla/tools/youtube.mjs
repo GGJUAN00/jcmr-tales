@@ -193,6 +193,7 @@ async function upload(projArg) {
   if (why) throw new Error(`La hora ${fmt(when)} ${why}. Libre más cercana: ${fmt(bestTime("youtube", new Date(), cal, slug))} — usa "publishAt": "auto"`);
   if (when.getTime() - Date.now() < 2 * 3600e3) throw new Error("La hora programada debe estar al menos 2 horas en el futuro");
   await whoami();
+  for (const t of [meta.title, meta.en?.title]) if (t && [...t].length > 100 || t && t.length > 100) throw new Error(`El título tiene ${t.length} caracteres y YouTube admite 100: ${t}`);
   const body = {
     snippet: { title: meta.title, description: meta.description, tags: meta.tags ?? [], categoryId: String(meta.categoryId ?? 1), defaultLanguage: "es", defaultAudioLanguage: "es" },
     status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: !!meta.madeForKids, containsSyntheticMedia: !!meta.syntheticMedia, embeddable: true },

@@ -1,6 +1,9 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **«Solo en la fila del súper»** terminado: 39,7 segundos, 27 planos. Programado para el martes 29 a las 12:00 p. m. Incluye pista de voz en inglés.
+- **Corregido antes de subirlo:** el número de la camiseta atravesaba la barba en un plano; solo se repitieron 35 fotogramas.
+- **Temas nuevos medidos** y lista de temas usados, en la guía de recuerdos de infancia.
 - **Tablero de estadísticas propio:** vistas, me gusta y suscriptores leídos de la API cada minuto, vistas por hora, retención por segundo con la frase que suena, países y edades.
 - **Quinto video de recuerdos** terminado: 36 segundos, 27 planos, uno nuevo cada 1,3. Programado para el martes 29 a las 6:00 p. m. Incluye pista de voz en inglés.
 - **«El piso se volvía LAVA»** terminado: 33,6 segundos, 27 planos. Programado para hoy a las 12:00 p. m.

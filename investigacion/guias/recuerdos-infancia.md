@@ -111,3 +111,15 @@ El formato de recuerdo de infancia de 38 s supera varias veces a todo lo anterio
 - 107 videos parecidos de hasta 90 s; 83 son de diciembre: el tema está subiendo.
 - Canales de menos de 2.000 suscriptores: 18.349 vistas típicas, y 34 de 54 videos pasan de 10.000. Entre 2.000 y 10.000 suscriptores: 37.773 típicas.
 - Hay muchas versiones, así que lo que cuenta es el giro. En las 18 descripciones revisadas no apareció el nuestro.
+
+## Temas ya usados (no repetir)
+Control desconectado · apagar la tele al oír las llaves · termómetro 67 · el piso es lava · contar hasta tres · solo en la fila del supermercado · la luz del carro de noche.
+
+## Medición del 28 de diciembre (madrugada)
+| Idea | Lo que se vio | Decisión |
+|---|---|---|
+| Solo en la fila del súper | En inglés, 31 videos de canales pequeños con 23.104 vistas típicas; en español casi no hay | Hacer |
+| La luz del carro de noche | Un video de 4,2 millones y solo dos más en español | Hacer |
+| «Si voy yo y lo encuentro» | Decenas de versiones, 3.870 típicas | Saturada |
+| Llega la visita | 1.409 típicas | Baja prioridad |
+| Correr al apagar la luz | 1.341 típicas en inglés | Descartada |
