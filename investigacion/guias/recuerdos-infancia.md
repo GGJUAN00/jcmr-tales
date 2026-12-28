@@ -123,3 +123,13 @@ Control desconectado · apagar la tele al oír las llaves · termómetro 67 · e
 | «Si voy yo y lo encuentro» | Decenas de versiones, 3.870 típicas | Saturada |
 | Llega la visita | 1.409 típicas | Baja prioridad |
 | Correr al apagar la luz | 1.341 típicas en inglés | Descartada |
+
+## Medición del 28 de diciembre (mediodía)
+| Tema | Canales pequeños: mediana | Pasan de 10.000 |
+|---|---|---|
+| «Ya nos vamos» (inglés) | 27.231 | 36 de 37 |
+| El jarrón roto / «no me voy a enojar» (inglés) | 22.520 | 28 de 38 |
+| El jarrón roto (español) | 1.354 | pocos |
+| Mamá te guarda el dinero | 2.622 | saturado |
+
+En español casi nadie los hace con animación e historia: por eso se hacen los dos. Ya usados, no repetir: el jarrón roto y «ya nos vamos». Evitar el chiste de culpar al perro o al gato, ya está hecho.

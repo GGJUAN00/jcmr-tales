@@ -1,0 +1,515 @@
+{
+ "title": "El piso era lava",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[shouting] ¡Que nadie pise!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] Tu mamá trapeaba… ¡y el piso se volvía LAVA!",
+   "at": 1.17
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[urgent, funny] Y justo ahí… te daban ganas de ir al baño.",
+   "at": 3.54
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[excited, fast] Saltabas a un cojín. A otro cojín. ¡A tu papá!",
+   "at": 5.63
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[defeated, whispering] Llevo dos horas aquí.",
+   "at": 8.07
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[tense] Un salto más… y…",
+   "at": 9.59
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[furious] ¿Quién pisó?",
+   "at": 11.73
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[quick, innocent] ¡Mi papá!",
+   "at": 12.57
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, trapeas tú.",
+   "at": 13.54
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[shouting] ¡Que nadie pise!",
+   "at": 15.56
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused] Y tu hijo se queda ahí… sin cojines.",
+   "at": 16.79
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] Entonces lo entiendes.",
+   "at": 19.31
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[moved, warm] Los cojines nunca se cayeron solos. Los ponía ella.",
+   "at": 20.82
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[tender] Justo a la distancia de tus saltos.",
+   "at": 23.53
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[playful, whispering] Uy… se me cayó.",
+   "at": 25.65
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[joyful shouting] ¡El piso es lava!",
+   "at": 27.26
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[worried] ¿Y yo por dónde salgo?",
+   "at": 28.76
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[deadpan, amused] Papá… llevas dos horas ahí.",
+   "at": 30.36
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 2.04,
+   "text": "CUANDO MAMÁ TRAPEABA",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  },
+  {
+   "from": 13.44,
+   "to": 16.71,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 31.34,
+   "to": 33.58,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0,
+   "gain": -15
+  },
+  {
+   "name": "splash",
+   "at": 1.16,
+   "gain": -16,
+   "dur": 0.6
+  },
+  {
+   "name": "fire",
+   "at": 2.04,
+   "gain": -12,
+   "dur": 1.6
+  },
+  {
+   "name": "riser_burst",
+   "at": 1.94,
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 2.9,
+   "gain": -19,
+   "dur": 0.7
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 3.56,
+   "gain": -15
+  },
+  {
+   "name": "drip",
+   "at": 3.81,
+   "gain": -9
+  },
+  {
+   "name": "drip",
+   "at": 4.11,
+   "gain": -9
+  },
+  {
+   "name": "nariz_ding",
+   "at": 4.99,
+   "gain": -13
+  },
+  {
+   "name": "fire",
+   "at": 4.89,
+   "gain": -19,
+   "dur": 1
+  },
+  {
+   "name": "salto_banca",
+   "at": 5.65,
+   "gain": -10
+  },
+  {
+   "name": "tela_correr",
+   "at": 5.97,
+   "gain": -13,
+   "dur": 0.3
+  },
+  {
+   "name": "salto_banca",
+   "at": 6.57,
+   "gain": -10
+  },
+  {
+   "name": "tela_correr",
+   "at": 6.87,
+   "gain": -13,
+   "dur": 0.3
+  },
+  {
+   "name": "salto_banca",
+   "at": 7.27,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft",
+   "at": 7.54,
+   "gain": -9
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 7.9,
+   "gain": -16
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 8.7,
+   "gain": -11
+  },
+  {
+   "name": "riser",
+   "at": 9.51,
+   "gain": -17,
+   "dur": 1.2
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 9.61,
+   "gain": -12
+  },
+  {
+   "name": "splash",
+   "at": 10.82,
+   "gain": -7,
+   "dur": 0.8
+  },
+  {
+   "name": "hiss",
+   "at": 10.84,
+   "gain": -17,
+   "dur": 0.5
+  },
+  {
+   "name": "susto_golpe",
+   "at": 11.61,
+   "gain": -10
+  },
+  {
+   "name": "whoosh_short",
+   "at": 12.54,
+   "gain": -12
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 12.94,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 13.49,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 13.94,
+   "gain": -9
+  },
+  {
+   "name": "splash",
+   "at": 13.74,
+   "gain": -20,
+   "dur": 0.6
+  },
+  {
+   "name": "susto_golpe",
+   "at": 15.5,
+   "gain": -14
+  },
+  {
+   "name": "fire",
+   "at": 16.71,
+   "gain": -19,
+   "dur": 1.4
+  },
+  {
+   "name": "desinflar",
+   "at": 18.35,
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "name": "latido",
+   "at": 19.21,
+   "gain": -12,
+   "dur": 1
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 20.74,
+   "gain": -14
+  },
+  {
+   "name": "tela_correr",
+   "at": 22.82,
+   "gain": -12,
+   "dur": 0.3
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 22.62,
+   "gain": -15,
+   "dur": 1.2
+  },
+  {
+   "name": "salto_banca",
+   "at": 24.5,
+   "gain": -12
+  },
+  {
+   "name": "silbido_abuela",
+   "at": 25.4,
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "name": "tela_correr",
+   "at": 25.85,
+   "gain": -9,
+   "dur": 0.4
+  },
+  {
+   "name": "fire",
+   "at": 27.14,
+   "gain": -13,
+   "dur": 1
+  },
+  {
+   "name": "salto_banca",
+   "at": 27.24,
+   "gain": -10
+  },
+  {
+   "name": "risas_ninos",
+   "at": 27.44,
+   "gain": -15,
+   "dur": 0.9
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 28.46,
+   "gain": -15
+  },
+  {
+   "name": "drip",
+   "at": 28.81,
+   "gain": -9
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 30.34,
+   "gain": -15
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 31.44,
+   "gain": -11
+  },
+  {
+   "name": "risas_ninos",
+   "at": 32.38,
+   "gain": -17,
+   "dur": 1.1
+  }
+ ],
+ "duration": 33.58,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 33.58,
+   "y": 0.74
+  }
+ ],
+ "yellow": [
+  "nadie",
+  "pise!",
+  "LAVA!",
+  "baño.",
+  "cojín.",
+  "papá!",
+  "horas",
+  "pisó?",
+  "años",
+  "cojines.",
+  "entiendes.",
+  "solos.",
+  "ella.",
+  "saltos.",
+  "cayó.",
+  "lava!",
+  "salgo?"
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Que nadie pise",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 11.61
+   },
+   {
+    "name": "Quién pisó",
+    "emocion": "comedia",
+    "from": 11.61,
+    "to": 13.44
+   },
+   {
+    "name": "Veinte años",
+    "emocion": "emotivo",
+    "from": 13.44,
+    "to": 20.74
+   },
+   {
+    "name": "Los ponía ella",
+    "emocion": "emotivo",
+    "from": 20.74,
+    "to": 27.14
+   },
+   {
+    "name": "Es lava",
+    "emocion": "alegria",
+    "from": 27.14,
+    "to": 33.58
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Que nadie pise",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 11.61,
+    "src": 6
+   },
+   {
+    "seccion": "Quién pisó",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 11.61,
+    "dur": 1.83,
+    "src": 6.4
+   },
+   {
+    "seccion": "Veinte años",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 13.44,
+    "dur": 7.3,
+    "src": 63.7
+   },
+   {
+    "seccion": "Los ponía ella",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 20.74,
+    "dur": 6.4,
+    "src": 100.9
+   },
+   {
+    "seccion": "Es lava",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 27.14,
+    "dur": 6.44,
+    "src": 122.16
+   }
+  ]
+ }
+}

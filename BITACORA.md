@@ -1,6 +1,8 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **«El jarrón de mamá»** terminado: 39,6 segundos, 26 planos. Programado para el miércoles 30 a las 12:00 p. m. Incluye pista de voz en inglés.
+- **Vistas al mediodía:** «Apagabas la tele» 39.005; «El control desconectado» 29.245.
 - **«La luz prohibida del carro»** terminado: 38,4 segundos, 23 planos. Programado para el miércoles 30 a las 6:00 p. m. Incluye pista de voz en inglés.
 - **Títulos:** la herramienta de subida ahora avisa si pasan de 100 caracteres.
 - **Vistas a las 5:29 a. m.:** «Apagabas la tele» 32.661; «El control desconectado» 29.164.

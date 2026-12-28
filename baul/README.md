@@ -4,6 +4,7 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| Tu mamá trapeaba… y el piso se volvía LAVA 🌋🧹 #historias #animacion #infancia | 28 dic 2026 | 60 MB | 9 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-lava) | [Ver](https://youtu.be/rp0pL2HNk2g) |
 | Oías las llaves de tu mamá y APAGABAS LA TELE 📺🔑 #historias #animacion #infancia | 27 dic 2026 | 65 MB | 10 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-tele) | [Ver](https://youtu.be/_GieXt2ap7I) |
 | Le dabas a tu hermano menor el control DESCONECTADO 🎮 #historias #animacion #infancia | 27 dic 2026 | 63 MB | 10 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-control) | [Ver](https://youtu.be/Du7KYWuxAb4) |
 | ¡Saqué 67 en el examen… y hoy tengo 67 AÑOS! 😳👴 | 26 dic 2026 | 131 MB | 22 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-sesentaysiete) | [Ver](https://youtu.be/Mr-9xCYn2K8) |
@@ -25,8 +26,8 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- Tu mamá trapeaba… y el piso se volvía LAVA 🌋🧹 #historias #animacion #infancia — 28 dic 2026
 - Fingías estar ENFERMO y el termómetro marcaba 67 GRADOS 🤒🌡️ #historias #animacion #infancia — 28 dic 2026
 - Tu mamá te dejaba SOLO en la fila… y 20 años después descubres dónde estaba 🛒😱 #historias — 29 dic 2026
 - Tu mamá decía "DOS Y MEDIO"… y 20 años después descubres por qué ☝️😱 #historias #animacion #infancia — 29 dic 2026
+- Rompías el JARRÓN de tu mamá… y te decía «no me voy a enojar» 🏺😱 #historias — 30 dic 2026
 - Tu papá PROHIBÍA prender la luz del carro… y 20 años después sabes por qué 🚗💡😱 #historias — 30 dic 2026

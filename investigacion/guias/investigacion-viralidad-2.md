@@ -451,3 +451,114 @@ Todas siguen las reglas: JC narra en primera persona con humor seco, la ley va e
   - [Know Your Meme](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me)
   - [Revid](https://www.revid.ai/true-story-cartoon-shorts)
   - [Virlo: Roblox Storytelling](https://virlo.ai/agents/roblox-storytelling-cg2spb)
+
+---
+
+## Actualización 2026-12-28 (investigación semanal automática)
+
+Búsquedas web de los últimos 7–14 días. **No se gastaron créditos de pago**: no se usaron las herramientas de vidIQ que cobran. Etiquetas: [OFICIAL], [MEDIDO], [BLOG]. Contexto: desde el 26-dic la fórmula vigente propone el nicho **«recuerdos de infancia con giro»** ([recuerdos-infancia.md](recuerdos-infancia.md)). Esta actualización lo contrasta con lo que pasó esta semana.
+
+### 1. Qué cambió esta semana
+
+**YouTube: lo más importante es un fallo en el conteo de vistas**
+- **Shorts con 0 vistas o caídas repentinas:** el 21-dic, TeamYouTube reconoció en X que algunos Shorts mostraban 0 vistas o bajadas bruscas de vistas e impresiones, y dijo que lo estaba investigando [OFICIAL, citado por [BuzzInContent](https://www.buzzincontent.com/news/youtube-shorts-showing-0-views-youtube-confirms-glitch-and-says-a-fix-is-coming-12932544) y [cut.pro](https://cut.pro/en/blog/youtube-shorts-zero-views-glitch-2026)]. El hilo de la Ayuda de YouTube aparece como «[FIXED]», pero hasta el 24–25-dic había creadores que seguían viéndolo ([Ayuda YouTube, hilo 482113939](https://support.google.com/youtube/thread/482113939?hl=en)). Otro hilo de creadores dice que los Shorts nuevos casi no reciben vistas del feed **desde el 2-dic** ([Ayuda YouTube, hilo 480325691](https://support.google.com/youtube/thread/480325691/new-shorts-get-almost-no-shorts-feed-views-since-dec-2-2026?hl=en)) [BLOG: lo dicen usuarios en el foro, no YouTube].
+  - **Para nosotros:** los 14 videos de 1.200–1.900 vistas son de diciembre. Una parte de lo que llamamos «no despega» puede venir de este fallo. **No borrar ni volver a subir nada:** las vistas atrasadas se están cargando solas. La fórmula vigente ya lo dice.
+  - **Antes de decidir la prueba de 5 videos de recuerdos** (meta: más de 5.000 de mediana a 48 h), comparar en Studio las vistas del 20 al 26-dic con las de otras semanas. Si hubo un hueco raro, medir de nuevo a los 7 días.
+- **Cosas nuevas en Shorts (pequeñas)** [BLOG]:
+  - Effect Maker tiene «Make with AI»: crea un efecto a partir de un texto. Necesita escritorio y funciones avanzadas; no está en la UE ni en el Reino Unido ([Social Media Today](https://socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395), [netinfluencer](https://www.netinfluencer.com/youtube-lets-creators-build-shorts-effects-with-ai-text-prompts/), [Ayuda YouTube: Effect Maker](https://support.google.com/youtube/answer/16306496)).
+  - GIF en los comentarios (11-dic).
+  - Prueba de «Help me edit»: editar hablando con un asistente; solo Android y en inglés (9-dic).
+  - Las vistas públicas ahora incluyen a la gente que mira junta en la tele ([The Influencer Program](https://theinfluencerprogram.com/news/topic/youtube/)).
+  - Ninguno cambia cómo producimos.
+- **Duración y formato:** los Shorts siguen llegando hasta 3 min, en vertical o cuadrado, sin duración mínima ([Chime, 18-dic](https://schedule.getchime.co/blog/youtube-shorts-limits)) [BLOG]. No cambia nada para nosotros.
+- **Contenido original por delante de las resubidas:** YouTube estaría enseñando menos los Shorts resubidos de otros ([Android Authority](https://www.androidauthority.com/youtube-shorts-promoting-original-content-reposts-3718668/), sin fecha clara) [BLOG]. Nos favorece: todo lo nuestro es original.
+- **Vistas comprometidas:** desde agosto, la cifra pública de los Shorts son las vistas comprometidas, sin cambios en las recomendaciones ([Digiday](https://digiday.com/media/youtube-shorts-view-count-update-wins-over-brands-but-creators-arent-sold/)) [BLOG]. Un blog asegura que el reparto de ingresos de Shorts cambia el 1-feb-2027 (10 M de vistas válidas en 90 días) ([Fliki](https://fliki.ai/blog/youtube-shorts-algorithm)) [BLOG, **sin comprobar**: no lo encontré en ninguna fuente oficial; no tomar decisiones con esto].
+- **Hashtags y horario:** no encontré nada nuevo. Sigue valiendo lo de la sección 2.
+
+**TikTok**
+- No encontré anuncios oficiales de diciembre sobre el Programa de Recompensas para Creadores. Sigue pagando solo videos de **más de 1 minuto** ([Ayuda TikTok](https://support.tiktok.com/es/business-and-creator/creator-rewards-program); [IBTimes](https://www.ibtimes.co.uk/tiktok-creators-rewards-programme-faces-drastic-pay-reductions-that-are-forcing-career-exit-plans-1773819), sobre recortes de pago a creadores) [BLOG].
+- Las tendencias navideñas que publicó TikTok (bolas de nieve animadas, «Papá Noel en la cámara de seguridad» hecho con IA, etc.) ya pasaron de fecha ([Lisa News](https://www.lisanews.ai/nota/8e0d0b85-eeff-45e2-a726-48fcf33e5a18/tiktok-presenta-siete-tendencias-navidenas-para-2026), [Yahoo](https://es-us.noticias.yahoo.com/pap%C3%A1-noel-borracho-pinksmas-7-060327622.html)) [BLOG].
+
+**La nostalgia es la ola grande de fin de año (apoya el nicho nuevo)**
+- **«2026 is the new 2016»:** nostalgia de la década pasada que se mueve en todas las redes: fotos de la infancia, fotos de la escuela, «antes y ahora» ([Wikipedia](https://en.wikipedia.org/wiki/2026_is_the_new_2016), [DocumentaryTube](https://www.documentarytube.com/blog/tiktoks-2026-is-the-new-2016-trend-explained/)) [BLOG].
+- **Fotos de la infancia con hermanos o amigos:** el formato «perdimos la cara de bebés» sumaría más de 19,5 M de vistas ([MasterHooks](https://www.trendsbymasterhooks.com/articles/childhood-photo-trend)) [BLOG, cifra sin comprobar].
+- **«Mi carta a Santa de niño frente a la de ahora»** (22-dic) ([Ramdam](https://www.ramd.am/blog/trends-tiktok), [NewEngen](https://newengen.com/insights/tiktok-trends/)) [BLOG].
+- **Para nosotros:** confirma lo que medimos el 26–27-dic: público de 25–44 años y recuerdos que casi todos vivieron. **El tema de moda es «antes y ahora»**, el mismo salto en el tiempo que ya trae nuestra fórmula («Pasan 20 años»).
+- **Cuidado con el recuerdo del coche:** «hacerse el dormido en el coche» ya tiene muchas copias recientes en imagen real, por ejemplo [«Dad Knew I Was Faking It»](https://www.youtube.com/shorts/EMv9T2RlTgs) (~11 días) y una variante con quien te gusta, [«You Pretended to Be Asleep on Your Crush's Shoulder»](https://www.youtube.com/shorts/EgeGCsi1P2g) (~4 días) [búsqueda propia]. Ese recuerdo ya está quemado. Mejor recuerdos de la lista que nadie esté haciendo.
+
+**El formato «In This Town / In This World» (inglés)**
+- Canal «In This Town»: su Short más visto, «In This Town, You Forget Everything When You Turn 12», tenía **~2,3 M** el 23-dic ([vidIQ](https://vidiq.com/youtube-stats/channel/@inthistown-q5v/videos/)) [MEDIDO]. **Ojo, es nostalgia otra vez:** la ley trata de perder la infancia.
+- **Gneef:** no encontré datos nuevos después del 21-dic; la página de vidIQ que devuelve el buscador es del 20-nov (2,21 M, +70.000 en 7 días) ([vidIQ](https://vidiq.com/youtube-stats/channel/@gneef/)) [MEDIDO]. Su Short «Everyone Could See Their Death Date» (8-ago) iba por ~4,36 M a principios de diciembre ([Grokipedia](https://grokipedia.com/page/In_This_World_Roblox_meme)) [BLOG].
+- El meme original «Huss» tiene unos 106 M de vistas y ya se remezcla (versión K-pop) ([ukrmedia](https://ukrmedia.news/lifestyle/trendy-tiktok-hruden-2026-ohliad/)) [BLOG]. Es la fase de cansancio que vimos el 21-dic.
+- Varias páginas que «explican» el formato ([TownRule](https://townrule.com/guides/in-this-world-roblox-stories/), [GenZ Decoded](https://genzdecoded.com/blog/in-this-town/), [oVideo](https://ovideo.io/resources/roblox-story-video-generator), [Clico](https://tryclico.com/tools/in-this-town-video-maker), [Korpi](https://korpi.ai/best-ai/roblox-horror-stories)) son de **generadores de video con IA que venden plantillas** [BLOG]. Eso significa más copias hechas en serie y más riesgo de «contenido repetitivo». Otra razón para no depender de «En este pueblo».
+
+### 2. ¿Sigue siendo el mejor nicho?
+
+**Sí: se mantiene «recuerdos de infancia con giro»** (fórmula vigente desde el 26-dic), y esta semana sale **más reforzado**:
+1. La ola de nostalgia de fin de año («2026 is the new 2016», fotos de la infancia, cartas a Santa) coincide con nuestro público de 25–44 años.
+2. Hasta el «In This Town» que más se ve ahora habla de perder la infancia.
+3. «En este pueblo» sigue lleno de copias, y ahora hay herramientas de IA que lo hacen en serie.
+
+**Ajustes:**
+- **Juntar lo mejor de los dos:** recuerdo de infancia + **una ley imposible en un lugar propio** («En mi casa…», «En mi escuela…»), como pide el punto 3 de la fórmula. La ley da el título-gancho; el recuerdo da la emoción y las ganas de compartirlo.
+- **Evitar el recuerdo del coche** (ya tiene muchas copias) y elegir los de la lista de [recuerdos-infancia.md](recuerdos-infancia.md) que nadie esté haciendo.
+- **Medir con cuidado** mientras dure el fallo de vistas: decidir con los números a 7 días, no a 48 h, si Studio enseña huecos raros.
+- **Calendario:**
+  - **29-dic a 1-ene:** idea 1 (deseos de niño y Año Nuevo).
+  - **Vuelta a clases** (México, Centroamérica y el Caribe, desde ~7-ene): idea 3.
+- **Duración, para que decida el dueño:** la fórmula dice 75–110 s, pero [recuerdos-infancia.md](recuerdos-infancia.md) dice 23–37 s. Las ideas de abajo están escritas para **75–95 s**, como pide la tarea semanal, y cada una trae su versión corta.
+
+### 3. Tres ideas nuevas (originales, español neutro, 75–95 s o versión corta)
+
+Las tres siguen las mismas reglas:
+- JC protagoniza y la familia vuelve en cada video.
+- La ley va en pantalla desde el fotograma 0, con un segundo gancho antes del segundo 5.
+- Humor primero, cariño al final, nada triste.
+- Salto de 20 años y última frase que repite la primera.
+
+#### Idea 1: «Tus deseos de niño LLEGAN TARDE 🎁» (publicar entre el 29-dic y el 1-ene)
+- **Primera frase (11 palabras):** «Todo lo que pediste de niño te llega veinte años tarde.»
+- **Segundo gancho (s. 3–4):** suena el timbre y el repartidor deja un dinosaurio de tamaño real.
+- **Premisa:** 31 de diciembre; JC tiene 30 años y vive en un departamento pequeño. Empiezan a llegar, en orden, todas las cosas de sus cartas de niño:
+  - la bicicleta con luces;
+  - un dinosaurio «de verdad»;
+  - «un hermanito», que resulta ser un primo de 28 años con maleta;
+  - «poder volar», que lo deja pegado al techo justo en la videollamada con su jefe.
+- **Escalada:** el departamento ya no cabe. JC busca en una caja vieja sus cartas para saber qué falta y se asusta: a los 9 años pidió «que llueva helado».
+- **Giro (70–80 %):** el último paquete no es una cosa. Es papá, ya jubilado, con el balón viejo en la mano. A los 7 años, JC había pedido «que papá tenga tiempo para jugar conmigo». Juegan en la calle mientras empieza a llover helado. Todo el barrio sale con cucharas.
+- **Final en bucle:** medianoche. El hijo de JC escribe su carta. JC se la quita con cariño y le dice: «Pide con cuidado: todo lo que pides de niño te llega veinte años tarde.»
+- **Versión corta (30 s):** solo el dinosaurio, el techo y papá con el balón.
+- **Pregunta para comentarios:** «¿Qué te llegaría hoy a ti?» **Cierre:** «Mándaselo a quien te ayudaba con la carta.»
+
+#### Idea 2: «En mi casa, la tele RECUERDA TODO 📺»
+- **Primera frase (8 palabras):** «En mi casa, la tele recuerda quién la encendió.»
+- **Segundo gancho (s. 3–4):** al encenderla, la pantalla dice «ÚLTIMO EN VERLA: JC, 3:14 p. m.», con su foto de la escuela.
+- **Premisa:** JC tiene 10 años y le prohibieron la tele entre semana. Cada vez que mamá vuelve y la enciende, la tele enseña quién fue el último en usarla y qué vio.
+- **Escalada:** JC prueba de todo para borrar la pista:
+  - la deja en el canal de noticias;
+  - le pone la foto de su hermano encima;
+  - la abanica para que se enfríe.
+  - Su hermano lo imita y la tele los delata a los dos con «PELEARON POR EL CONTROL: 2 VECES».
+- **Giro:** una noche JC la enciende a las 3 de la mañana para ver quién la usó: «ÚLTIMA EN VERLA: MAMÁ». Mamá veía los dibujos favoritos de JC para entender sus chistes y reírse con él en el desayuno. Siempre supo lo de la tele y nunca dijo nada.
+- **Final en bucle:** pasan 20 años. La hija de JC enciende la tele y la pantalla dice «ÚLTIMO EN VERLA: PAPÁ». Al lado, la serie infantil de ella, en pausa. JC silba mirando al techo. Corte a la primera frase: «En mi casa, la tele recuerda quién la encendió.»
+- **Versión corta (30 s):** el cartel de la tele, el abanico, la revelación de mamá y el bucle con la hija.
+- **Pregunta:** «¿Qué diría tu tele de ti?» **Cierre:** «Mándaselo a tu mamá.»
+
+#### Idea 3 (vuelta a clases; vale como Parte 1/2 o video único): «En mi escuela, la mochila LO CUENTA TODO 🎒»
+- **Primera frase (9 palabras):** «En mi escuela, la mochila le cuenta todo a mamá.»
+- **Segundo gancho (s. 3–4):** la mochila abre la cremallera como si fuera una boca y dice: «No se comió la fruta.»
+- **Premisa:** cada tarde, la mochila de JC (12 años) le resume el día a mamá:
+  - el examen escondido en el forro;
+  - el sándwich que cambió por galletas con Vale;
+  - la nota de amor que nunca entregó.
+- **Escalada:** JC intenta sobornarla con chicles, la «olvida» en el autobús y la cambia por la de su hermano. Pero las mochilas se hablan entre ellas y se lo cuentan todo.
+- **Corte de la Parte 1 (si se hace en dos):** la mochila dice: «Hoy le dio su sándwich a Tomás otra vez.» Mamá se queda callada. Cartel: «¿Por qué?»
+- **Giro:** Tomás no traía almuerzo nunca. Desde ese día, mamá metió **dos sándwiches** en la mochila sin decir nada, y la mochila le guardó el secreto a JC durante años. El único secreto que no contó.
+- **Final en bucle:** pasan 20 años. JC prepara la mochila de su hija y mete dos sándwiches. Por la tarde, la mochila de la hija abre la cremallera y le dice a JC: «No se comió la fruta.» JC, seco: «En mi escuela… la mochila le cuenta todo a mamá.» Corte.
+- **Versión corta (35 s):** soborno, revelación de los dos sándwiches y bucle.
+- **Pregunta:** «¿Qué habría contado tu mochila?» **Cierre:** «Mándaselo a quien te compartía el almuerzo.»
+
+### 4. Pendiente para la próxima semana
+- Revisar en Studio si el fallo de vistas tocó nuestros videos del 20 al 26-dic, antes de juzgar la prueba de recuerdos.
+- Volver a buscar en YouTube los títulos de las tres ideas antes de producirlas (punto 3 de la fórmula).
+- Buscar datos de Gneef y de canales en español con fecha posterior al 21-dic: esta semana el buscador no devolvió ninguno nuevo.

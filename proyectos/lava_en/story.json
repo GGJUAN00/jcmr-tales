@@ -1,0 +1,103 @@
+{
+ "title": "El piso era lava",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[shouting] Nobody step on it!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] Your mom mopped… and the floor turned into LAVA!"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[urgent, funny] And right then… you had to go to the bathroom."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[excited, fast] You jumped to a cushion. Another cushion. Your dad!"
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[defeated, whispering] I've been here for two hours."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[tense] One more jump… and…"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[furious] Who stepped on it?"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[quick, innocent] Dad did!"
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you're the one mopping."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[shouting] Nobody step on it!"
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused] And your son just stands there… with no cushions."
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] And then you get it."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[moved, warm] Those cushions never fell on their own. She put them there."
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[tender] Exactly one jump apart."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[playful, whispering] Oops… I dropped it."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[joyful shouting] The floor is lava!"
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[worried] Wait… how do I get out?"
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[deadpan, amused] Dad… you've been there for two hours."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}
