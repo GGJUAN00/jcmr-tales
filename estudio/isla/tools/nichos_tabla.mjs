@@ -1,0 +1,7 @@
+// Tabla de nichos a partir de una o varias salidas de "mercado". node isla/tools/nichos_tabla.mjs a.json b.json … [--top N] [--solo nicho]
+import fs from 'node:fs';const a=process.argv.slice(2),i=a.indexOf('--top'),top=i<0?0:+a.splice(i,2)[1],j=a.indexOf('--solo'),solo=j<0?'':a.splice(j,2)[1];
+const V={},C={};for(const f of a){const d=JSON.parse(fs.readFileSync(f));Object.assign(C,d.canales);for(const[k,v]of Object.entries(d.videos)){(V[k]??={...v,nichos:[]}).nichos.push(...v.nichos)}}
+const med=x=>{x=[...x].sort((p,q)=>p-q);return x.length?x[x.length>>1]:0},g={};
+for(const[id,v]of Object.entries(V)){if(!v.t||v.s>182)continue;for(const n of new Set(v.nichos.map(n=>n.replace(/:\w+$/,''))))(g[n]??=[]).push({id,...v,subs:C[v.c]?.subs??0})}
+const R=Object.entries(g).map(([nicho,X])=>{const P=X.filter(v=>v.subs<10000),c={};for(const v of P)(c[v.c]??=[]).push(v.v);return{nicho,n:X.length,canales:new Set(X.map(v=>v.c)).size,mediana:med(X.map(v=>v.v)),peq:P.length,medPeq:med(P.map(v=>v.v)),medCanal:med(Object.values(c).map(med)),'>10K%':Math.round(100*P.filter(v=>v.v>1e4).length/(P.length||1)),'>100K%':Math.round(100*P.filter(v=>v.v>1e5).length/(P.length||1)),segs:med(X.filter(v=>v.v>1e4).map(v=>v.s))}}).sort((x,y)=>y.medPeq-x.medPeq);
+if(!solo)console.table(R);if(top)for(const r of R){if(solo&&!r.nicho.includes(solo))continue;console.log('\n##',r.nicho);for(const v of g[r.nicho].filter(v=>v.subs<30000).sort((x,y)=>y.v-x.v).slice(0,top))console.log(v.v,v.s+'s','subs',v.subs,v.f.slice(5,10),v.id,v.cn,'|',v.t.slice(0,95))}

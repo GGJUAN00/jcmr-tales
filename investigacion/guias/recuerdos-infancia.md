@@ -133,3 +133,25 @@ Control desconectado · apagar la tele al oír las llaves · termómetro 67 · e
 | Mamá te guarda el dinero | 2.622 | saturado |
 
 En español casi nadie los hace con animación e historia: por eso se hacen los dos. Ya usados, no repetir: el jarrón roto y «ya nos vamos». Evitar el chiste de culpar al perro o al gato, ya está hecho.
+
+
+## Investigación a fondo del 28 de diciembre (tarde): qué nicho conviene
+Videos de los últimos 24 a 30 días en canales de menos de 10.000 suscriptores. La búsqueda ordena por relevancia, así que favorece a los que funcionaron: sirve para comparar temas, no para prometer vistas.
+
+| Tema | Vistas típicas | Pasan de 10.000 |
+|---|---|---|
+| Humor de Roblox (español) | 75.595 | 81 % |
+| Recuerdos (inglés) | 43.569 | 64 % |
+| Bromas de papá (español) | 29.307 | 76 % |
+| Bromas de hermanos (inglés) | 28.114 | 69 % |
+| Chistes de papá (inglés) | 25.307 | 71 % |
+| Recuerdos (español) | 17.249 | 56 % |
+| Escuela (español) | 7.491 | |
+| Bromas de hermanos (español) | 3.738 | 40 % |
+| Chistes cortos (español) | 2.778 | |
+| Objetos que hablan, cerebro, lógica | unas 1.200 | descartados |
+
+**Decisión:** no abandonar los recuerdos, que son lo único que en nuestro canal da decenas de miles, pero pasar a **comedia de familia**: papá y hermanos, más chistes, final de risa y menos «mamá… 20 años después descubres». Duración objetivo: 30 a 35 segundos.
+
+Temas usados ahora, no repetir: la semilla de sandía · papá dormido frente a la tele.
+Descartadas por saturadas o flojas: «no te estoy tocando», el último trozo de pizza, el asiento de adelante.

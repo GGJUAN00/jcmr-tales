@@ -1,6 +1,10 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **«Papá NO estaba dormido»** terminado: 33,8 segundos, 24 planos. Programado para el viernes 1 de enero a las 6:00 p. m. Incluye pista de voz en inglés.
+- **«Si te tragabas una semilla»** terminado: 31 segundos, 22 planos. Programado para el jueves 31 a las 12:00 p. m. Incluye pista de voz en inglés.
+- **Cambio de tono:** de recuerdos con mensaje a comedia de familia (papá y hermanos), más cortos. Las mediciones están en la guía de recuerdos de infancia.
+- **Vistas a las 3:40 p. m.:** «Apagabas la tele» 64.405; «El control desconectado» 30.981.
 - **«Ya nos vamos»** terminado: 38,8 segundos, 27 planos. Programado para el jueves 31 a las 6:00 p. m. Incluye pista de voz en inglés.
 - **Vistas a la 1:47 p. m.:** «Apagabas la tele» 46.980; «El control desconectado» 29.409; «El piso se volvía LAVA» 1.037 en su primera hora y 47 minutos. Suscriptores: 174.
 - **«El jarrón de mamá»** terminado: 39,6 segundos, 26 planos. Programado para el miércoles 30 a las 12:00 p. m. Incluye pista de voz en inglés.
