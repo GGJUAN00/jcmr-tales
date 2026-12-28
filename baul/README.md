@@ -29,3 +29,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 - Fingías estar ENFERMO y el termómetro marcaba 67 GRADOS 🤒🌡️ #historias #animacion #infancia — 28 dic 2026
 - Tu mamá te dejaba SOLO en la fila… y 20 años después descubres dónde estaba 🛒😱 #historias — 29 dic 2026
 - Tu mamá decía "DOS Y MEDIO"… y 20 años después descubres por qué ☝️😱 #historias #animacion #infancia — 29 dic 2026
+- Tu papá PROHIBÍA prender la luz del carro… y 20 años después sabes por qué 🚗💡😱 #historias — 30 dic 2026

@@ -1,6 +1,9 @@
 # Bitácora
 
 ## 28 de diciembre de 2026
+- **«La luz prohibida del carro»** terminado: 38,4 segundos, 23 planos. Programado para el miércoles 30 a las 6:00 p. m. Incluye pista de voz en inglés.
+- **Títulos:** la herramienta de subida ahora avisa si pasan de 100 caracteres.
+- **Vistas a las 5:29 a. m.:** «Apagabas la tele» 32.661; «El control desconectado» 29.164.
 - **«Solo en la fila del súper»** terminado: 39,7 segundos, 27 planos. Programado para el martes 29 a las 12:00 p. m. Incluye pista de voz en inglés.
 - **Corregido antes de subirlo:** el número de la camiseta atravesaba la barba en un plano; solo se repitieron 35 fotogramas.
 - **Temas nuevos medidos** y lista de temas usados, en la guía de recuerdos de infancia.
