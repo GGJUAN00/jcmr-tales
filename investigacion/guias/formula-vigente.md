@@ -1,5 +1,7 @@
 # Fórmula vigente (desde el 21-dic-2026, noche)
 
+> **29-dic-2026:** «Apagabas la tele» llegó a 148 mil y «67 grados» se quedó en 1,9 mil. Las frases de mamá están quemadas (10–15 copias por frase esta semana). Formato nuevo: **«Cada generación…»** con la misma familia en 1985, 2005 y 2026 (nadie lo hace en español). Ver [investigacion-29dic.md](investigacion-29dic.md).
+
 > **Dato propio (27-dic-2026):** el 67 % de quienes nos ven tiene entre 25 y 44 años y la caída fuerte está en los segundos 5–8. Escribir para adultos con nostalgia y poner un segundo gancho antes del segundo 5. Detalle en `recuerdos-infancia.md`.
 Manda sobre las demás guías cuando se contradigan. Evidencia: `reports/Nichos virales de Shorts animados.md` y `research_notes/Nichos virales de Shorts animados/datos_youtube.md`. Son correlaciones: se comprueba con los números del canal.
 

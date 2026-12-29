@@ -7,6 +7,7 @@ La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las d
 - [Diagnóstico: por qué los videos no pasan de ~2000 vistas (2026-12-21)](guias/diagnostico-2000-vistas.md)
 - [Fórmula vigente (desde el 21-dic-2026, noche)](guias/formula-vigente.md)
 - [Guía: canal de aventuras infantiles en Roblox (desde Colombia)](guias/inicio-del-canal.md)
+- [Investigación del 29-dic-2026: por qué «Apagabas la tele» explotó y «67 grados» no](guias/investigacion-29dic.md)
 - [Investigación de viralidad 2: el nicho con más opciones y los factores que lo hacen crecer (20-dic-2026)](guias/investigacion-viralidad-2.md)
 - [Investigación: duración, nichos y viralidad (diciembre 2026)](guias/investigacion-viralidad.md)
 - [Manual del estudio JCMR Tales](guias/manual-del-estudio.md)
