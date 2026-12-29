@@ -1,0 +1,552 @@
+{
+ "title": "Mamá contaba hasta tres",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[shouting] ¡Ven acá! ¡Uno!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Tu mamá contaba… y el planeta corría PELIGRO.",
+   "at": 1.22
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[threatening] ¡Dos!",
+   "at": 3.81
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[mysterious] ¿Qué pasaba en el tres? Ni los científicos lo sabían.",
+   "at": 4.66
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[excited, fast] Unos decían que caía una chancla del cielo. Otros… que llegaba tu abuela.",
+   "at": 7.52
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[amused] Y tu papá… ya estaba lavando los platos.",
+   "at": 11.34
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[whispering, scared] Por si acaso.",
+   "at": 14.15
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[shouting] ¡Dos y medio!",
+   "at": 15.37
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[panicked, fast] ¡Ya voy, ya voy!",
+   "at": 16.55
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, cuentas tú.",
+   "at": 18.28
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[stern, loud] ¡Uno! ¡Dos!",
+   "at": 20.46
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[curious, calm] ¿Y en el tres qué pasa?",
+   "at": 21.78
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] Y ahí te das cuenta… de que no tienes ni idea.",
+   "at": 23.76
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[whispering, nervous] Mamá… ¿qué pasaba en el tres?",
+   "at": 26.63
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[warm, laughing softly] Ni idea, mi amor. Por eso inventé el dos y medio.",
+   "at": 28.7
+  },
+  {
+   "id": "m5",
+   "speaker": "mama",
+   "text": "[suddenly stern] ¿Y por qué no me has llamado? ¡Uno!",
+   "at": 32.2
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[panicked, fast] ¡Ya voy, ya voy!",
+   "at": 33.85
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 2.14,
+   "text": "CUANDO MAMÁ CONTABA HASTA TRES",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 18.13,
+   "to": 21.58,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 33.26,
+   "to": 35.97,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0,
+   "gain": -14
+  },
+  {
+   "name": "bell_pop",
+   "at": 0.7,
+   "gain": -9
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 1.26,
+   "gain": -11
+  },
+  {
+   "name": "latido",
+   "at": 1.36,
+   "gain": -14,
+   "dur": 0.8
+  },
+  {
+   "name": "timbre_escuela",
+   "at": 2.14,
+   "gain": -19,
+   "dur": 0.9
+  },
+  {
+   "name": "crowd_panic",
+   "at": 2.19,
+   "gain": -17,
+   "dur": 1.3
+  },
+  {
+   "name": "susto_golpe",
+   "at": 3.72,
+   "gain": -10
+  },
+  {
+   "name": "bell_pop",
+   "at": 3.81,
+   "gain": -9
+  },
+  {
+   "name": "drip",
+   "at": 4.17,
+   "gain": -10
+  },
+  {
+   "name": "metal_suelta",
+   "at": 4.66,
+   "gain": -15,
+   "dur": 0.8
+  },
+  {
+   "name": "riser_fear",
+   "at": 4.56,
+   "gain": -17,
+   "dur": 1.4
+  },
+  {
+   "name": "lapiz_escribir",
+   "at": 5.91,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "pop_soft",
+   "at": 6.41,
+   "gain": -10
+  },
+  {
+   "name": "riser",
+   "at": 7.44,
+   "gain": -15,
+   "dur": 1.1
+  },
+  {
+   "name": "hollin_caida",
+   "at": 7.64,
+   "gain": -16,
+   "dur": 0.8
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 8.81,
+   "gain": -5
+  },
+  {
+   "name": "crowd_panic",
+   "at": 8.89,
+   "gain": -20,
+   "dur": 0.6
+  },
+  {
+   "name": "toc_toc_toc",
+   "at": 9.78,
+   "gain": -8
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 10.25,
+   "gain": -12,
+   "dur": 0.5
+  },
+  {
+   "name": "whoosh_air",
+   "at": 10.3,
+   "gain": -13
+  },
+  {
+   "name": "campanadas_medianoche",
+   "at": 10.4,
+   "gain": -14,
+   "dur": 1.1
+  },
+  {
+   "name": "despegue_cartoon",
+   "at": 11.44,
+   "gain": -11,
+   "dur": 0.7
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 11.64,
+   "gain": -10
+  },
+  {
+   "name": "splash",
+   "at": 12.61,
+   "gain": -14,
+   "dur": 0.7
+  },
+  {
+   "name": "olla",
+   "at": 12.86,
+   "gain": -15,
+   "dur": 0.5
+  },
+  {
+   "name": "nariz_ding",
+   "at": 14.6,
+   "gain": -12
+  },
+  {
+   "name": "susto_golpe",
+   "at": 15.25,
+   "gain": -9
+  },
+  {
+   "name": "bell_pop",
+   "at": 15.89,
+   "gain": -9
+  },
+  {
+   "name": "drip",
+   "at": 15.77,
+   "gain": -10
+  },
+  {
+   "name": "pasos_correr",
+   "at": 16.47,
+   "gain": -9,
+   "dur": 0.7
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 17.12,
+   "gain": -12
+  },
+  {
+   "name": "clock_tick",
+   "at": 18.23,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 18.73,
+   "gain": -9
+  },
+  {
+   "name": "bell_pop",
+   "at": 20.46,
+   "gain": -9
+  },
+  {
+   "name": "bell_pop",
+   "at": 20.98,
+   "gain": -9
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 21.53,
+   "gain": -14
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 23.61,
+   "gain": -10
+  },
+  {
+   "name": "ojos_pop",
+   "at": 23.81,
+   "gain": -11
+  },
+  {
+   "name": "pop_b",
+   "at": 25.21,
+   "gain": -12
+  },
+  {
+   "name": "pop_c",
+   "at": 25.51,
+   "gain": -12
+  },
+  {
+   "name": "pop_b",
+   "at": 25.81,
+   "gain": -12
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 26.33,
+   "gain": -17,
+   "dur": 0.6
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 28.78,
+   "gain": -15
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 30.44,
+   "gain": -15,
+   "dur": 1.2
+  },
+  {
+   "name": "drip",
+   "at": 30.84,
+   "gain": -11
+  },
+  {
+   "name": "bell_pop",
+   "at": 31.38,
+   "gain": -11
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 31.97,
+   "gain": -12
+  },
+  {
+   "name": "susto_golpe",
+   "at": 33.31,
+   "gain": -9
+  },
+  {
+   "name": "bell_pop",
+   "at": 33.38,
+   "gain": -8
+  },
+  {
+   "name": "pasos_correr",
+   "at": 33.84,
+   "gain": -8,
+   "dur": 1
+  },
+  {
+   "name": "risas_ninos",
+   "at": 34.49,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "name": "puerta_cierra",
+   "at": 35.62,
+   "gain": -13
+  }
+ ],
+ "duration": 35.97,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 35.97,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "Uno!",
+  "PELIGRO.",
+  "Dos!",
+  "tres?",
+  "científicos",
+  "chancla",
+  "abuela.",
+  "platos.",
+  "acaso.",
+  "medio!",
+  "voy!",
+  "años",
+  "idea.",
+  "inventé",
+  "medio.",
+  "llamado?"
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Mamá empieza a contar",
+    "emocion": "tension",
+    "from": 0,
+    "to": 4.56
+   },
+   {
+    "name": "El misterio del tres",
+    "emocion": "comedia",
+    "from": 4.56,
+    "to": 15.17
+   },
+   {
+    "name": "Dos y medio",
+    "emocion": "persecucion",
+    "from": 15.17,
+    "to": 18.13
+   },
+   {
+    "name": "Veinte años",
+    "emocion": "comedia",
+    "from": 18.13,
+    "to": 23.46
+   },
+   {
+    "name": "No tienes ni idea",
+    "emocion": "emotivo",
+    "from": 23.46,
+    "to": 32.02
+   },
+   {
+    "name": "Uno otra vez",
+    "emocion": "persecucion",
+    "from": 32.02,
+    "to": 35.97
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Mamá empieza a contar",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 4.56,
+    "src": 79.2
+   },
+   {
+    "seccion": "El misterio del tres",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 4.56,
+    "dur": 10.61,
+    "src": 6
+   },
+   {
+    "seccion": "Dos y medio",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 15.17,
+    "dur": 2.96,
+    "src": 65.2
+   },
+   {
+    "seccion": "Veinte años",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 18.13,
+    "dur": 5.33,
+    "src": 44.6
+   },
+   {
+    "seccion": "No tienes ni idea",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 23.46,
+    "dur": 8.56,
+    "src": 100.9
+   },
+   {
+    "seccion": "Uno otra vez",
+    "emocion": "persecucion",
+    "tramo": "reglas-abuela#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 32.02,
+    "dur": 3.95,
+    "src": 50.3
+   }
+  ]
+ }
+}

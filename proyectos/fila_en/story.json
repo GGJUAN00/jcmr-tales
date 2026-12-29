@@ -1,0 +1,98 @@
+{
+ "title": "Mamá te dejaba solo en la fila",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[casual, in a hurry] I'll be right back! I forgot one little thing."
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Your mom left… and the line came ALIVE."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, dramatic] There were nine people ahead. You blinked… and they were gone."
+  },
+  {
+   "id": "c1",
+   "speaker": "cajera",
+   "text": "[shouting] Next!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[panicked, funny] You were seven, with zero money… and a lettuce."
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[nervous, polite] You go first… go ahead, go ahead."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[amused, fast] You let everybody go first. Even an astronaut."
+  },
+  {
+   "id": "c2",
+   "speaker": "cajera",
+   "text": "[slow, deep, menacing] Cash… or card?"
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[screaming] Mooom!"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[calm, cheerful] I'm back. See? That was quick."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you finally ask her."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[curious] Mom… what was it you always forgot?"
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[warm, laughing softly] Nothing, sweetheart. I was behind the cookies, watching you."
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[tender] I wanted to see when you'd stop being scared."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[warm] And one day… it's your turn."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[casual, in a hurry] I'll be right back! I forgot one little thing."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] Ma'am… my dad is behind the cookies."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

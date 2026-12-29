@@ -1,0 +1,560 @@
+{
+ "title": "Mamá te dejaba solo en la fila",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[casual, in a hurry] ¡Ya vengo! Me faltó una cosita.",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Tu mamá se iba… y la fila cobraba VIDA.",
+   "at": 1.61
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, dramatic] Adelante había nueve personas. Parpadeabas… y ya no había nadie.",
+   "at": 3.84
+  },
+  {
+   "id": "c1",
+   "speaker": "cajera",
+   "text": "[shouting] ¡Siguiente!",
+   "at": 6.97
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[panicked, funny] Tú tenías siete años, cero dinero… y una lechuga.",
+   "at": 7.82
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[nervous, polite] Pase usted… pase, pase.",
+   "at": 11.13
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[amused, fast] Dejabas pasar a todo el mundo. Hasta a un astronauta.",
+   "at": 12.94
+  },
+  {
+   "id": "c2",
+   "speaker": "cajera",
+   "text": "[slow, deep, menacing] ¿Efectivo… o tarjeta?",
+   "at": 16
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[screaming] ¡Mamááá!",
+   "at": 17.89
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[calm, cheerful] Ya llegué. ¿Ves? Ni me demoré.",
+   "at": 19.27
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, por fin le preguntas.",
+   "at": 21.38
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[curious] Mamá… ¿qué era lo que siempre te faltaba?",
+   "at": 24.2
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[warm, laughing softly] Nada, mi amor. Estaba detrás de las galletas, mirándote.",
+   "at": 26.63
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[tender] Quería ver cuándo dejabas de tener miedo.",
+   "at": 30.24
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[warm] Y un día… te toca a ti.",
+   "at": 32.62
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[casual, in a hurry] ¡Ya vengo! Me faltó una cosita.",
+   "at": 34.08
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] Señora… mi papá está detrás de las galletas.",
+   "at": 35.92
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.74,
+   "text": "CUANDO MAMÁ TE DEJABA EN LA FILA",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 21.18,
+   "to": 24.08,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 38.6,
+   "to": 39.7,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0,
+   "gain": -14
+  },
+  {
+   "name": "bell_pop",
+   "at": 0.1,
+   "gain": -13
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 0.75,
+   "gain": -9
+  },
+  {
+   "name": "pasos_correr",
+   "at": 0.7,
+   "gain": -11,
+   "dur": 0.6
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 1.8,
+   "gain": -11
+  },
+  {
+   "name": "latido",
+   "at": 1.75,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "riser_fear",
+   "at": 2.51,
+   "gain": -15,
+   "dur": 1
+  },
+  {
+   "name": "clang",
+   "at": 2.66,
+   "gain": -13
+  },
+  {
+   "name": "bonk_metal",
+   "at": 3.01,
+   "gain": -13
+  },
+  {
+   "name": "crowd_panic",
+   "at": 3.74,
+   "gain": -24,
+   "dur": 0.8
+  },
+  {
+   "name": "whoosh_air",
+   "at": 5.36,
+   "gain": -9
+  },
+  {
+   "name": "pop",
+   "at": 5.38,
+   "gain": -9
+  },
+  {
+   "name": "pop_b",
+   "at": 5.5,
+   "gain": -10
+  },
+  {
+   "name": "pop_c",
+   "at": 5.62,
+   "gain": -10
+  },
+  {
+   "name": "drip",
+   "at": 6.16,
+   "gain": -11
+  },
+  {
+   "name": "bell_pop",
+   "at": 6.91,
+   "gain": -8
+  },
+  {
+   "name": "susto_golpe",
+   "at": 6.89,
+   "gain": -10
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 7.72,
+   "gain": -14
+  },
+  {
+   "name": "pop_soft",
+   "at": 9.35,
+   "gain": -10
+  },
+  {
+   "name": "drip",
+   "at": 9.65,
+   "gain": -10
+  },
+  {
+   "name": "nariz_ding",
+   "at": 10.32,
+   "gain": -10
+  },
+  {
+   "name": "tela_correr",
+   "at": 11.13,
+   "gain": -14,
+   "dur": 0.5
+  },
+  {
+   "name": "pasos_correr",
+   "at": 12.86,
+   "gain": -10,
+   "dur": 1.3
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 13.06,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 13.56,
+   "gain": -11
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 14.74,
+   "gain": -12
+  },
+  {
+   "name": "despegue_cartoon",
+   "at": 14.99,
+   "gain": -15,
+   "dur": 0.7
+  },
+  {
+   "name": "riser_burst",
+   "at": 15.7,
+   "gain": -12,
+   "dur": 1.1
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 15.9,
+   "gain": -6
+  },
+  {
+   "name": "susto_golpe",
+   "at": 16.85,
+   "gain": -10
+  },
+  {
+   "name": "latido",
+   "at": 16.92,
+   "gain": -10,
+   "dur": 0.7
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 17.79,
+   "gain": -12
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 17.89,
+   "gain": -20,
+   "dur": 0.8
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 18.99,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 19.12,
+   "gain": -10
+  },
+  {
+   "name": "desinflar",
+   "at": 20.48,
+   "gain": -14,
+   "dur": 0.8
+  },
+  {
+   "name": "clock_tick",
+   "at": 21.28,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 21.78,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 22.28,
+   "gain": -9
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 26.68,
+   "gain": -15
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 28.11,
+   "gain": -14,
+   "dur": 1.4
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 30.44,
+   "gain": -15
+  },
+  {
+   "name": "pop_soft",
+   "at": 32.52,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 34.78,
+   "gain": -9
+  },
+  {
+   "name": "pasos_correr",
+   "at": 34.73,
+   "gain": -11,
+   "dur": 0.6
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 35.92,
+   "gain": -10
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 36.73,
+   "gain": -13
+  },
+  {
+   "name": "nariz_ding",
+   "at": 37.18,
+   "gain": -11
+  },
+  {
+   "name": "risas_ninos",
+   "at": 39.05,
+   "gain": -14,
+   "dur": 0.8
+  },
+  {
+   "name": "banco_revienta",
+   "at": 38.8,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 38.75,
+   "gain": -12
+  }
+ ],
+ "duration": 39.7,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 39.7,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "vengo!",
+  "VIDA.",
+  "nueve",
+  "nadie.",
+  "Siguiente!",
+  "cero",
+  "lechuga.",
+  "astronauta.",
+  "tarjeta?",
+  "Mamááá!",
+  "demoré.",
+  "años",
+  "faltaba?",
+  "Nada,",
+  "galletas,",
+  "miedo.",
+  "galletas."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Ya vengo",
+    "emocion": "tension",
+    "from": 0,
+    "to": 3.74
+   },
+   {
+    "name": "La fila avanza",
+    "emocion": "persecucion",
+    "from": 3.74,
+    "to": 7.72
+   },
+   {
+    "name": "Pase usted",
+    "emocion": "comedia",
+    "from": 7.72,
+    "to": 15.8
+   },
+   {
+    "name": "La cajera gigante",
+    "emocion": "miedo",
+    "from": 15.8,
+    "to": 19.02
+   },
+   {
+    "name": "Ni me demoré",
+    "emocion": "comedia",
+    "from": 19.02,
+    "to": 26.48
+   },
+   {
+    "name": "Detrás de las galletas",
+    "emocion": "emotivo",
+    "from": 26.48,
+    "to": 33.98
+   },
+   {
+    "name": "Te toca a ti",
+    "emocion": "comedia",
+    "from": 33.98,
+    "to": 39.7
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Ya vengo",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 3.74,
+    "src": 79.2
+   },
+   {
+    "seccion": "La fila avanza",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 3.74,
+    "dur": 3.98,
+    "src": 65.2
+   },
+   {
+    "seccion": "Pase usted",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 7.72,
+    "dur": 8.08,
+    "src": 6
+   },
+   {
+    "seccion": "La cajera gigante",
+    "emocion": "miedo",
+    "tramo": "reglas-abuela#4",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 15.8,
+    "dur": 3.22,
+    "src": 25.4
+   },
+   {
+    "seccion": "Ni me demoré",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 19.02,
+    "dur": 7.46,
+    "src": 42.5
+   },
+   {
+    "seccion": "Detrás de las galletas",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 26.48,
+    "dur": 7.5,
+    "src": 100.9
+   },
+   {
+    "seccion": "Te toca a ti",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 33.98,
+    "dur": 5.72,
+    "src": 44.58
+   }
+  ]
+ }
+}

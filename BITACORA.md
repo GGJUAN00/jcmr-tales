@@ -1,5 +1,9 @@
 # Bitácora
 
+## 29 de diciembre de 2026
+- **Revisión a 48 horas:** «Apagabas la tele» 178.478 vistas y «El control desconectado» 31.203, los dos con más del 100 % visto de media y 83–85 % de la gente hasta el final. La gente se va sobre todo entre los segundos 4 y 9 (chistes repetidos del mismo truco) y casi nadie se va después del salto en el tiempo. «67 grados» se quedó en 2.107: el meme metido a la fuerza no suma. Detalle en la guía de recuerdos de infancia.
+- **«Te escondías detrás de la cortina»** terminado: 31,7 segundos, 27 planos (uno cada 1,2 s), salto en el tiempo adelantado al segundo 15. Programado para el sábado 2 de enero a las 5:00 p. m. Incluye pista de voz en inglés.
+
 ## 28 de diciembre de 2026
 - **«Papá NO estaba dormido»** terminado: 33,8 segundos, 24 planos. Programado para el viernes 1 de enero a las 6:00 p. m. Incluye pista de voz en inglés.
 - **«Si te tragabas una semilla»** terminado: 31 segundos, 22 planos. Programado para el jueves 31 a las 12:00 p. m. Incluye pista de voz en inglés.

@@ -1,0 +1,61 @@
+{
+ "model": "eleven_v4",
+ "voices": {
+  "narrador": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC recordando, cercano)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.12
+  },
+  "jc": {
+   "voice_id": "htFfPSZGJwjBv1CL0aMD",
+   "_nombre": "Antonio (JC en escena, nervioso)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.65,
+   "speed": 1.15
+  },
+  "mama": {
+   "voice_id": "9EU0h6CVtEDS6vriwwq5",
+   "_nombre": "Veronica (mamá, cálida)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.45,
+   "speed": 1.1
+  },
+  "nino": {
+   "voice_id": "iFhPOZcajR7W3sDL39qJ",
+   "_nombre": "Blackie (JC de niño)",
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "speed": 1.1
+  },
+  "hijo": {
+   "voice_id": "iFhPOZcajR7W3sDL39qJ",
+   "_nombre": "Blackie (el hijo: mismo eco)",
+   "stability": 0.35,
+   "similarity_boost": 0.8,
+   "style": 0.7,
+   "speed": 1.1
+  },
+  "papa": {
+   "voice_id": "CE9m1PQE2E76CKUkNL7C",
+   "_nombre": "Jack (papá, serio y culpable)",
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.12
+  },
+  "cajera": {
+   "voice_id": "eBthAb30UYbt2nojGXeA",
+   "_nombre": "Regina (la cajera)",
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.1
+  }
+ }
+}

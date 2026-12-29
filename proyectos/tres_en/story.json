@@ -1,0 +1,98 @@
+{
+ "title": "Mamá contaba hasta tres",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[shouting] Get over here! One!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Your mom started counting… and the planet was in DANGER."
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[threatening] Two!"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[mysterious] What happened at three? Not even scientists knew."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[excited, fast] Some said a giant slipper fell from the sky. Others… that Grandma showed up."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[amused] And your dad… was already washing the dishes."
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[whispering, scared] Just in case."
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[shouting] Two and a half!"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[panicked, fast] I'm coming, I'm coming!"
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you're the one counting."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[stern, loud] One! Two!"
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[curious, calm] And what happens at three?"
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] And right then you realize… you have no idea."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[whispering, nervous] Mom… what happened at three?"
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[warm, laughing softly] No idea, sweetheart. That's why I made up two and a half."
+  },
+  {
+   "id": "m5",
+   "speaker": "mama",
+   "text": "[suddenly stern] And why haven't you called me? One!"
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[panicked, fast] I'm coming, I'm coming!"
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

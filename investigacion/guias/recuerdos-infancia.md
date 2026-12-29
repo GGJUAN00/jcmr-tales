@@ -155,3 +155,30 @@ Videos de los últimos 24 a 30 días en canales de menos de 10.000 suscriptores.
 
 Temas usados ahora, no repetir: la semilla de sandía · papá dormido frente a la tele.
 Descartadas por saturadas o flojas: «no te estoy tocando», el último trozo de pizza, el asiento de adelante.
+
+## Revisión a 48 horas (29 de diciembre, 5:20 p. m.)
+Vistas de la API pública; la retención de YouTube Analytics llega con unos dos días de retraso, así que solo hay curva de los videos del 27 o antes.
+
+| Video | Publicado | Vistas | Me gusta | Visto de media | Siguen al final |
+|---|---|---|---|---|---|
+| Apagabas la tele (39 s) | 27 dic, 5:00 p. m. | 178.478 | 1.214 | 103 % | 85 % |
+| El control desconectado (38 s) | 27 dic, 11:00 a. m. | 31.203 | 555 | 104 % | 83 % |
+| El piso se volvía lava (34 s) | 28 dic, 12:00 p. m. | 28.489 | 439 | sin dato aún | |
+| 67 grados (42 s) | 28 dic, 6:00 p. m. | 2.107 | 58 | sin dato aún | |
+| Solo en la fila (40 s) | 29 dic, 12:00 p. m. | 22.013 en 5 h | 336 | sin dato aún | |
+| Saqué 67 (84 s, formato anterior) | 26 dic | 4.063 | 65 | 73 % | 48 % |
+
+«Dos y medio» todavía no se estrena (sale el 29 a las 6:00 p. m.). Los porcentajes por encima del 100 % son gente que lo vuelve a ver: el bucle funciona.
+
+### Dónde se va la gente (curva por segundo)
+- **Segundos 0–3:** la caída más grande (de 170 % a 143 % en el control y a 136 % en la tele). Es sobre todo gente que había repetido y sale en la segunda vuelta; no cambia mucho entre videos.
+- **Segundos 4–9: el tramo flojo.** Se pierden de 3 a 5 puntos por segundo. Los picos coinciden con reacciones que no empujan la historia: en el control, el «sí, sí… qué crack» (segundo 6, −5,4) y el «te gano sesenta y siete a cero» (segundos 11–12, −3); en la tele, «la soplabas» y «con el ventilador» (segundos 5–7, −4 a −5). Son el segundo y tercer chiste del mismo truco.
+- **Después del salto en el tiempo (segundo 15–17) la curva se vuelve plana:** menos de 1,5 puntos por segundo hasta el final. El «20 años después» funciona como segundo gancho fuerte.
+- **El meme 67 no suma:** en el control el tramo del 67 pierde gente, y el video del 67 en el título se quedó en 2.107. Va fuera de guiones y títulos salvo que sea la historia.
+- Comparado con «Saqué 67»: allí se perdía casi la mitad al final (48 %); en los recuerdos se queda el 83–85 %.
+
+### Qué cambia en el siguiente video
+1. **Cortar el tramo 4–9:** un solo chiste del truco y saltar ya a una complicación nueva (alguien casi lo descubre), en vez de repetir el mismo chiste dos veces.
+2. **Adelantar el salto en el tiempo** al segundo 11–13, porque desde ahí ya nadie se va.
+3. **Sin memes metidos a la fuerza** (nada de 67).
+4. Mantener lo que funciona: título = recuerdo universal, segunda persona, final que repite el principio con los papeles cambiados, 30–38 s.
