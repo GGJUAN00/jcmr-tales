@@ -1,0 +1,98 @@
+{
+ "title": "Sesenta y siete grados",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] You didn't want to go to school… so you heated the thermometer on the lamp!"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[alarmed, funny] But you went too far."
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[deadpan, slow] Sixty-seven degrees."
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[weak, fake sick] [coughs] I feel sick."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[intrigued] She'd touch your forehead. It was cold."
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[mock worried, amused] Uh-oh… very serious. You're staying home."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[excited, warm] Soup. Blanket. Cartoons. Best day of the year!"
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, someone calls you from a bedroom."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[weak, fake sick] [coughs] Dad… I feel sick."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[deadpan] Sixty-seven degrees."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] You're about to scold him… and finally get it."
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[moved, warm] Your mom always knew. And she'd step into the hall."
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[fake sick, whispering on the phone] [coughs] Boss? I feel sick."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[soft, tender] She wanted that day too."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[fake sick, on the phone] [coughs] Boss? I feel sick."
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[amused, suspicious] Dad… you're faking it."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[whispering, playful] Very serious."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

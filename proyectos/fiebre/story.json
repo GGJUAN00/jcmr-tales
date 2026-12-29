@@ -1,0 +1,491 @@
+{
+ "title": "Sesenta y siete grados",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] No querías ir al colegio… ¡y calentabas el termómetro en la lámpara!",
+   "at": 0.02
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[alarmed, funny] Pero se te pasó la mano.",
+   "at": 2.91
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[deadpan, slow] Sesenta y siete grados.",
+   "at": 4.79
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[weak, fake sick] [coughs] Me siento mal.",
+   "at": 6.6
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[intrigued] Ella te tocaba la frente. Estaba fría.",
+   "at": 9.06
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[mock worried, amused] Uy… gravísimo. Hoy no vas.",
+   "at": 11.34
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[excited, warm] Sopa. Cobija. Caricaturas. ¡El mejor día del año!",
+   "at": 13.58
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, te llaman desde un cuarto.",
+   "at": 17.37
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[weak, fake sick] [coughs] Papá… me siento mal.",
+   "at": 19.74
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[deadpan] Sesenta y siete grados.",
+   "at": 22.87
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[quiet, realizing] Vas a regañarlo… y por fin lo entiendes.",
+   "at": 24.27
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[moved, warm] Tu mamá siempre lo supo. Y salía al pasillo.",
+   "at": 26.76
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[fake sick, whispering on the phone] [coughs] ¿Jefe? Me siento mal.",
+   "at": 29.06
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[soft, tender] Ella también quería ese día.",
+   "at": 32.02
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[fake sick, on the phone] [coughs] ¿Jefe? Me siento mal.",
+   "at": 33.76
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[amused, suspicious] Papá… estás fingiendo.",
+   "at": 36.92
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[whispering, playful] Gravísimo.",
+   "at": 38.9
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 2.85,
+   "text": "PARA NO IR AL COLEGIO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  },
+  {
+   "from": 17.15,
+   "to": 19.66,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 40.07,
+   "to": 41.69,
+   "text": "MÁNDASELO A QUIEN TE CUIDABA",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  }
+ ],
+ "sfx": [
+  {
+   "name": "timbre_escuela",
+   "at": 0,
+   "gain": -15,
+   "dur": 0.8
+  },
+  {
+   "name": "tela_correr",
+   "at": 0.05,
+   "gain": -14,
+   "dur": 0.5
+  },
+  {
+   "name": "linterna_click",
+   "at": 1.45,
+   "gain": -10
+  },
+  {
+   "name": "hiss",
+   "at": 2.21,
+   "gain": -19,
+   "dur": 0.8
+  },
+  {
+   "name": "barra_sube",
+   "at": 2.85,
+   "gain": -8,
+   "dur": 0.6
+  },
+  {
+   "name": "susto_golpe",
+   "at": 3.48,
+   "gain": -11
+  },
+  {
+   "name": "ojos_pop",
+   "at": 3.58,
+   "gain": -13
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 4.42,
+   "gain": -16
+  },
+  {
+   "name": "bell_pop",
+   "at": 4.62,
+   "gain": -14
+  },
+  {
+   "name": "microondas_beep",
+   "at": 4.57,
+   "gain": -19,
+   "dur": 0.4
+  },
+  {
+   "name": "pop_soft",
+   "at": 5.57,
+   "gain": -14
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 8.31,
+   "gain": -11
+  },
+  {
+   "name": "pop_soft",
+   "at": 9.36,
+   "gain": -13
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 10.67,
+   "gain": -11
+  },
+  {
+   "name": "nariz_ding",
+   "at": 11.53,
+   "gain": -15
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 12.82,
+   "gain": -13
+  },
+  {
+   "name": "risas_ninos",
+   "at": 12.82,
+   "gain": -20,
+   "dur": 0.8
+  },
+  {
+   "name": "olla",
+   "at": 13.52,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "name": "tela_correr",
+   "at": 14.22,
+   "gain": -9,
+   "dur": 0.6
+  },
+  {
+   "name": "consola_encender",
+   "at": 14.84,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "risas_ninos",
+   "at": 15.72,
+   "gain": -14,
+   "dur": 1.2
+  },
+  {
+   "name": "clock_tick",
+   "at": 17.2,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 17.65,
+   "gain": -9
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 17.15,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 21.81,
+   "gain": -12
+  },
+  {
+   "name": "bell_pop",
+   "at": 22.67,
+   "gain": -14
+  },
+  {
+   "name": "microondas_beep",
+   "at": 22.62,
+   "gain": -19,
+   "dur": 0.4
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 24.19,
+   "gain": -13
+  },
+  {
+   "name": "latido",
+   "at": 25.24,
+   "gain": -12,
+   "dur": 1
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 26.64,
+   "gain": -13
+  },
+  {
+   "name": "puerta_cierra",
+   "at": 28.21,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "name": "telefono_timbre",
+   "at": 28.41,
+   "gain": -20,
+   "dur": 0.5
+  },
+  {
+   "name": "salto_banca",
+   "at": 32.09,
+   "gain": -13
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 32.72,
+   "gain": -13,
+   "dur": 1.2
+  },
+  {
+   "name": "click",
+   "at": 33.65,
+   "gain": -12
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 36.82,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "pop_soft",
+   "at": 38.92,
+   "gain": -13
+  },
+  {
+   "name": "salto_banca",
+   "at": 39.97,
+   "gain": -13
+  },
+  {
+   "name": "risas_ninos",
+   "at": 40.07,
+   "gain": -17,
+   "dur": 1.3
+  },
+  {
+   "name": "microondas_beep",
+   "at": 41.34,
+   "gain": -19,
+   "dur": 0.3
+  }
+ ],
+ "duration": 41.69,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 41.69,
+   "y": 0.72
+  },
+  {
+   "from": 3.23,
+   "to": 5.5,
+   "y": 0.83
+  },
+  {
+   "from": 22.42,
+   "to": 23.28,
+   "y": 0.83
+  }
+ ],
+ "yellow": [
+  "colegio…",
+  "termómetro",
+  "lámpara!",
+  "mano.",
+  "siete",
+  "grados.",
+  "fría.",
+  "gravísimo.",
+  "Sopa.",
+  "Cobija.",
+  "Caricaturas.",
+  "mejor",
+  "años",
+  "mal.",
+  "entiendes.",
+  "supo.",
+  "pasillo.",
+  "Jefe?",
+  "quería",
+  "fingiendo.",
+  "Gravísimo."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "La lámpara",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 11.28
+   },
+   {
+    "name": "Gravísimo",
+    "emocion": "comedia",
+    "from": 11.28,
+    "to": 17.15
+   },
+   {
+    "name": "Veinte años",
+    "emocion": "emotivo",
+    "from": 17.15,
+    "to": 26.64
+   },
+   {
+    "name": "Siempre lo supo",
+    "emocion": "emotivo",
+    "from": 26.64,
+    "to": 33.6
+   },
+   {
+    "name": "Ahora tú",
+    "emocion": "alegria",
+    "from": 33.6,
+    "to": 41.69
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "La lámpara",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 11.28,
+    "src": 6
+   },
+   {
+    "seccion": "Gravísimo",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 11.28,
+    "dur": 5.87,
+    "src": 57.8
+   },
+   {
+    "seccion": "Veinte años",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 17.15,
+    "dur": 9.49,
+    "src": 100.9
+   },
+   {
+    "seccion": "Siempre lo supo",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 26.64,
+    "dur": 6.96,
+    "src": 64.04
+   },
+   {
+    "seccion": "Ahora tú",
+    "emocion": "alegria",
+    "tramo": "dragon-mentiras#14",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 33.6,
+    "dur": 8.09,
+    "src": 120.51
+   }
+  ]
+ }
+}
