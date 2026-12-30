@@ -30,7 +30,8 @@ for (let i = 0; i < ids.length; i += 50) {
 const antes = prev.at && Date.now() - Date.parse(prev.at) > 5 * 60e3 ? prev : prev.antes;
 if (antes?.at) {
   const h = (Date.now() - Date.parse(antes.at)) / 3600e3;
-  const old = Object.fromEntries((antes.videos ?? []).map((v) => [v.id, v.vistas]));
+  const prevList = Array.isArray(antes.lista) ? antes.lista : Array.isArray(antes.videos) ? antes.videos : [];
+  const old = Object.fromEntries(prevList.map((v) => [v.id, v.vistas]));
   for (const v of videos) if (old[v.id] !== undefined && h > 0) v.porHora = Math.round((v.vistas - old[v.id]) / h);
 }
 const s = c.statistics;
@@ -38,7 +39,7 @@ const out = {
   at: new Date().toISOString(),
   subs: +s.subscriberCount, vistas: +s.viewCount, videos: videos.length,
   lista: videos.sort((a, b) => String(b.sale ?? "").localeCompare(String(a.sale ?? ""))),
-  antes: antes ? { at: antes.at, subs: antes.subs, videos: (antes.videos ?? antes.lista ?? []).map((v) => ({ id: v.id, vistas: v.vistas })) } : undefined,
+  antes: antes ? { at: antes.at, subs: antes.subs, videos: (Array.isArray(antes.lista) ? antes.lista : Array.isArray(antes.videos) ? antes.videos : []).map((v) => ({ id: v.id, vistas: v.vistas })) } : undefined,
 };
 // la próxima lectura compara contra esta
 out.antes = prev.at && Date.now() - Date.parse(prev.at) > 5 * 60e3 ? { at: prev.at, subs: prev.subs, videos: (prev.lista ?? []).map((v) => ({ id: v.id, vistas: v.vistas })) } : out.antes;

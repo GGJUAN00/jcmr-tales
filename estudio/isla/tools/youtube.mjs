@@ -21,7 +21,7 @@ const HOME = process.env.USERPROFILE || process.env.HOME;
 const DIR = path.join(HOME, ".jcmr");
 const SECRET = path.join(DIR, "client_secret.json");
 const TOKEN = path.join(DIR, "youtube_token.json");
-const SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"];
+const SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl", "https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"];
 const studio = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, "$1")), "..", "..");
 
 const log = (m) => console.log(`[youtube] ${m}`);
@@ -116,11 +116,11 @@ async function whoami() {
 //   · con margen para procesar (YouTube 2 h, TikTok 30 min)
 // Los videos programados se guardan en isla/calendario.json (lo lee también el panel /estudio).
 export const SLOTS = {
-  youtube: { weekday: [18, 20, 12], weekend: [11, 17, 14], leadH: 2 },
+  youtube: { weekday: [12, 16, 20], weekend: [11, 15, 19], leadH: 2 }, // 3 al día desde el 30-dic-2026 (isla/guias/frecuencia.md)
   tiktok: { weekday: [19, 21, 13], weekend: [12, 19, 16], leadH: 0.5 },
 };
 export const GAP_H = 4;
-export const MAX_DIA = 2;
+export const MAX_DIA = 3;
 const CAL = path.join(studio, "isla", "calendario.json");
 
 export function loadCal() {
@@ -299,6 +299,31 @@ async function estado(id) {
   log(`«${v.snippet.title}» · privacidad ${v.status.privacyStatus} · se publica ${v.status.publishAt ? fmt(new Date(v.status.publishAt)) : "—"} · procesamiento ${v.processingDetails?.processingStatus ?? "?"} · subida ${v.status.uploadStatus}`);
 }
 
+// Cambia solo la hora de salida de un video programado (sigue privado hasta esa hora).
+// node isla/tools/youtube.mjs reprogramar <slug> <ISO>
+async function reprogramar(slug, iso) {
+  const pj = path.join(studio, "isla", "projects", slug, "publicar.json");
+  const meta = JSON.parse(fs.readFileSync(pj, "utf8").replace(/^\uFEFF/, ""));
+  const id = (meta.videoId || /youtu\.be\/([\w-]+)/.exec(meta.url || "")?.[1]);
+  if (!id) throw new Error("sin videoId en " + pj);
+  const when = new Date(iso);
+  if (when.getTime() - Date.now() < 30 * 60e3) throw new Error("la hora nueva tiene que ser al menos 30 min en el futuro");
+  const j = await (await api(`https://www.googleapis.com/youtube/v3/videos?part=status&id=${id}`)).json();
+  const st = j.items?.[0]?.status;
+  if (!st) throw new Error("no encontré el video " + id);
+  if (st.privacyStatus !== "private" || !st.publishAt) throw new Error("ese video ya no está programado (está " + st.privacyStatus + ")");
+  const body = { id, status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: !!st.selfDeclaredMadeForKids, embeddable: st.embeddable ?? true, license: st.license, publicStatsViewable: st.publicStatsViewable ?? true, ...(st.containsSyntheticMedia !== undefined ? { containsSyntheticMedia: st.containsSyntheticMedia } : {}) } };
+  const u = await (await api("https://www.googleapis.com/youtube/v3/videos?part=status", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })).json();
+  if (!u.status?.publishAt) throw new Error("YouTube no aceptó el cambio: " + JSON.stringify(u).slice(0, 300));
+  meta.programadoPara = u.status.publishAt; meta.publishAt = u.status.publishAt;
+  fs.writeFileSync(pj, JSON.stringify(meta, null, 2));
+  const cal = loadCal();
+  const e = cal.youtube.find((x) => x.slug === slug);
+  if (e) e.at = new Date(u.status.publishAt).toISOString(); else cal.youtube.push({ slug, at: new Date(u.status.publishAt).toISOString(), titulo: meta.title, url: meta.url });
+  saveCal(cal);
+  log(`«${meta.title}» ahora sale ${fmt(new Date(u.status.publishAt))}`);
+}
+
 // Medidor de mercado: node isla/tools/youtube.mjs mercado <consultas.json> <salida.json>
 // consultas: [{nicho, q, lang, dias, order}] · cada búsqueda gasta 100 unidades de cuota (10.000 al día). Solo lectura.
 async function mercado(qFile, outFile) {
@@ -374,6 +399,7 @@ try {
   }
   else if (cmd === "subir") await upload(arg);
   else if (cmd === "estado") await estado(arg);
+  else if (cmd === "reprogramar") await reprogramar(arg, process.argv[4]);
   else if (cmd === "stats") await stats();
   else if (cmd === "audiencia") await audiencia();
   else if (cmd === "retencion") await retencion(arg);
