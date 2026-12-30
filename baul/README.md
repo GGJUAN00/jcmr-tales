@@ -31,9 +31,9 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 - Rompías el JARRÓN de tu mamá… y te decía «no me voy a enojar» 🏺😱 #historias — 30 dic 2026
 - Tu papá PROHIBÍA prender la luz del carro… y 20 años después sabes por qué 🚗💡😱 #historias — 30 dic 2026
-- Si te tragabas una SEMILLA… te crecía un ÁRBOL en la panza 🍉🌳 #humor #animacion — 31 dic 2026
+- Si te tragabas una SEMILLA… te crecía un ÁRBOL en la panza 🍉🌳 #humor #animacion — 30 dic 2026
 - Tu mamá decía «YA NOS VAMOS»… y empezaba la ETERNIDAD 🚪🦖 #historias #animacion — 31 dic 2026
-- ¿Cómo escondía CADA generación un CERO de mamá? 1985 vs 2005 vs 2026 📝😱 #humor #animacion — 1 ene 2027
-- Papá roncaba… pero NO podías cambiar el canal: «¡LO ESTABA VIENDO!» 📺😴 #humor #animacion — 1 ene 2027
-- ¿Cómo se quedaba despierta CADA generación? 1985 vs 2005 vs 2026 🌙😱 #humor #animacion — 2 ene 2027
-- Te escondías detrás de la CORTINA… pero se te veían los ZAPATOS 🙈👟 #historias #animacion — 2 ene 2027
+- ¿Cómo escondía CADA generación un CERO de mamá? 1985 vs 2005 vs 2026 📝😱 #humor #animacion — 31 dic 2026
+- Papá roncaba… pero NO podías cambiar el canal: «¡LO ESTABA VIENDO!» 📺😴 #humor #animacion — 31 dic 2026
+- ¿Cómo se quedaba despierta CADA generación? 1985 vs 2005 vs 2026 🌙😱 #humor #animacion — 1 ene 2027
+- Te escondías detrás de la CORTINA… pero se te veían los ZAPATOS 🙈👟 #historias #animacion — 1 ene 2027
