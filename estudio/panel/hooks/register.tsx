@@ -22,6 +22,7 @@ const EMPTY: Snapshot = {
 }
 const snap = atom({ plugin: 'estudio-isla', key: 'snap' } as const, EMPTY, { shape: 'snap-5' })
 const sel = atom({ plugin: 'estudio-isla', key: 'sel' } as const, '', { shape: 'sel-1' })
+const tab = atom({ plugin: 'estudio-isla', key: 'tab' } as const, 'produccion', { shape: 'tab-1' })
 
 type RawStage = {
   id: string; name: string; agent: string; status?: StageView['status']; detail?: string
@@ -80,6 +81,19 @@ async function poll($: any): Promise<void> {
     ctl = { ...ctl, ...JSON.parse((await $.fs.read(CONTROL)).replace(/^\uFEFF/, '')) }
   } catch {
     /* sin archivo de control todavía */
+  }
+  try {
+    CANAL = JSON.parse((await $.fs.read(CANALFILE)).replace(/^\uFEFF/, ''))
+  } catch {
+    /* sin cifras todavía */
+  }
+  if (Date.now() - guiasAt > 60000) {
+    guiasAt = Date.now()
+    try {
+      GUIAS = (await $.fs.list(`${STUDIO}/isla/guias`) as { name: string; kind: string; mtimeMs: number }[])
+        .filter(f => f.kind === 'file' && f.name.endsWith('.md')).sort((a, b) => b.mtimeMs - a.mtimeMs).slice(0, 6)
+        .map(f => ({ name: f.name, at: f.mtimeMs }))
+    } catch { /* sin guías */ }
   }
   try {
     const c = JSON.parse((await $.fs.read(CALFILE)).replace(/^\uFEFF/, ''))
@@ -170,6 +184,7 @@ async function poll($: any): Promise<void> {
 
 // ---- botones de mejora: cada uno le pide a Claude un trabajo concreto ----
 type Ask = 'sfx' | 'voces' | 'musica' | 'video' | 'youtube' | 'tiktok' | 'siguiente'
+  | 'nichos' | 'estilos' | 'memes' | 'analizar' | 'ideas' | 'titulos' | 'competencia' | 'serie' | 'gancho' | 'ingles'
 const ASKS: { id: Ask; label: string; hint: string }[] = [
   { id: 'sfx', label: '🔊  Mejorar efectos de sonido', hint: 'Revisa cada efecto contra la imagen y la voz: tiempos, volumen, efectos que faltan o sobran.' },
   { id: 'voces', label: '🎙  Mejorar voces', hint: 'Escucha la narración por tramos: pronunciación, ritmo, pausas y emoción; regenera lo que suene mal.' },
@@ -178,14 +193,28 @@ const ASKS: { id: Ask; label: string; hint: string }[] = [
   { id: 'youtube', label: '▶  Programar en YouTube', hint: 'Prepara título, descripción y #, te los muestra y, al aprobar, programa el video a la mejor hora de hoy o de mañana.' },
   { id: 'tiktok', label: '♪  Preparar para TikTok', hint: 'Copia el video a Descargas, escribe el texto con # y te dice la mejor hora de hoy o de mañana para programarlo en TikTok Studio.' },
   { id: 'siguiente', label: '🚀  Siguiente proyecto', hint: 'Elige el mejor guion pendiente y arranca un video nuevo de principio a fin.' },
+  { id: 'nichos', label: '🔎  Investigar nichos', hint: 'Mide en YouTube qué temas tienen muchas vistas y poca competencia, en español e inglés.' },
+  { id: 'estilos', label: '🎨  Estilos de video', hint: 'Estudia cómo están hechos los Shorts que más crecen: ritmo, duración, cámara, subtítulos y gancho.' },
+  { id: 'memes', label: '🔥  Memes y tendencias', hint: 'Busca los memes, frases y formatos que están subiendo esta semana y cómo usarlos sin copiar.' },
+  { id: 'competencia', label: '👀  Revisar competencia', hint: 'Los canales de nuestro nicho que más crecieron en 7 días: qué suben y qué les funciona.' },
+  { id: 'analizar', label: '📈  Analizar mis videos', hint: 'Lee vistas y retención real de cada video: por qué ganaron los buenos y dónde se va la gente.' },
+  { id: 'ideas', label: '💡  5 ideas para el próximo', hint: 'Propone 5 historias con prueba de que funcionan, ordenadas de mejor a peor, sin repetir temas quemados.' },
+  { id: 'serie', label: '📺  Crear una miniserie', hint: 'Diseña una serie de episodios con nombre, personajes fijos y un final que haga esperar el siguiente.' },
+  { id: 'titulos', label: '🏷  Título y descripción', hint: 'Escribe 5 títulos para el video actual, elige el mejor y revisa descripción y #.' },
+  { id: 'gancho', label: '⚡  Revisar el gancho', hint: 'Revisa los primeros 3 segundos del video actual: primer fotograma, frase y tarjeta en pantalla.' },
+  { id: 'ingles', label: '🌎  Versión en inglés', hint: 'Prepara la pista de voz, el título y la descripción en inglés del video actual.' },
 ]
-const MEJORA = ASKS.filter(a => a.id !== 'youtube' && a.id !== 'tiktok')
+const MEJORA = ASKS.filter(a => ['sfx', 'voces', 'musica', 'video', 'siguiente'].includes(a.id))
+const INVESTIGA = ASKS.filter(a => ['nichos', 'estilos', 'memes', 'competencia', 'analizar', 'ideas', 'serie'].includes(a.id))
+const CRECER = ASKS.filter(a => ['titulos', 'gancho', 'ingles'].includes(a.id))
 const PUBLICA = ASKS.filter(a => a.id === 'youtube' || a.id === 'tiktok')
 let asked: { id: Ask; at: number } | undefined
 
 function askText(id: Ask, slug: string, project: string): string {
   const p = slug ? `isla/projects/${slug}` : 'el proyecto actual'
   const base = `[Panel del estudio] Pulsé «${ASKS.find(a => a.id === id)!.label.replace(/^\S+\s+/, '')}» para el video «${project || slug}» (${p}). `
+  const base0 = `[Panel del estudio] Pulsé «${ASKS.find(a => a.id === id)!.label.replace(/^\S+\s+/, '')}». `
+  const fin0 = ' Guarda lo que encuentres en una guía de isla/guias/ (sin contar el final de videos que no han salido), súbela al repositorio y dame en el chat un resumen corto con los números, qué recomiendas y qué vas a aplicar en los próximos videos.'
   const fin = ' Actualiza isla/progreso.json en cada paso para que lo vea en el panel, no toques lo que ya está bien, y al final dime en pocas líneas qué errores encontraste, qué corregiste y qué no pudiste verificar.'
   switch (id) {
     case 'sfx': return base + 'Revisa todos los efectos de sonido: que cada uno caiga exacto con la acción en pantalla y no tape la voz, que el volumen sea parejo, que no se repita el mismo sonido de forma cansona y que no falte ninguno en momentos clave (golpes, apariciones, transiciones, final). Corrige sfx.json, vuelve a montar el MP4 y revísalo.' + fin
@@ -194,6 +223,16 @@ function askText(id: Ask, slug: string, project: string): string {
     case 'video': return base + 'Revisa el video plano por plano: personajes cortados o fuera de cuadro, cámara dentro de objetos, subtítulos sobre caras o fuera de la zona segura de Shorts/TikTok, saltos de continuidad, planos demasiado largos o vacíos y cualquier error visual. Corrige la escena, vuelve a renderizar solo los fotogramas afectados (en public/isla/<slug>/frames_fix y luego cópialos encima; antes apunta el contador del panel con `node isla/tools/progreso.mjs count render public/isla/<slug>/frames_fix <total>` y pon la etapa render en running y montaje en pending, para que el panel muestre el avance y el tiempo restante reales), monta el MP4 y verifica el resultado.' + fin
     case 'youtube': return base + 'Sube y programa en YouTube el video final (out/<slug>.mp4) con isla/tools/youtube.mjs, sin esperar mi aprobación: escribe o revisa <proyecto>/publicar.json con un título llamativo (máx. 100 caracteres), una descripción corta y 3 o 4 # en español neutro para atraer más audiencia, y usa publishAt: "auto" para que la herramienta elija la mejor hora LIBRE (`node isla/tools/youtube.mjs hora youtube <slug>`): no puede cruzarse con otro video de isla/calendario.json (al menos 4 h de distancia y máximo 2 por día); puede ser hoy, mañana o el siguiente día bueno. Pon "aprobado": true, sube, verifica con `estado` y dime el título, el enlace y la hora exacta de publicación.' + fin
     case 'tiktok': return base + 'Prepara el video final para TikTok: cópialo a Descargas\\JCMR Tales con isla/tools/descargar.ps1 (sin abrir la carpeta si ya lo hice), escribe el texto (máx. 150 caracteres) con 3 a 5 # en español neutro, calcula con `node isla/tools/youtube.mjs hora tiktok <slug>` la mejor hora LIBRE (no se cruza con los videos anteriores de isla/calendario.json: al menos 4 h de distancia y máximo 2 por día; puede ser el mismo día a otra hora con buena visibilidad o un día siguiente) y anótala con `node isla/tools/youtube.mjs reservar tiktok <slug> auto "<título>"` para que el próximo video no la pise. Dámelo todo en un recuadro con los pasos para programarlo en tiktok.com/tiktokstudio/upload desde mi navegador normal (subir el archivo, pegar el texto, activar «Contenido generado por IA», Programar a esa hora). No uses Higgsfield: su formulario no aparece en esta app.' + fin
+    case 'nichos': return base0 + 'Investiga a fondo qué nichos de Shorts animados tienen ahora muchas vistas y poca competencia, en español y en inglés. Mide con isla/tools/saturacion.mjs y la API de YouTube (vistas típicas, % de videos que pasan de 100 mil, cuántos canales pequeños lo hacen y cuántos se quedan bajo 2 mil). Compara con nuestro nicho actual de isla/guias/formula-vigente.md y recomienda los 3 mejores con datos. No gastes créditos de vidIQ sin preguntarme.' + fin0
+    case 'estilos': return base0 + 'Estudia cómo están hechos los Shorts animados que más crecieron en los últimos 7 a 14 días (español e inglés): duración, palabras por segundo, cambios de plano, tipo de cámara, subtítulos, primer fotograma, música y final. Compáralo con nuestros videos y dime qué cambiar en el estilo y la animación, con ejemplos y enlaces.' + fin0
+    case 'memes': return base0 + 'Busca los memes, frases, sonidos y formatos que están subiendo esta semana en Shorts y TikTok (español e inglés) y que sirvan para nuestras historias animadas. No uses personajes, canciones ni marcas con derechos de otros: dime cómo adaptar cada uno de forma original. Ordénalos por qué tan rápido están creciendo y qué tan saturados están.' + fin0
+    case 'competencia': return base0 + 'Revisa los canales de nuestro nicho (historias animadas y recuerdos de infancia) que más crecieron en los últimos 7 días, en español e inglés: qué subieron, cuánto sacó cada video, cada cuánto publican, títulos y duración. Dime qué les funciona que nosotros no hacemos.' + fin0
+    case 'analizar': return base0 + 'Analiza todos los videos del canal con isla/tools/youtube.mjs stats, retencion y audiencia: vistas, % visto, en qué segundo se va la gente, de dónde llega y qué ganaron los mejores frente a los peores. Saca reglas concretas para los próximos videos y actualiza isla/guias/formula-vigente.md si los datos lo justifican.' + fin0
+    case 'ideas': return base0 + 'Propón 5 ideas de historia para los próximos videos dentro del nicho que más funciona (isla/guias/formula-vigente.md), cada una con prueba de que el tema funciona (videos parecidos y sus vistas), qué tan saturado está, el gancho del primer segundo, el giro y el título. Ordénalas de mejor a peor y no repitas temas ya hechos o quemados. No empieces a producir hasta que yo elija.' + fin0
+    case 'serie': return base0 + 'Diseña una miniserie para el canal: nombre, idea en una frase, personajes fijos (JC de protagonista), 5 episodios con su gancho y su final que deje esperando el siguiente, y cómo se titula cada parte para que la gente busque la serie. Basa la propuesta en series de Shorts que funcionan ahora, con datos.' + fin0
+    case 'titulos': return base + 'Escribe 5 títulos para este video (máx. 100 caracteres, español neutro, que den curiosidad sin mentir), compáralos con los títulos de nuestros videos que más vistas sacaron y elige el mejor. Revisa también la descripción y los #. Si el video ya está programado o publicado, muéstrame el cambio y pregúntame antes de tocarlo en YouTube.' + fin
+    case 'gancho': return base + 'Revisa los primeros 3 segundos del video: el primer fotograma (que tenga cara o acción, nunca un plano quieto), la primera frase, la tarjeta en pantalla y el sonido. Compáralo con los ganchos de nuestros videos que más retuvieron y dime qué cambiar. Si hay que corregirlo, hazlo, vuelve a montar y revísalo; si ya está programado en YouTube, pregúntame antes de reemplazarlo.' + fin
+    case 'ingles': return base + 'Prepara la versión en inglés de este video: la pista de voz en inglés (pista_idioma y render de audio), el título, la descripción y los # en inglés, y déjamelos en Descargas\\JCMR Tales. Dime cómo agregar la pista en YouTube Studio.' + fin
     case 'siguiente': return '[Panel del estudio] Pulsé «Siguiente proyecto». Sigue al pie de la letra isla/guias/manual-del-estudio.md e isla/guias/investigacion-viralidad.md. Elige el guion pendiente más fuerte de isla/guiones/temporada-1.md y mejóralo con la lista de control del manual (gancho de 12 palabras o menos en 3 s, re-gancho cada 10–15 s, giro antes del segundo 45, pista sembrada que se paga, 3 momentos de humor, 160–190 palabras, 65 a 90 s; si no cabe, Parte 1 y Parte 2; pregunta al público en el texto; primer fotograma con cara o acción, nunca plano general quieto; título-gancho en pantalla desde el fotograma 0 y tarjetas arriba cada 5–15 s con story.banners). Haz la ficha de cada personaje (silueta, color firma, 1–2 detalles, forma de caminar, voz) y produce el video completo: personajes estilo Roblox con vida(), gestos() en cada diálogo y postura() en cada emoción; escenarios elaborados con objetos vivos; cámara siempre en movimiento; narrador y voces distintas para cada personaje con ElevenLabs; música por emoción de cada escena: primero reutiliza la biblioteca con isla/sonido/reusar_musica.mjs (0 créditos) y compone con plan_musica.mjs solo las emociones que falten, "duck": true; efectos en capas (ambiente, foley, golpes, transiciones); subtítulos y formato vertical para Shorts y TikTok. Todo en español neutro, entendible en cualquier país. Muéstrame el guion y el storyboard cuando estén listos y sigue sin esperar mi aprobación (la producción está aprobada de antemano).' + fin
   }
 }
@@ -240,7 +279,41 @@ function bestSlot(platform: 'youtube' | 'tiktok', slug = '', now = Date.now()): 
 }
 function upcoming(platform: 'youtube' | 'tiktok', now = Date.now()): CalEnt[] {
   return CAL[platform].filter(e => Date.parse(e.at) > now - 2 * 3600e3).slice(0, 4)
-}let ttTip: { text: string; at: number } | undefined
+}
+// ---- cifras del canal (isla/canal.json, lo escribe isla/tools/canal_panel.mjs) ----
+type CanalVid = { id: string; titulo: string; publico: boolean; sale: string | null; seg: number; vistas: number; likes: number; comentarios: number; porHora?: number }
+type Canal = { at?: string; subs?: number; vistas?: number; videos?: number; lista?: CanalVid[]; antes?: { at: string; subs: number } }
+const CANALFILE = `${STUDIO}/isla/canal.json`
+let CANAL: Canal = {}
+let canalBusy = false
+let canalMsg = ''
+let GUIAS: { name: string; at: number }[] = []
+let guiasAt = 0
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+async function refreshCanal($: any): Promise<void> {
+  if (canalBusy) return
+  canalBusy = true
+  canalMsg = 'Leyendo YouTube…'
+  try {
+    const r = await $.process.run(['node', `${STUDIO}/isla/tools/canal_panel.mjs`], { cwd: STUDIO, timeoutMs: 90000 })
+    const out = String(r?.stdout ?? '').trim()
+    canalMsg = out.startsWith('OK:') ? '' : `No se pudo leer YouTube: ${(out || String(r?.stderr ?? '')).slice(0, 160)}`
+  } catch (err) {
+    canalMsg = `No se pudo leer YouTube: ${String(err).slice(0, 160)}`
+  } finally {
+    canalBusy = false
+    await poll($)
+  }
+}
+const ago = (iso?: string) => {
+  if (!iso) return 'nunca'
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000)
+  return m < 1 ? 'hace un momento' : m < 60 ? `hace ${m} min` : `hace ${Math.floor(m / 60)} h ${m % 60} min`
+}
+const short = (t: string, n = 46) => { const c = t.replace(/\s#\S+/g, '').trim(); return c.length > n ? c.slice(0, n - 1) + '…' : c }
+const big = (n?: number) => n === undefined ? '—' : n >= 1e6 ? `${(n / 1e6).toFixed(2)} M` : n >= 1e4 ? `${(n / 1e3).toFixed(1)} mil` : nf(n)
+
+let ttTip: { text: string; at: number } | undefined
 let dlState: { text: string; at: number; busy: boolean } | undefined
 
 // Copia out/<slug>.mp4 a Descargas\JCMR Tales y abre la carpeta.
@@ -295,6 +368,8 @@ export const register: Register = on => {
     } catch { /* no bloquea */ }
     await poll($)
     $.clock.every(1000, () => poll($))
+    void refreshCanal($)
+    $.clock.every(10 * 60 * 1000, () => refreshCanal($))
     return next(e)
   })
 
@@ -335,6 +410,7 @@ export const register: Register = on => {
     const Svg = t.Svg
     const s = await read($, snap)
     const picked = await read($, sel)
+    const cur_tab = await read($, tab)
     const all = s.stages
     const done = all.filter(x => x.status === 'done').length
     const cur = all.find(x => x.status === 'running')
@@ -347,16 +423,174 @@ export const register: Register = on => {
             : cur ? `Coordinando: ${cur.agent} trabaja en «${cur.name}»` : 'Esperando la siguiente etapa'
     const focus = picked || cur?.id || 'director'
     const frames = all.find(x => x.id === 'render')
+    const isSent = (id: Ask) => !!asked && asked.id === id && Date.now() - asked.at < 15000
 
-    const kpi = (label: string, value: string, sub?: string) => (
-      <Box flexDirection="column" padding={1} borderStyle="round" borderColor="#30363d" flexGrow={1}>
+    const section = (title: string, color: string, sub: string | null, ...kids: unknown[]) => (
+      <Box flexDirection="column" gap={1} padding={1} borderStyle="round" borderColor={color}>
+        <Box flexDirection="column">
+          <Text bold color={color}>{title}</Text>
+          {sub ? <Text dimColor wrap="wrap">{sub}</Text> : null}
+        </Box>
+        {kids}
+      </Box>
+    )
+    const kpi = (label: string, value: string, sub?: string, color?: string) => (
+      <Box flexDirection="column" padding={1} borderStyle="round" borderColor={color ?? '#30363d'} flexGrow={1}>
         <Text dimColor>{label}</Text>
-        <Text bold>{value}</Text>
-        {sub ? <Text dimColor>{sub}</Text> : null}
+        <Text bold color={color}>{value}</Text>
+        {sub ? <Text dimColor wrap="wrap">{sub}</Text> : null}
+      </Box>
+    )
+    // botón tarjeta: título grande y una línea que explica qué hace
+    const card = (a: { id: Ask; label: string; hint: string }, color: string) => {
+      const [emoji, ...rest] = a.label.split(/\s+/)
+      const name = rest.join(' ')
+      return (
+        <Button key={`ask-${a.id}`} label={isSent(a.id) ? `${name}: enviado a Claude` : name} onPress={() => askClaude($, a.id, s.slug, s.project)}>
+          <Box flexDirection="column" padding={1} borderStyle="round" borderColor={isSent(a.id) ? '#3fb950' : color}>
+            <Text bold color={isSent(a.id) ? '#3fb950' : undefined}>{isSent(a.id) ? `✓  ${name}: enviado a Claude` : `${emoji}  ${name}`}</Text>
+            <Text dimColor wrap="wrap">{a.hint}</Text>
+          </Box>
+        </Button>
+      )
+    }
+    const grid = (items: { id: Ask; label: string; hint: string }[], color: string) => {
+      const out: unknown[] = []
+      for (let i = 0; i < items.length; i += 2) {
+        out.push(
+          <Box key={`row-${items[i]!.id}`} flexDirection="row" gap={1}>
+            {items.slice(i, i + 2).map(a => <Box key={`cell-${a.id}`} flexDirection="column" flexGrow={1} flexShrink={1} width="50%">{card(a, color)}</Box>)}
+          </Box>,
+        )
+      }
+      return out
+    }
+    const sentNote = asked && Date.now() - asked.at < 15000
+      ? <Text color="#3fb950" wrap="wrap">{`✓ Le pedí a Claude «${ASKS.find(a => a.id === asked!.id)!.label.replace(/^\S+\s+/, '')}». Lo verás en el chat.`}</Text>
+      : null
+
+    // ---------------- encabezado (siempre visible)
+    const header = (
+      <Box flexDirection="column" padding={1} gap={1} borderStyle="round" borderColor={s.paused ? '#e3b341' : ACCENT}>
+        <Box flexDirection="row" gap={1} alignItems="center">
+          {Svg ? <Svg source={clawd(mood)} alt={say} width={96} height={60} isInteractive /> : null}
+          <Box flexDirection="column" flexGrow={1}>
+            <Text dimColor>JCMR TALES · ESTUDIO</Text>
+            <Text bold>{s.project || 'Sin video en curso'}</Text>
+            <Text color={s.paused ? '#e3b341' : err ? TONE.error : mood === 'done' ? TONE.done : ACCENT} wrap="wrap">{say}</Text>
+          </Box>
+          <Box flexDirection="column" alignItems="flex-end">
+            <Text dimColor>SUSCRIPTORES</Text>
+            <Text bold color="#ff4f7b">{big(CANAL.subs)}</Text>
+            <Text dimColor>{`${big(CANAL.vistas)} vistas`}</Text>
+          </Box>
+        </Box>
+        {all.length ? <Progress label="Avance del video" value={Math.round(s.overallPct * 10) / 10} max={100} color={ACCENT} valueText={`${s.overallPct.toFixed(1)} %`} /> : null}
+        {all.length ? <Text bold>{mood === 'done' ? '✓ Video listo' : s.paused ? '⏸ En pausa' : `Listo aprox. a las ${s.finishAt}  ·  faltan ${dur(s.leftSec)}`}</Text> : null}
       </Box>
     )
 
-    // ficha del agente seleccionado
+    // ---------------- pestañas
+    const TABS: { id: string; label: string }[] = [
+      { id: 'produccion', label: '🎬 Producción' },
+      { id: 'investigar', label: '🔎 Investigar' },
+      { id: 'canal', label: '📈 Canal' },
+      { id: 'oficina', label: '🏢 Oficina' },
+    ]
+    const tabs = (
+      <Box flexDirection="row" gap={1}>
+        {TABS.map(x => (
+          <Button key={`tab-${x.id}`} label={x.label} variant={cur_tab === x.id ? 'primary' : 'secondary'} onPress={() => update($, tab, () => x.id)} />
+        ))}
+      </Box>
+    )
+
+    // ---------------- PRODUCCIÓN
+    const produccion = [
+      section('CONTROLES', s.paused ? '#e3b341' : s.night ? '#58a6ff' : '#8b949e',
+        s.paused ? 'Todo en pausa: render, montaje, voces y música quedan congelados. Al reanudar sigue donde iba.'
+          : s.night ? 'Modo noche activo: pantalla apagada y equipo despierto. Mueve el mouse para volver.'
+            : 'Pausa todo el estudio o deja el equipo trabajando de noche con la pantalla apagada.',
+        <Box key="ctl" flexDirection="row" gap={1}>
+          {s.paused
+            ? <Button key="resume" variant="primary" label={s.busyAction === 'resume' ? 'Reanudando…' : '▶  Reanudar todo'} onPress={() => control($, 'resume')} />
+            : <Button key="pause" label={s.busyAction === 'pause' ? 'Pausando…' : '⏸  Pausar todo'} onPress={() => control($, 'pause')} />}
+          {s.night
+            ? <Button key="night-off" label={s.busyAction === 'night-off' ? 'Saliendo…' : '☀  Salir del modo noche'} onPress={() => control($, 'night-off')} />
+            : <Button key="night-on" label={s.busyAction === 'night-on' ? 'Activando…' : '🌙  Trabajo nocturno'} onPress={() => control($, 'night-on')} />}
+        </Box>,
+      ),
+      section('MEJORAR EL VIDEO ACTUAL', '#a371f7', s.project ? `Para «${s.project}»` : 'Para el video en curso', ...grid(MEJORA.filter(a => a.id !== 'siguiente'), '#a371f7')),
+      section('HACERLO CRECER', '#e3b341', 'Lo que más mueve las vistas: título, primeros 3 segundos y la versión en inglés.', ...grid(CRECER, '#e3b341')),
+      section('PUBLICAR', '#ff4f7b', null,
+        <Box key="pub" flexDirection="row" gap={1}>
+          {PUBLICA.map(a => <Button key={`ask-${a.id}`} label={isSent(a.id) ? 'Enviado a Claude ✓' : a.label} onPress={() => askClaude($, a.id, s.slug, s.project)} />)}
+          <Button key="download" label={dlState?.busy ? 'Copiando…' : '⬇  Descargar video'} onPress={() => downloadVideo($, s.slug)} />
+        </Box>,
+        dlState && Date.now() - dlState.at < 120000 ? <Text key="dl" wrap="wrap" color={dlState.text.startsWith('✓') ? '#3fb950' : undefined}>{dlState.text}</Text> : null,
+        (() => { const y = bestSlot('youtube', s.slug); return <Text key="yt" wrap="wrap">{y.booked ? `▶ YouTube: este video ya está programado para ${y.text}.` : `▶ YouTube: se programará ${y.text}.`}</Text> })(),
+        ttTip && Date.now() - ttTip.at < 6 * 3600e3
+          ? <Box key="tt" flexDirection="column" padding={1} borderStyle="round" borderColor="#25f4ee">
+            <Text bold color="#25f4ee">♪ TikTok · mejor hora para publicar</Text>
+            <Text bold>{`Publícalo ${ttTip.text}`}</Text>
+            <Text dimColor wrap="wrap">En tu navegador normal: tiktok.com/tiktokstudio/upload → sube el video de Descargas\JCMR Tales → pega el texto → activa «Contenido generado por IA» → Programar → esa hora.</Text>
+          </Box>
+          : (() => { const k = bestSlot('tiktok', s.slug); return <Text key="tk" dimColor wrap="wrap">{k.booked ? `♪ TikTok: anotado para ${k.text}.` : `♪ TikTok: mejor hora libre ${k.text}.`}</Text> })(),
+      ),
+      section('SIGUIENTE VIDEO', '#58a6ff', 'Arranca un video nuevo de principio a fin con la fórmula que más funciona.', ...grid(MEJORA.filter(a => a.id === 'siguiente'), '#58a6ff')),
+      sentNote,
+    ]
+
+    // ---------------- INVESTIGAR
+    const investigar = [
+      section('INVESTIGAR PARA SER MÁS VIRAL', '#39c5cf', 'Cada botón le pide a Claude una investigación con datos reales de YouTube. Lo que encuentre se guarda en isla/guias y en el repositorio.', ...grid(INVESTIGA, '#39c5cf')),
+      sentNote,
+      section('ÚLTIMAS GUÍAS GUARDADAS', '#8b949e', null,
+        GUIAS.length
+          ? <Code key="guias" source={GUIAS.map(g => `${new Date(g.at).toLocaleDateString('es-CO', { day: '2-digit', month: 'short' })}  ${g.name}`).join('\n')} language="text" />
+          : <Text key="noguias" dimColor>Todavía no hay guías.</Text>,
+      ),
+    ]
+
+    // ---------------- CANAL
+    const lista = CANAL.lista ?? []
+    const pub = lista.filter(v => v.publico)
+    const top = [...pub].sort((a, b) => b.vistas - a.vistas).slice(0, 5)
+    const recientes = pub.slice(0, 6)
+    const prog = lista.filter(v => !v.publico && v.sale && Date.parse(v.sale) > Date.now()).sort((a, b) => Date.parse(a.sale!) - Date.parse(b.sale!))
+    const dSubs = CANAL.antes && CANAL.subs !== undefined ? CANAL.subs - CANAL.antes.subs : undefined
+    const mediana = (() => { const v = pub.slice(0, 10).map(x => x.vistas).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)]! : 0 })()
+    const canal = [
+      <Box key="k1" flexDirection="row" gap={1}>
+        {kpi('SUSCRIPTORES', big(CANAL.subs), dSubs !== undefined ? `${dSubs >= 0 ? '+' : ''}${dSubs} desde ${ago(CANAL.antes!.at)}` : undefined, '#ff4f7b')}
+        {kpi('VISTAS TOTALES', big(CANAL.vistas), `${pub.length} videos publicados`)}
+      </Box>,
+      <Box key="k2" flexDirection="row" gap={1}>
+        {kpi('TÍPICO (ÚLTIMOS 10)', big(mediana), 'vistas del video del medio')}
+        {kpi('PROGRAMADOS', String(prog.length), prog[0]?.sale ? `el próximo sale ${whenText(Date.parse(prog[0].sale))}` : 'ninguno')}
+      </Box>,
+      section('🏆 LOS MÁS VISTOS', '#e3b341', null,
+        ...top.map(v => <Progress key={`top-${v.id}`} label={short(v.titulo)} value={v.vistas} max={Math.max(1, top[0]!.vistas)} color="#e3b341" valueText={big(v.vistas)} />),
+      ),
+      section('🕒 ÚLTIMOS PUBLICADOS', '#58a6ff', 'Vistas por hora desde la lectura anterior: dice cuál está despegando.',
+        ...recientes.map(v => (
+          <Box key={`rec-${v.id}`} flexDirection="row" gap={1} justifyContent="space-between">
+            <Text wrap="truncate">{short(v.titulo, 40)}</Text>
+            <Text bold color={v.porHora && v.porHora >= 500 ? '#3fb950' : undefined}>{`${big(v.vistas)}${v.porHora !== undefined ? `  ·  ${v.porHora >= 0 ? '+' : ''}${big(v.porHora)}/h` : ''}`}</Text>
+          </Box>
+        )),
+      ),
+      section('📅 PROGRAMADOS EN YOUTUBE', '#ff4f7b', null,
+        ...(prog.length ? prog.map(v => <Text key={`pr-${v.id}`} wrap="wrap">{`${whenText(Date.parse(v.sale!))} · ${short(v.titulo, 50)}`}</Text>) : [<Text key="nopr" dimColor>Nada programado.</Text>]),
+      ),
+      <Box key="cbtn" flexDirection="row" gap={1} alignItems="center">
+        <Button key="canal-refresh" label={canalBusy ? 'Leyendo YouTube…' : '🔄  Actualizar ahora'} onPress={() => refreshCanal($)} />
+        <Button key="ask-analizar2" label={isSent('analizar') ? 'Enviado a Claude ✓' : '📈  Analizar mis videos'} onPress={() => askClaude($, 'analizar', s.slug, s.project)} />
+      </Box>,
+      <Text key="cmsg" dimColor wrap="wrap">{canalMsg || `Cifras de YouTube ${ago(CANAL.at)} · se actualizan solas cada 10 min.`}</Text>,
+    ]
+
+    // ---------------- OFICINA
     const detail = (() => {
       if (focus === 'director') {
         return (
@@ -398,7 +632,7 @@ export const register: Register = on => {
           ) : null}
           <Box flexDirection="column">
             <Text dimColor bold>{st.status === 'done' ? 'LO QUE HIZO' : st.status === 'pending' ? 'LO QUE VA A HACER' : 'TRABAJO HECHO HASTA AHORA'}</Text>
-            {st.work.length ? st.work.map(w => <Text wrap="wrap">{`• ${w}`}</Text>) : <Text dimColor>{`• ${dk.task}`}</Text>}
+            {st.work.length ? st.work.map((w, i) => <Text key={`w-${i}`} wrap="wrap">{`• ${w}`}</Text>) : <Text dimColor>{`• ${dk.task}`}</Text>}
           </Box>
           {st.files.length ? (
             <Box flexDirection="column"><Text dimColor bold>ARCHIVOS</Text><Code source={st.files.join('\n')} language="text" /></Box>
@@ -409,120 +643,43 @@ export const register: Register = on => {
         </Box>
       )
     })()
-
     const rows: (typeof DESKS)[] = []
     for (let i = 0; i < DESKS.length; i += 2) rows.push(DESKS.slice(i, i + 2))
+    const oficina = [
+      <Box key="o1" flexDirection="row" gap={1}>
+        {kpi('TRANSCURRIDO', dur(s.elapsedSec))}
+        {kpi('FOTOGRAMAS HD', frames?.max ? `${nf(frames.value ?? 0)} / ${nf(frames.max)}` : '—', frames?.current ? `renderizando el ${nf(frames.current)}` : undefined)}
+      </Box>,
+      <Box key="o2" flexDirection="row" gap={1}>
+        {kpi('VELOCIDAD', frames?.rate ? `${frames.rate} / min` : '—', frames?.rate ? `${(60 / frames.rate).toFixed(1)} s por fotograma` : 'se mide en vivo')}
+        {kpi('ETAPA', cur ? `${all.indexOf(cur) + 1} de ${all.length}` : `${done} de ${all.length}`, cur?.name)}
+      </Box>,
+      <Text key="o3" dimColor bold>OFICINA · pulsa un agente para ver su ficha</Text>,
+      Svg ? <Svg key="o4" source={directorSvg(all, !!cur && !s.paused, focus === 'director', say)} alt={say} isInteractive /> : null,
+      <Button key="pick-director" label={`${focus === 'director' ? '◉' : '○'}  Director · Claude Code`} onPress={() => update($, sel, () => 'director')} />,
+      ...rows.map((row, ri) => (
+        <Box key={`desk-row-${ri}`} flexDirection="row" gap={1}>
+          {row.map((d, i) => {
+            const st = all.find(x => x.id === d.id)
+            return (
+              <Box key={`desk-${d.id}`} flexDirection="column" gap={1} flexGrow={1}>
+                {Svg ? <Svg source={deskSvg(d, st, focus === d.id, i + d.id.length)} alt={`${d.role}: ${st ? STATUS_TXT[st.status] : ''}`} isInteractive /> : null}
+                <Button key={`pick-${d.id}`} label={`${focus === d.id ? '◉' : '○'}  ${d.role}`} onPress={() => update($, sel, () => d.id)} />
+              </Box>
+            )
+          })}
+        </Box>
+      )),
+      <Text key="o5" dimColor bold>FICHA DEL AGENTE</Text>,
+      detail,
+    ]
 
+    const body = cur_tab === 'investigar' ? investigar : cur_tab === 'canal' ? canal : cur_tab === 'oficina' ? oficina : produccion
     return (
       <Box flexDirection="column" padding={1} gap={1}>
-        {/* encabezado */}
-        <Box flexDirection="column" padding={1} gap={1} borderStyle="round" borderColor={s.paused ? '#e3b341' : ACCENT}>
-          <Box flexDirection="row" gap={1} alignItems="center">
-            {Svg ? <Svg source={clawd(mood)} alt={say} width={96} height={60} isInteractive /> : null}
-            <Box flexDirection="column" flexGrow={1}>
-              <Text dimColor>PROYECTO</Text>
-              <Text bold>{s.project || 'Estudio Isla Guacamaya'}</Text>
-              <Text color={s.paused ? '#e3b341' : err ? TONE.error : mood === 'done' ? TONE.done : ACCENT}>{say}</Text>
-            </Box>
-          </Box>
-          <Progress label="Avance total del video" value={Math.round(s.overallPct * 10) / 10} max={100} color={ACCENT} valueText={`${s.overallPct.toFixed(1)} %`} />
-          <Text bold>{mood === 'done' ? '✓ Video listo' : `Listo aprox. a las ${s.finishAt}  ·  faltan ${dur(s.leftSec)}`}</Text>
-        </Box>
-
-        {/* controles */}
-        <Box flexDirection="column" gap={1} padding={1} borderStyle="round" borderColor={s.paused ? '#e3b341' : s.night ? '#58a6ff' : '#30363d'}>
-          <Text dimColor bold>CONTROLES</Text>
-          <Box flexDirection="row" gap={1}>
-            {s.paused ? (
-              <Button key="resume" label={s.busyAction === 'resume' ? 'Reanudando…' : '▶  Reanudar todo'} onPress={() => control($, 'resume')} />
-            ) : (
-              <Button key="pause" label={s.busyAction === 'pause' ? 'Pausando…' : '⏸  Pausar todo'} onPress={() => control($, 'pause')} />
-            )}
-            {s.night ? (
-              <Button key="night-off" label={s.busyAction === 'night-off' ? 'Saliendo…' : '☀  Salir del modo noche'} onPress={() => control($, 'night-off')} />
-            ) : (
-              <Button key="night-on" label={s.busyAction === 'night-on' ? 'Activando…' : '🌙  Trabajo nocturno'} onPress={() => control($, 'night-on')} />
-            )}
-          </Box>
-          <Text dimColor wrap="wrap">
-            {s.paused ? '⏸ Todo el estudio en pausa (render, montaje, voces y música quedan congelados). Al reanudar sigue exactamente donde iba.'
-              : s.night ? '🌙 Modo noche activo: pantalla apagada y equipo despierto, aunque el video termine. Mueve el mouse o toca una tecla y todo vuelve a la normalidad.'
-                : 'Trabajo nocturno: apaga la pantalla y deja el equipo trabajando. Sigue así hasta que muevas el mouse o toques una tecla.'}
-          </Text>
-        </Box>
-
-        {/* mejoras y proyectos */}
-        <Box flexDirection="column" gap={1} padding={1} borderStyle="round" borderColor="#a371f7">
-          <Text dimColor bold>MEJORAR Y PRODUCIR</Text>
-          <Box flexDirection="row" gap={1}>
-            {MEJORA.slice(0, 3).map(a => <Button key={`ask-${a.id}`} label={asked?.id === a.id && Date.now() - asked.at < 15000 ? 'Enviado a Claude ✓' : a.label} onPress={() => askClaude($, a.id, s.slug, s.project)} />)}
-          </Box>
-          <Box flexDirection="row" gap={1}>
-            {MEJORA.slice(3).map(a => <Button key={`ask-${a.id}`} label={asked?.id === a.id && Date.now() - asked.at < 15000 ? 'Enviado a Claude ✓' : a.label} onPress={() => askClaude($, a.id, s.slug, s.project)} />)}
-          </Box>
-          <Text dimColor wrap="wrap">{asked && Date.now() - asked.at < 15000 && MEJORA.some(a => a.id === asked!.id)
-            ? `Listo: le pedí a Claude «${ASKS.find(a => a.id === asked!.id)!.label.replace(/^\S+\s+/, '')}». Lo verás en el chat y avanzará aquí.`
-            : MEJORA.map(a => `${a.label.split(' ')[0]} ${a.hint}`).join('\n')}</Text>
-        </Box>
-
-        {/* publicar */}
-        <Box flexDirection="column" gap={1} padding={1} borderStyle="round" borderColor="#ff4f7b">
-          <Text dimColor bold>PUBLICAR</Text>
-          <Box flexDirection="row" gap={1}>
-            {PUBLICA.map(a => <Button key={`ask-${a.id}`} label={asked?.id === a.id && Date.now() - asked.at < 15000 ? 'Enviado a Claude ✓' : a.label} onPress={() => askClaude($, a.id, s.slug, s.project)} />)}
-            <Button key="download" label={dlState?.busy ? 'Copiando…' : '⬇  Descargar video'} onPress={() => downloadVideo($, s.slug)} />
-          </Box>
-          {dlState && Date.now() - dlState.at < 120000 ? <Text wrap="wrap" color={dlState.text.startsWith('✓') ? '#3fb950' : undefined}>{dlState.text}</Text> : null}
-          {(() => { const y = bestSlot('youtube', s.slug); return <Text wrap="wrap">{y.booked ? `▶ YouTube: este video ya está programado para ${y.text}.` : `▶ YouTube: se programará ${y.text} (la mejor hora libre, sin cruzarse con otros videos).`}</Text> })()}
-          {ttTip && Date.now() - ttTip.at < 6 * 3600e3 ? (
-            <Box flexDirection="column" padding={1} borderStyle="round" borderColor="#25f4ee">
-              <Text bold color="#25f4ee">♪ TikTok · mejor hora para publicar</Text>
-              <Text bold>{`Publícalo ${ttTip.text}`}</Text>
-              <Text dimColor wrap="wrap">En tu navegador normal: tiktok.com/tiktokstudio/upload → sube el video de Descargas\JCMR Tales → pega el texto → activa «Contenido generado por IA» → Programar → esa hora.</Text>
-            </Box>
-          ) : (
-            (() => { const k = bestSlot('tiktok', s.slug); return <Text dimColor wrap="wrap">{k.booked ? `♪ TikTok: este video está anotado para ${k.text}.` : `♪ TikTok: la mejor hora libre para programarlo es ${k.text}.`}</Text> })()
-          )}
-          <Box flexDirection="column">
-            <Text dimColor bold>CALENDARIO (hora de Bogotá)</Text>
-            {upcoming('youtube').length + upcoming('tiktok').length === 0 ? <Text dimColor>Nada programado todavía.</Text> : null}
-            {upcoming('youtube').map(e => <Text key={`cy-${e.slug}`} wrap="wrap">{`▶ ${whenText(Date.parse(e.at))} · ${e.titulo ?? e.slug}`}</Text>)}
-            {upcoming('tiktok').map(e => <Text key={`ct-${e.slug}`} wrap="wrap" color="#25f4ee">{`♪ ${whenText(Date.parse(e.at))} · ${e.titulo ?? e.slug}`}</Text>)}
-          </Box>
-        </Box>
-
-        {/* indicadores en tiempo real */}
-        <Box flexDirection="row" gap={1}>
-          {kpi('TRANSCURRIDO', dur(s.elapsedSec))}
-          {kpi('FOTOGRAMAS HD', frames?.max ? `${nf(frames.value ?? 0)} / ${nf(frames.max)}` : '—', frames?.current ? `renderizando el ${nf(frames.current)}` : undefined)}
-        </Box>
-        <Box flexDirection="row" gap={1}>
-          {kpi('VELOCIDAD', frames?.rate ? `${frames.rate} / min` : '—', frames?.rate ? `${(60 / frames.rate).toFixed(1)} s por fotograma` : 'se mide en vivo')}
-          {kpi('ETAPA', cur ? `${all.indexOf(cur) + 1} de ${all.length}` : `${done} de ${all.length}`, cur?.name)}
-        </Box>
-
-        {/* oficina */}
-        <Text dimColor bold>OFICINA · pulsa un agente para ver su ficha</Text>
-        {Svg ? <Svg source={directorSvg(all, !!cur && !s.paused, focus === 'director', say)} alt={say} isInteractive /> : null}
-        <Button key="pick-director" label={`${focus === 'director' ? '◉' : '○'}  Director · Claude Code`} onPress={() => update($, sel, () => 'director')} />
-        {rows.map(row => (
-          <Box flexDirection="row" gap={1}>
-            {row.map((d, i) => {
-              const st = all.find(x => x.id === d.id)
-              return (
-                <Box flexDirection="column" gap={1} flexGrow={1}>
-                  {Svg ? <Svg source={deskSvg(d, st, focus === d.id, i + d.id.length)} alt={`${d.role}: ${st ? STATUS_TXT[st.status] : ''}`} isInteractive /> : null}
-                  <Button key={`pick-${d.id}`} label={`${focus === d.id ? '◉' : '○'}  ${d.role}`} onPress={() => update($, sel, () => d.id)} />
-                </Box>
-              )
-            })}
-          </Box>
-        ))}
-
-        {/* ficha del agente */}
-        <Text dimColor bold>FICHA DEL AGENTE</Text>
-        {detail}
-
+        {header}
+        {tabs}
+        {body}
         <Text dimColor>{`${s.slug ? s.slug + '  ·  ' : ''}actualizado ${s.updated}`}</Text>
       </Box>
     )
