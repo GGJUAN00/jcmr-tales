@@ -195,7 +195,7 @@ async function upload(projArg) {
   await whoami();
   for (const t of [meta.title, meta.en?.title]) if (t && [...t].length > 100 || t && t.length > 100) throw new Error(`El título tiene ${t.length} caracteres y YouTube admite 100: ${t}`);
   const body = {
-    snippet: { title: meta.title, description: meta.description, tags: meta.tags ?? [], categoryId: String(meta.categoryId ?? 1), defaultLanguage: "es", defaultAudioLanguage: "es" },
+    snippet: { title: meta.title, description: meta.description, tags: meta.tags ?? [], categoryId: String(meta.categoryId ?? 1), defaultLanguage: meta.lang ?? "es", defaultAudioLanguage: meta.lang ?? "es" },
     status: { privacyStatus: "private", publishAt: when.toISOString(), selfDeclaredMadeForKids: !!meta.madeForKids, containsSyntheticMedia: !!meta.syntheticMedia, embeddable: true },
     ...(meta.en ? { localizations: { es: { title: meta.title, description: meta.description }, en: { title: meta.en.title, description: meta.en.description } } } : {}),
   };
