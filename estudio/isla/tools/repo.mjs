@@ -35,7 +35,7 @@ function armar(){
   arbol("isla/personajes","personajes",p=>/\.(py|png|jpg)$/.test(p)&&!/comparacion/.test(p));
   arbol("marca","marca",p=>/final.*\.png$|\.(mjs|html)$/.test(p));
   const mod=fs.globSync?.(`${process.env.USERPROFILE.replace(/\\/g,"/")}/.claude/dev-mods/*/estudio-isla`)?.[0];
-  if(mod)for(const f of[".claude-plugin/plugin.json","hooks/hooks.json","hooks/office.ts","hooks/register.tsx"])if(fs.existsSync(`${mod}/${f}`))copia(`${mod}/${f}`,`estudio/panel/${f}`);
+  if(mod)for(const f of[".claude-plugin/plugin.json","hooks/hooks.json","hooks/office.ts","hooks/visual.ts","hooks/register.tsx"])if(fs.existsSync(`${mod}/${f}`))copia(`${mod}/${f}`,`estudio/panel/${f}`);
   for(const s of fs.readdirSync("isla/projects")){if(!publico(s))continue;for(const f of fs.readdirSync(`isla/projects/${s}`))if(/^(story|timeline|shots|voices|publicar|musica_plan|sfx_nuevos)\.json$|^scene\.py$|\.md$|^armar\.mjs$|^storyboard\.jpg$/.test(f))copia(`isla/projects/${s}/${f}`,`proyectos/${s}/${f}`)}
   paginas();
   let peso=0,gr=[];const mira=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.name===".git")continue;const p=path.join(d,e.name);if(e.isDirectory())mira(p);else{const z=fs.statSync(p).size;peso+=z;if(z>2e7)gr.push(p)}}};mira(D);

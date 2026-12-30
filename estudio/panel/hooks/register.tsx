@@ -7,6 +7,7 @@ import type { Register } from 'claude-code'
 
 import type { LogLine, Snapshot, StageView } from '../types'
 import { DESKS, DIRECTOR, deskSvg, directorSvg } from './office'
+import { bannerSvg, barsSvg, stepperSvg, weekSvg } from './visual'
 
 const STUDIO =
   './'
@@ -185,6 +186,8 @@ async function poll($: any): Promise<void> {
 // ---- botones de mejora: cada uno le pide a Claude un trabajo concreto ----
 type Ask = 'sfx' | 'voces' | 'musica' | 'video' | 'youtube' | 'tiktok' | 'siguiente'
   | 'nichos' | 'estilos' | 'memes' | 'analizar' | 'ideas' | 'titulos' | 'competencia' | 'serie' | 'gancho' | 'ingles'
+  | 'lote1' | 'lote2' | 'lote3' | 'en1' | 'en2' | 'en3' | 'gemelo' | 'semana'
+  | 'nichos_en' | 'ganchos' | 'titulos_top' | 'duracion' | 'hora' | 'comentarios'
 const ASKS: { id: Ask; label: string; hint: string }[] = [
   { id: 'sfx', label: '🔊  Mejorar efectos de sonido', hint: 'Revisa cada efecto contra la imagen y la voz: tiempos, volumen, efectos que faltan o sobran.' },
   { id: 'voces', label: '🎙  Mejorar voces', hint: 'Escucha la narración por tramos: pronunciación, ritmo, pausas y emoción; regenera lo que suene mal.' },
@@ -202,11 +205,29 @@ const ASKS: { id: Ask; label: string; hint: string }[] = [
   { id: 'serie', label: '📺  Crear una miniserie', hint: 'Diseña una serie de episodios con nombre, personajes fijos y un final que haga esperar el siguiente.' },
   { id: 'titulos', label: '🏷  Título y descripción', hint: 'Escribe 5 títulos para el video actual, elige el mejor y revisa descripción y #.' },
   { id: 'gancho', label: '⚡  Revisar el gancho', hint: 'Revisa los primeros 3 segundos del video actual: primer fotograma, frase y tarjeta en pantalla.' },
+  { id: 'lote1', label: '🎬  Hacer 1 video', hint: 'Investiga rápido, escribe, produce, revisa y programa un video nuevo en español.' },
+  { id: 'lote2', label: '🎬🎬  Hacer 2 videos', hint: 'Dos videos seguidos con temas distintos, cada uno programado en su mejor hora libre.' },
+  { id: 'lote3', label: '🎬🎬🎬  Hacer 3 videos', hint: 'Tres videos seguidos; ideal para dejar el equipo trabajando de noche.' },
+  { id: 'en1', label: '🇺🇸  1 video en inglés', hint: 'Un video hecho desde cero en inglés: guion, voces, subtítulos y título en inglés.' },
+  { id: 'en2', label: '🇺🇸🇺🇸  2 videos en inglés', hint: 'Dos videos en inglés seguidos, con temas que funcionan en el público de habla inglesa.' },
+  { id: 'en3', label: '🇺🇸🇺🇸🇺🇸  3 videos en inglés', hint: 'Tres videos en inglés seguidos, cada uno programado sin cruzarse con los demás.' },
+  { id: 'gemelo', label: '♻  Otro como el más visto', hint: 'Estudia nuestro video más visto y hace uno nuevo con la misma fórmula y otro tema.' },
+  { id: 'semana', label: '🗓  Planear la semana', hint: 'Arma el calendario de los próximos 7 días: qué video, a qué hora y por qué. No produce nada.' },
+  { id: 'nichos_en', label: '🌍  Nichos en inglés', hint: 'Qué funciona en Shorts en inglés que todavía nadie hace en español.' },
+  { id: 'ganchos', label: '🧲  Ganchos virales', hint: 'Los primeros segundos de los Shorts más vistos de la semana: qué se ve y qué se dice.' },
+  { id: 'titulos_top', label: '🎯  Títulos que funcionan', hint: 'Patrones de los títulos con más vistas en nuestro nicho y en el nuestro.' },
+  { id: 'duracion', label: '⏱  Duración perfecta', hint: 'Cruza duración y retención de nuestros videos y de los que más crecen.' },
+  { id: 'hora', label: '🕒  Mejor hora para publicar', hint: 'A qué hora llega más gente a nuestros videos y ajusta el calendario.' },
+  { id: 'comentarios', label: '💬  Ideas de los comentarios', hint: 'Lee los comentarios de nuestros videos y de la competencia y saca ideas y ganchos.' },
   { id: 'ingles', label: '🌎  Versión en inglés', hint: 'Prepara la pista de voz, el título y la descripción en inglés del video actual.' },
 ]
 const MEJORA = ASKS.filter(a => ['sfx', 'voces', 'musica', 'video', 'siguiente'].includes(a.id))
 const INVESTIGA = ASKS.filter(a => ['nichos', 'estilos', 'memes', 'competencia', 'analizar', 'ideas', 'serie'].includes(a.id))
 const CRECER = ASKS.filter(a => ['titulos', 'gancho', 'ingles'].includes(a.id))
+const FABRICA = ASKS.filter(a => ['lote1', 'lote2', 'lote3'].includes(a.id))
+const FABRICA_EN = ASKS.filter(a => ['en1', 'en2', 'en3'].includes(a.id))
+const EXTRA = ASKS.filter(a => ['gemelo', 'semana'].includes(a.id))
+const VIRAL = ASKS.filter(a => ['ganchos', 'titulos_top', 'duracion', 'hora', 'nichos_en', 'comentarios'].includes(a.id))
 const PUBLICA = ASKS.filter(a => a.id === 'youtube' || a.id === 'tiktok')
 let asked: { id: Ask; at: number } | undefined
 
@@ -223,6 +244,20 @@ function askText(id: Ask, slug: string, project: string): string {
     case 'video': return base + 'Revisa el video plano por plano: personajes cortados o fuera de cuadro, cámara dentro de objetos, subtítulos sobre caras o fuera de la zona segura de Shorts/TikTok, saltos de continuidad, planos demasiado largos o vacíos y cualquier error visual. Corrige la escena, vuelve a renderizar solo los fotogramas afectados (en public/isla/<slug>/frames_fix y luego cópialos encima; antes apunta el contador del panel con `node isla/tools/progreso.mjs count render public/isla/<slug>/frames_fix <total>` y pon la etapa render en running y montaje en pending, para que el panel muestre el avance y el tiempo restante reales), monta el MP4 y verifica el resultado.' + fin
     case 'youtube': return base + 'Sube y programa en YouTube el video final (out/<slug>.mp4) con isla/tools/youtube.mjs, sin esperar mi aprobación: escribe o revisa <proyecto>/publicar.json con un título llamativo (máx. 100 caracteres), una descripción corta y 3 o 4 # en español neutro para atraer más audiencia, y usa publishAt: "auto" para que la herramienta elija la mejor hora LIBRE (`node isla/tools/youtube.mjs hora youtube <slug>`): no puede cruzarse con otro video de isla/calendario.json (al menos 4 h de distancia y máximo 2 por día); puede ser hoy, mañana o el siguiente día bueno. Pon "aprobado": true, sube, verifica con `estado` y dime el título, el enlace y la hora exacta de publicación.' + fin
     case 'tiktok': return base + 'Prepara el video final para TikTok: cópialo a Descargas\\JCMR Tales con isla/tools/descargar.ps1 (sin abrir la carpeta si ya lo hice), escribe el texto (máx. 150 caracteres) con 3 a 5 # en español neutro, calcula con `node isla/tools/youtube.mjs hora tiktok <slug>` la mejor hora LIBRE (no se cruza con los videos anteriores de isla/calendario.json: al menos 4 h de distancia y máximo 2 por día; puede ser el mismo día a otra hora con buena visibilidad o un día siguiente) y anótala con `node isla/tools/youtube.mjs reservar tiktok <slug> auto "<título>"` para que el próximo video no la pise. Dámelo todo en un recuadro con los pasos para programarlo en tiktok.com/tiktokstudio/upload desde mi navegador normal (subir el archivo, pegar el texto, activar «Contenido generado por IA», Programar a esa hora). No uses Higgsfield: su formulario no aparece en esta app.' + fin
+    case 'lote1': case 'lote2': case 'lote3': case 'en1': case 'en2': case 'en3': {
+      const n = +id.slice(-1), en = id.startsWith('en')
+      return `[Panel del estudio] Pulsé «Hacer ${n} video${n > 1 ? 's' : ''}${en ? ' en inglés' : ''}». Haz ${n === 1 ? 'un video nuevo' : `${n} videos nuevos seguidos, uno detrás de otro`} de principio a fin, sin esperar mi aprobación (la producción está aprobada). Antes de cada uno, revisa rápido con datos reales qué está funcionando (isla/guias/formula-vigente.md, la última investigación y las vistas de nuestros videos con isla/tools/canal_panel.mjs) y elige el tema con más vistas y menos competencia; ${n > 1 ? 'cada video con un tema distinto y ' : ''}sin repetir temas ya hechos o quemados.` +
+        (en ? ' Todo en INGLÉS natural de Estados Unidos: guion, voces de ElevenLabs con acento nativo, subtítulos, tarjetas en pantalla, título, descripción y #; elige temas que funcionen en el público de habla inglesa. Publícalo en el canal actual con título y descripción en inglés (no crees un canal nuevo sin preguntarme).' : ' Todo en español neutro.') +
+        ' Sigue isla/guias/manual-del-estudio.md, retencion.md y render-rapido.md: JC de protagonista, gancho en el primer segundo, duración que más retiene según nuestros datos, música de la biblioteca y efectos en capas. Revisa dos fotogramas por plano del video final, prográmalo en YouTube con publishAt "auto" (mejor hora libre, al menos 4 h entre videos y máx. 2 por día), mándame la copia para celular y una notificación al celular al terminar CADA video, guarda todo en el repositorio y pon el panel en el video que estés haciendo.' + fin
+    }
+    case 'gemelo': return base0 + 'Mira cuál es nuestro video con más vistas (isla/tools/canal_panel.mjs y retencion), explica por qué funcionó (tema, gancho, título, duración, ritmo) y haz un video nuevo con la misma fórmula pero otro tema que no esté quemado. Prodúcelo completo, revísalo, prográmalo en la mejor hora libre y avísame al celular.' + fin
+    case 'semana': return base0 + 'Planea los próximos 7 días del canal: qué video sale cada día y a qué hora (respeta isla/calendario.json: 4 h entre videos y máx. 2 por día), con el tema, el gancho y por qué, basado en lo que mejor nos ha funcionado. Incluye lo que ya está programado. No produzcas nada todavía: muéstramelo en una tabla y pregúntame si arranco.' + fin0
+    case 'nichos_en': return base0 + 'Investiga qué formatos y temas de Shorts animados están explotando en inglés en los últimos 14 días y que casi nadie hace en español. Mide vistas, canales pequeños que lo logran y saturación en ambos idiomas, y dime cuáles podemos traer al español y cuáles hacer directo en inglés.' + fin0
+    case 'ganchos': return base0 + 'Estudia los primeros 3 segundos de los 20 Shorts animados más vistos de la última semana (español e inglés): qué se ve en el primer fotograma, qué se dice, qué texto sale en pantalla y qué sonido. Compáralo con los ganchos de nuestros videos y dame una lista de ganchos que podamos usar.' + fin0
+    case 'titulos_top': return base0 + 'Saca los patrones de los títulos con más vistas en nuestro nicho (español e inglés) y en nuestro canal: largo, palabras en mayúscula, emojis, preguntas, números y #. Dame plantillas de título concretas y cuáles evitar.' + fin0
+    case 'duracion': return base0 + 'Cruza la duración con la retención y las vistas de nuestros videos (youtube.mjs retencion) y de los Shorts que más crecen en nuestro nicho. Dime la duración ideal y cuántas palabras por segundo usar.' + fin0
+    case 'hora': return base0 + 'Mira con isla/tools/youtube.mjs audiencia y las vistas por hora de nuestros videos a qué horas y días llega más gente, compáralo con las franjas de isla/tools/youtube.mjs (SLOTS) y propón cambios de horario con datos. No muevas videos ya programados sin preguntarme.' + fin0
+    case 'comentarios': return base0 + 'Lee los comentarios de nuestros videos y de los 10 videos más vistos de la competencia en nuestro nicho, sin guardar nombres de personas. Saca qué pide la gente, qué recuerdos cuenta, qué le dio risa, e ideas de historias y ganchos. No respondas ningún comentario.' + fin0
     case 'nichos': return base0 + 'Investiga a fondo qué nichos de Shorts animados tienen ahora muchas vistas y poca competencia, en español y en inglés. Mide con isla/tools/saturacion.mjs y la API de YouTube (vistas típicas, % de videos que pasan de 100 mil, cuántos canales pequeños lo hacen y cuántos se quedan bajo 2 mil). Compara con nuestro nicho actual de isla/guias/formula-vigente.md y recomienda los 3 mejores con datos. No gastes créditos de vidIQ sin preguntarme.' + fin0
     case 'estilos': return base0 + 'Estudia cómo están hechos los Shorts animados que más crecieron en los últimos 7 a 14 días (español e inglés): duración, palabras por segundo, cambios de plano, tipo de cámara, subtítulos, primer fotograma, música y final. Compáralo con nuestros videos y dime qué cambiar en el estilo y la animación, con ejemplos y enlaces.' + fin0
     case 'memes': return base0 + 'Busca los memes, frases, sonidos y formatos que están subiendo esta semana en Shorts y TikTok (español e inglés) y que sirvan para nuestras historias animadas. No uses personajes, canciones ni marcas con derechos de otros: dime cómo adaptar cada uno de forma original. Ordénalos por qué tan rápido están creciendo y qué tan saturados están.' + fin0
@@ -454,12 +489,12 @@ export const register: Register = on => {
         </Button>
       )
     }
-    const grid = (items: { id: Ask; label: string; hint: string }[], color: string) => {
+    const grid = (items: { id: Ask; label: string; hint: string }[], color: string, cols = 2) => {
       const out: unknown[] = []
-      for (let i = 0; i < items.length; i += 2) {
+      for (let i = 0; i < items.length; i += cols) {
         out.push(
           <Box key={`row-${items[i]!.id}`} flexDirection="row" gap={1}>
-            {items.slice(i, i + 2).map(a => <Box key={`cell-${a.id}`} flexDirection="column" flexGrow={1} flexShrink={1} width="50%">{card(a, color)}</Box>)}
+            {items.slice(i, i + cols).map(a => <Box key={`cell-${a.id}`} flexDirection="column" flexGrow={1} flexShrink={1} width={cols === 3 ? '33%' : '50%'}>{card(a, color)}</Box>)}
           </Box>,
         )
       }
@@ -470,7 +505,14 @@ export const register: Register = on => {
       : null
 
     // ---------------- encabezado (siempre visible)
-    const header = (
+    const tone = s.paused ? '#e3b341' : err ? TONE.error : mood === 'done' ? TONE.done : '#ffb38a'
+    const header = Svg ? (
+      <Box flexDirection="column" gap={1}>
+        <Svg source={bannerSvg({ project: s.project || 'Sin video en curso', status: all.length && mood !== 'done' && !s.paused ? `${say} · listo ~${s.finishAt}` : say, pct: s.overallPct, subs: CANAL.subs, vistas: CANAL.vistas, working: mood === 'work', tone })} alt={`${s.project}: ${say}`} />
+        {all.length ? <Svg source={stepperSvg(all)} alt={all.map(x => `${x.name}: ${STATUS_TXT[x.status]}`).join(', ')} /> : null}
+        {all.length && mood !== 'done' ? <Text dimColor>{s.paused ? '⏸ En pausa' : `⏱ Listo aprox. a las ${s.finishAt}  ·  faltan ${dur(s.leftSec)}  ·  llevamos ${dur(s.elapsedSec)}`}</Text> : null}
+      </Box>
+    ) : (
       <Box flexDirection="column" padding={1} gap={1} borderStyle="round" borderColor={s.paused ? '#e3b341' : ACCENT}>
         <Box flexDirection="row" gap={1} alignItems="center">
           {Svg ? <Svg source={clawd(mood)} alt={say} width={96} height={60} isInteractive /> : null}
@@ -520,6 +562,9 @@ export const register: Register = on => {
             : <Button key="night-on" label={s.busyAction === 'night-on' ? 'Activando…' : '🌙  Trabajo nocturno'} onPress={() => control($, 'night-on')} />}
         </Box>,
       ),
+      section('🏭 FÁBRICA DE VIDEOS', '#d97757', 'Pulsa uno y me encargo de todo: investigo, escribo, produzco, reviso, programo en YouTube y te aviso al celular por cada video.', ...grid(FABRICA, '#d97757', 3)),
+      section('🇺🇸 VIDEOS EN INGLÉS', '#58a6ff', 'Hechos desde cero en inglés (guion, voces, subtítulos y título) para llegar al público de habla inglesa.', ...grid(FABRICA_EN, '#58a6ff', 3)),
+      section('✨ MÁS IDEAS PARA PRODUCIR', '#7ee787', null, ...grid(EXTRA, '#7ee787')),
       section('MEJORAR EL VIDEO ACTUAL', '#a371f7', s.project ? `Para «${s.project}»` : 'Para el video en curso', ...grid(MEJORA.filter(a => a.id !== 'siguiente'), '#a371f7')),
       section('HACERLO CRECER', '#e3b341', 'Lo que más mueve las vistas: título, primeros 3 segundos y la versión en inglés.', ...grid(CRECER, '#e3b341')),
       section('PUBLICAR', '#ff4f7b', null,
@@ -537,13 +582,13 @@ export const register: Register = on => {
           </Box>
           : (() => { const k = bestSlot('tiktok', s.slug); return <Text key="tk" dimColor wrap="wrap">{k.booked ? `♪ TikTok: anotado para ${k.text}.` : `♪ TikTok: mejor hora libre ${k.text}.`}</Text> })(),
       ),
-      section('SIGUIENTE VIDEO', '#58a6ff', 'Arranca un video nuevo de principio a fin con la fórmula que más funciona.', ...grid(MEJORA.filter(a => a.id === 'siguiente'), '#58a6ff')),
       sentNote,
     ]
 
     // ---------------- INVESTIGAR
     const investigar = [
-      section('INVESTIGAR PARA SER MÁS VIRAL', '#39c5cf', 'Cada botón le pide a Claude una investigación con datos reales de YouTube. Lo que encuentre se guarda en isla/guias y en el repositorio.', ...grid(INVESTIGA, '#39c5cf')),
+      section('🧭 NICHOS Y TENDENCIAS', '#39c5cf', 'Qué temas tienen muchas vistas y poca competencia ahora mismo. Todo con datos reales de YouTube; lo que encuentre queda en isla/guias y en el repositorio.', ...grid(INVESTIGA, '#39c5cf')),
+      section('🚀 VIRALIDAD', '#f778ba', 'Lo que decide si un Short despega: gancho, título, duración, hora y lo que pide la gente.', ...grid(VIRAL, '#f778ba')),
       sentNote,
       section('ÚLTIMAS GUÍAS GUARDADAS', '#8b949e', null,
         GUIAS.length
@@ -569,6 +614,12 @@ export const register: Register = on => {
         {kpi('TÍPICO (ÚLTIMOS 10)', big(mediana), 'vistas del video del medio')}
         {kpi('PROGRAMADOS', String(prog.length), prog[0]?.sale ? `el próximo sale ${whenText(Date.parse(prog[0].sale))}` : 'ninguno')}
       </Box>,
+      section('📊 VISTAS DE LOS ÚLTIMOS 12 VIDEOS', '#58a6ff', 'En dorado, el más visto.', Svg ? <Svg key="bars" source={barsSvg(pub)} alt={pub.slice(0, 12).map(v => `${short(v.titulo, 30)}: ${big(v.vistas)}`).join('; ')} /> : null),
+      section('🎯 METAS DEL CANAL', '#3fb950', 'Para ganar dinero con Shorts YouTube pide 1.000 suscriptores y 10 millones de vistas en 90 días (aquí se cuentan las vistas totales).',
+        <Progress key="m1" label="Suscriptores" value={Math.min(1000, CANAL.subs ?? 0)} max={1000} color="#3fb950" valueText={`${big(CANAL.subs ?? 0)} de 1.000`} />,
+        <Progress key="m2" label="Vistas" value={Math.min(10e6, CANAL.vistas ?? 0)} max={10e6} color="#3fb950" valueText={`${big(CANAL.vistas ?? 0)} de 10 M`} />,
+      ),
+      section('🗓 PRÓXIMOS 7 DÍAS', '#ff4f7b', 'Rosado: YouTube · celeste: TikTok.', Svg ? <Svg key="week" source={weekSvg([...prog.map(v => ({ at: Date.parse(v.sale!) })), ...upcoming('tiktok').map(e => ({ at: Date.parse(e.at), tiktok: true }))])} alt={`${prog.length} videos programados`} /> : null),
       section('🏆 LOS MÁS VISTOS', '#e3b341', null,
         ...top.map(v => <Progress key={`top-${v.id}`} label={short(v.titulo)} value={v.vistas} max={Math.max(1, top[0]!.vistas)} color="#e3b341" valueText={big(v.vistas)} />),
       ),
