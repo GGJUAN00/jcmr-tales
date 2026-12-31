@@ -1,0 +1,98 @@
+{
+ "title": "No me voy a enojar",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[horrified, shouting] Oh, no, no, no!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] You broke your mom's vase… and you had ten seconds to LIVE."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] You fixed it with glue, with tape… and with gum!"
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, slow] What happened to my vase?"
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[nervous, too innocent] Nothing. It was always like that."
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[sweet, dangerously calm] Tell me the truth… I won't get mad."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[dramatic, whispering] The most DANGEROUS trap in the world."
+  },
+  {
+   "id": "j3",
+   "speaker": "nino",
+   "text": "[tiny, guilty] It was me."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[intrigued] But your mom didn't yell. She looked at the vase… and held back a laugh."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you bring her a new one."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[sincere, embarrassed] Mom… sorry about your vase."
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[whispering, laughing softly] Oh, honey… it was already broken. I broke it, at your age."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused, warm] With a ball. And she fixed it… with gum."
+  },
+  {
+   "id": "a1",
+   "speaker": "abuela",
+   "text": "[suspicious, slow] What happened to MY vase?"
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[nervous, too innocent] Nothing, Mom!"
+  },
+  {
+   "id": "j5",
+   "speaker": "jc",
+   "text": "[nervous, too innocent] It was always like that."
+  },
+  {
+   "id": "a2",
+   "speaker": "abuela",
+   "text": "[sweet, dangerously calm] Tell me the truth… I won't get mad."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

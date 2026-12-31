@@ -1,0 +1,539 @@
+{
+ "title": "No me voy a enojar",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[horrified, shouting] ¡Ay, no, no, no!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Rompías el jarrón de tu mamá… y te quedaban diez segundos de VIDA.",
+   "at": 1.83
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] Lo pegabas con goma, con cinta… ¡y con chicle!",
+   "at": 4.62
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, slow] ¿Qué le pasó a mi jarrón?",
+   "at": 7.39
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[nervous, too innocent] Nada. Siempre fue así.",
+   "at": 9.09
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[sweet, dangerously calm] Dime la verdad… no me voy a enojar.",
+   "at": 11.04
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[dramatic, whispering] La trampa más PELIGROSA del mundo.",
+   "at": 13.13
+  },
+  {
+   "id": "j3",
+   "speaker": "nino",
+   "text": "[tiny, guilty] Fui yo.",
+   "at": 15.72
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[intrigued] Pero tu mamá no gritó. Miró el jarrón… y se aguantó la risa.",
+   "at": 16.88
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, le llevas uno nuevo.",
+   "at": 20.17
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[sincere, embarrassed] Mamá… perdón por tu jarrón.",
+   "at": 22.64
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[whispering, laughing softly] Ay, hijo… ese ya estaba roto. Lo rompí yo, a tu edad.",
+   "at": 24.58
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused, warm] Con una pelota. Y lo pegó… con chicle.",
+   "at": 28.35
+  },
+  {
+   "id": "a1",
+   "speaker": "abuela",
+   "text": "[suspicious, slow] ¿Qué le pasó a MI jarrón?",
+   "at": 31.45
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[nervous, too innocent] ¡Nada, mamá!",
+   "at": 33.37
+  },
+  {
+   "id": "j5",
+   "speaker": "jc",
+   "text": "[nervous, too innocent] Siempre fue así.",
+   "at": 34.95
+  },
+  {
+   "id": "a2",
+   "speaker": "abuela",
+   "text": "[sweet, dangerously calm] Díganme la verdad… no me voy a enojar.",
+   "at": 36.25
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 4.52,
+   "text": "CUANDO ROMPÍAS EL JARRÓN DE MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 19.97,
+   "to": 22.52,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 38.5,
+   "to": 39.55,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "bonk_metal",
+   "at": 0,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 0.1,
+   "gain": -11
+  },
+  {
+   "name": "banco_revienta",
+   "at": 0.45,
+   "gain": -6,
+   "dur": 1
+  },
+  {
+   "name": "susto_golpe",
+   "at": 0.45,
+   "gain": -13
+  },
+  {
+   "name": "latido",
+   "at": 1.87,
+   "gain": -11,
+   "dur": 0.9
+  },
+  {
+   "name": "clock_tick",
+   "at": 3.17,
+   "gain": -7
+  },
+  {
+   "name": "clock_tick",
+   "at": 3.57,
+   "gain": -7
+  },
+  {
+   "name": "clock_tick",
+   "at": 3.97,
+   "gain": -7
+  },
+  {
+   "name": "riser_fear",
+   "at": 3.07,
+   "gain": -15,
+   "dur": 1
+  },
+  {
+   "name": "rebobinar",
+   "at": 4.57,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "pop",
+   "at": 4.97,
+   "gain": -10
+  },
+  {
+   "name": "cremallera",
+   "at": 5.76,
+   "gain": -12,
+   "dur": 0.5
+  },
+  {
+   "name": "pop_b",
+   "at": 6.06,
+   "gain": -10
+  },
+  {
+   "name": "inflar_cara",
+   "at": 6.56,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "frasco_pop",
+   "at": 7.11,
+   "gain": -9
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 7.14,
+   "gain": -9
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 7.19,
+   "gain": -13
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 9.07,
+   "gain": -11
+  },
+  {
+   "name": "coin_cling",
+   "at": 10.07,
+   "gain": -10
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 10.94,
+   "gain": -13
+  },
+  {
+   "name": "riser_fear",
+   "at": 12.02,
+   "gain": -14,
+   "dur": 1
+  },
+  {
+   "name": "susto_golpe",
+   "at": 13.01,
+   "gain": -9
+  },
+  {
+   "name": "metal_suelta",
+   "at": 13.26,
+   "gain": -11
+  },
+  {
+   "name": "latido",
+   "at": 13.81,
+   "gain": -11,
+   "dur": 0.8
+  },
+  {
+   "name": "drip",
+   "at": 15.62,
+   "gain": -9
+  },
+  {
+   "name": "desinflar",
+   "at": 16.78,
+   "gain": -16,
+   "dur": 0.7
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 18.33,
+   "gain": -11
+  },
+  {
+   "name": "nariz_ding",
+   "at": 18.88,
+   "gain": -12
+  },
+  {
+   "name": "clock_tick",
+   "at": 20.07,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 20.57,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 21.07,
+   "gain": -9
+  },
+  {
+   "name": "pop_soft",
+   "at": 22.72,
+   "gain": -12
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 26.94,
+   "gain": -9
+  },
+  {
+   "name": "susto_golpe",
+   "at": 26.97,
+   "gain": -13
+  },
+  {
+   "name": "bonk_metal",
+   "at": 28.3,
+   "gain": -12
+  },
+  {
+   "name": "banco_revienta",
+   "at": 28.65,
+   "gain": -9,
+   "dur": 0.8
+  },
+  {
+   "name": "inflar_cara",
+   "at": 29.87,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "frasco_pop",
+   "at": 30.47,
+   "gain": -9
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 31.15,
+   "gain": -10,
+   "dur": 0.7
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 31.3,
+   "gain": -9
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 33.35,
+   "gain": -11
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 35,
+   "gain": -11
+  },
+  {
+   "name": "coin_cling",
+   "at": 35.65,
+   "gain": -11
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 36.15,
+   "gain": -13
+  },
+  {
+   "name": "riser_burst",
+   "at": 37.36,
+   "gain": -13,
+   "dur": 1.1
+  },
+  {
+   "name": "metal_suelta",
+   "at": 38.55,
+   "gain": -9
+  },
+  {
+   "name": "latido",
+   "at": 38.7,
+   "gain": -9,
+   "dur": 0.6
+  },
+  {
+   "name": "clang_fuerte",
+   "at": 39.37,
+   "gain": -8
+  }
+ ],
+ "duration": 39.55,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 39.55,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "VIDA.",
+  "chicle!",
+  "jarrón?",
+  "enojar.",
+  "PELIGROSA",
+  "yo.",
+  "risa.",
+  "años",
+  "roto.",
+  "YO,",
+  "chicle.",
+  "MI"
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Diez segundos",
+    "emocion": "tension",
+    "from": 0,
+    "to": 4.52
+   },
+   {
+    "name": "Goma y chicle",
+    "emocion": "persecucion",
+    "from": 4.52,
+    "to": 7.14
+   },
+   {
+    "name": "Siempre fue así",
+    "emocion": "comedia",
+    "from": 7.14,
+    "to": 13.01
+   },
+   {
+    "name": "La trampa",
+    "emocion": "miedo",
+    "from": 13.01,
+    "to": 16.68
+   },
+   {
+    "name": "Se aguanta la risa",
+    "emocion": "comedia",
+    "from": 16.68,
+    "to": 22.52
+   },
+   {
+    "name": "Perdón mamá",
+    "emocion": "emotivo",
+    "from": 22.52,
+    "to": 31.2
+   },
+   {
+    "name": "La abuela",
+    "emocion": "comedia",
+    "from": 31.2,
+    "to": 39.55
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Diez segundos",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 4.52,
+    "src": 79.2
+   },
+   {
+    "seccion": "Goma y chicle",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 4.52,
+    "dur": 2.62,
+    "src": 65.2
+   },
+   {
+    "seccion": "Siempre fue así",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 7.14,
+    "dur": 5.87,
+    "src": 57.8
+   },
+   {
+    "seccion": "La trampa",
+    "emocion": "miedo",
+    "tramo": "reglas-abuela#4",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 13.01,
+    "dur": 3.67,
+    "src": 25.4
+   },
+   {
+    "seccion": "Se aguanta la risa",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 16.68,
+    "dur": 5.84,
+    "src": 44.46
+   },
+   {
+    "seccion": "Perdón mamá",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 22.52,
+    "dur": 8.68,
+    "src": 100.9
+   },
+   {
+    "seccion": "La abuela",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 31.2,
+    "dur": 8.35,
+    "src": 6
+   }
+  ]
+ }
+}

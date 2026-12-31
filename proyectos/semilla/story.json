@@ -1,0 +1,396 @@
+{
+ "title": "La semilla",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "hermano",
+   "text": "[horrified gasp, loud] ¡¿Te tragaste la SEMILLA?!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Tu hermano mayor te juró… que te iba a crecer un ÁRBOL en la panza.",
+   "at": 1.97
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[deadpan] Y tú le creíste.",
+   "at": 4.87
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] Dejaste de tomar agua… para no regarlo.",
+   "at": 6.18
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, funny] Huías del sol… para que no creciera.",
+   "at": 8.17
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[dramatic, fast] Ya te veías con ramas en las orejas… ¡y un pájaro viviendo GRATIS!",
+   "at": 10.15
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[solemn, tearful] Mamá… reparte mis sandías.",
+   "at": 13.54
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused] Veinte años después, por fin se lo reclamas.",
+   "at": 15.82
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[outraged, funny] ¡Tres días sin agua… por tu mentira!",
+   "at": 18.46
+  },
+  {
+   "id": "h2",
+   "speaker": "hermano",
+   "text": "[slow, shocked, scared] ¿Cómo que… mentira?",
+   "at": 20.93
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] Él llevaba veinte años… sin probar la sandía.",
+   "at": 22.75
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[confused] ¿Y a ti quién te lo dijo?",
+   "at": 25.74
+  },
+  {
+   "id": "h3",
+   "speaker": "hermano",
+   "text": "[small voice, embarrassed] El abuelo.",
+   "at": 27.42
+  },
+  {
+   "id": "a1",
+   "speaker": "abuelo",
+   "text": "[calm, warm, deadpan] ¿Cuál mentira?",
+   "at": 29
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 4.75,
+   "text": "SI TE TRAGAS UNA SEMILLA… 🍉",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 15.64,
+   "to": 18.4,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 29.89,
+   "to": 30.97,
+   "text": "MÁNDASELO A TU HERMANO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "mordisco",
+   "at": 0,
+   "gain": -10
+  },
+  {
+   "name": "susto_golpe",
+   "at": 0.12,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 1.96,
+   "gain": -12
+  },
+  {
+   "name": "riser",
+   "at": 3.12,
+   "gain": -16,
+   "dur": 0.8
+  },
+  {
+   "name": "crujido_pan",
+   "at": 3.37,
+   "gain": -10,
+   "dur": 0.5
+  },
+  {
+   "name": "pop",
+   "at": 3.72,
+   "gain": -9
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 4.95,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_short",
+   "at": 6.2,
+   "gain": -11
+  },
+  {
+   "name": "splash",
+   "at": 7.4,
+   "gain": -13,
+   "dur": 0.7
+  },
+  {
+   "name": "pasos_correr",
+   "at": 8.14,
+   "gain": -11,
+   "dur": 0.8
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 9.37,
+   "gain": -13
+  },
+  {
+   "name": "crujido_pan",
+   "at": 10.17,
+   "gain": -11,
+   "dur": 0.5
+  },
+  {
+   "name": "pop_b",
+   "at": 10.42,
+   "gain": -9
+  },
+  {
+   "name": "pop_c",
+   "at": 10.67,
+   "gain": -9
+  },
+  {
+   "name": "aleteo",
+   "at": 11.81,
+   "gain": -11,
+   "dur": 0.6
+  },
+  {
+   "name": "silbido_abuela",
+   "at": 12.36,
+   "gain": -14,
+   "dur": 0.6
+  },
+  {
+   "name": "papel_crujido",
+   "at": 13.44,
+   "gain": -12,
+   "dur": 0.5
+  },
+  {
+   "name": "clock_tick",
+   "at": 15.74,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 16.24,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 17.16,
+   "gain": -12
+  },
+  {
+   "name": "pop_soft",
+   "at": 19.75,
+   "gain": -11
+  },
+  {
+   "name": "susto_golpe",
+   "at": 20.98,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 21.43,
+   "gain": -15,
+   "dur": 0.6
+  },
+  {
+   "name": "frasco_pop",
+   "at": 22.76,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_air",
+   "at": 24.54,
+   "gain": -12
+  },
+  {
+   "name": "nariz_ding",
+   "at": 27.58,
+   "gain": -13
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 28.8,
+   "gain": -13,
+   "dur": 0.5
+  },
+  {
+   "name": "pop",
+   "at": 29.05,
+   "gain": -9
+  },
+  {
+   "name": "aleteo",
+   "at": 29.94,
+   "gain": -12,
+   "dur": 0.6
+  },
+  {
+   "name": "risas_ninos",
+   "at": 30.24,
+   "gain": -15,
+   "dur": 0.8
+  }
+ ],
+ "duration": 30.97,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 30.97,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "SEMILLA?!",
+  "ÁRBOL",
+  "regarlo.",
+  "creciera.",
+  "GRATIS!",
+  "sandías.",
+  "años",
+  "mentira!",
+  "mentira?",
+  "sandía.",
+  "abuelo."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "La semilla",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 6.1
+   },
+   {
+    "name": "No regar el árbol",
+    "emocion": "persecucion",
+    "from": 6.1,
+    "to": 13.34
+   },
+   {
+    "name": "El testamento",
+    "emocion": "comedia",
+    "from": 13.34,
+    "to": 20.73
+   },
+   {
+    "name": "Era mentira",
+    "emocion": "intriga",
+    "from": 20.73,
+    "to": 27.28
+   },
+   {
+    "name": "El abuelo",
+    "emocion": "comedia",
+    "from": 27.28,
+    "to": 30.97
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "La semilla",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 6.1,
+    "src": 57.8
+   },
+   {
+    "seccion": "No regar el árbol",
+    "emocion": "persecucion",
+    "tramo": "reglas-abuela#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 6.1,
+    "dur": 7.24,
+    "src": 50.3
+   },
+   {
+    "seccion": "El testamento",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 13.34,
+    "dur": 7.39,
+    "src": 6
+   },
+   {
+    "seccion": "Era mentira",
+    "emocion": "intriga",
+    "tramo": "dragon-mentiras#6",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 20.73,
+    "dur": 6.55,
+    "src": 34.6
+   },
+   {
+    "seccion": "El abuelo",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 27.28,
+    "dur": 3.69,
+    "src": 6.31
+   }
+  ]
+ }
+}

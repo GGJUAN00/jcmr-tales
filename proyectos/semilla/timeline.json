@@ -1,0 +1,1573 @@
+{
+ "fps": 30,
+ "style": "pro",
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 929,
+ "framesDir": "isla/semilla/frames",
+ "ext": "jpg",
+ "standin": false,
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "hermano",
+   "f0": 18,
+   "f1": 56
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "f0": 60,
+   "f1": 140
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "f0": 150,
+   "f1": 181
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "f0": 187,
+   "f1": 241
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "f0": 249,
+   "f1": 300
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "f0": 307,
+   "f1": 398
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "f0": 407,
+   "f1": 465
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "f0": 479,
+   "f1": 551
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "f0": 554,
+   "f1": 619
+  },
+  {
+   "id": "h2",
+   "speaker": "hermano",
+   "f0": 628,
+   "f1": 675
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "f0": 686,
+   "f1": 768
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "f0": 772,
+   "f1": 815
+  },
+  {
+   "id": "h3",
+   "speaker": "hermano",
+   "f0": 838,
+   "f1": 860
+  },
+  {
+   "id": "a1",
+   "speaker": "abuelo",
+   "f0": 870,
+   "f1": 893
+  }
+ ],
+ "captions": [
+  {
+   "w": "te",
+   "f": 18
+  },
+  {
+   "w": "tragaste",
+   "f": 22
+  },
+  {
+   "w": "la",
+   "f": 35
+  },
+  {
+   "w": "semilla",
+   "f": 39
+  },
+  {
+   "w": "tu",
+   "f": 60
+  },
+  {
+   "w": "hermano",
+   "f": 62
+  },
+  {
+   "w": "mayor",
+   "f": 69
+  },
+  {
+   "w": "te",
+   "f": 77
+  },
+  {
+   "w": "juró",
+   "f": 82
+  },
+  {
+   "w": "que",
+   "f": 95
+  },
+  {
+   "w": "te",
+   "f": 98
+  },
+  {
+   "w": "iba",
+   "f": 101
+  },
+  {
+   "w": "a",
+   "f": 103
+  },
+  {
+   "w": "crecer",
+   "f": 106
+  },
+  {
+   "w": "un",
+   "f": 112
+  },
+  {
+   "w": "árbol",
+   "f": 117
+  },
+  {
+   "w": "en",
+   "f": 124
+  },
+  {
+   "w": "la",
+   "f": 126
+  },
+  {
+   "w": "panza",
+   "f": 131
+  },
+  {
+   "w": "y",
+   "f": 150
+  },
+  {
+   "w": "tú",
+   "f": 157
+  },
+  {
+   "w": "le",
+   "f": 161
+  },
+  {
+   "w": "creíste",
+   "f": 164
+  },
+  {
+   "w": "dejaste",
+   "f": 187
+  },
+  {
+   "w": "de",
+   "f": 196
+  },
+  {
+   "w": "tomar",
+   "f": 198
+  },
+  {
+   "w": "agua",
+   "f": 205
+  },
+  {
+   "w": "para",
+   "f": 218
+  },
+  {
+   "w": "no",
+   "f": 224
+  },
+  {
+   "w": "regarlo",
+   "f": 230
+  },
+  {
+   "w": "huías",
+   "f": 249
+  },
+  {
+   "w": "del",
+   "f": 258
+  },
+  {
+   "w": "sol",
+   "f": 262
+  },
+  {
+   "w": "para",
+   "f": 276
+  },
+  {
+   "w": "que",
+   "f": 282
+  },
+  {
+   "w": "no",
+   "f": 285
+  },
+  {
+   "w": "creciera",
+   "f": 287
+  },
+  {
+   "w": "ya",
+   "f": 307
+  },
+  {
+   "w": "te",
+   "f": 309
+  },
+  {
+   "w": "veías",
+   "f": 312
+  },
+  {
+   "w": "con",
+   "f": 321
+  },
+  {
+   "w": "ramas",
+   "f": 325
+  },
+  {
+   "w": "en",
+   "f": 332
+  },
+  {
+   "w": "las",
+   "f": 334
+  },
+  {
+   "w": "orejas",
+   "f": 338
+  },
+  {
+   "w": "y",
+   "f": 355
+  },
+  {
+   "w": "un",
+   "f": 359
+  },
+  {
+   "w": "pájaro",
+   "f": 363
+  },
+  {
+   "w": "viviendo",
+   "f": 372
+  },
+  {
+   "w": "gratis",
+   "f": 382
+  },
+  {
+   "w": "mamá",
+   "f": 407
+  },
+  {
+   "w": "reparte",
+   "f": 428
+  },
+  {
+   "w": "mis",
+   "f": 442
+  },
+  {
+   "w": "sandías",
+   "f": 450
+  },
+  {
+   "w": "veinte",
+   "f": 479
+  },
+  {
+   "w": "años",
+   "f": 490
+  },
+  {
+   "w": "después",
+   "f": 497
+  },
+  {
+   "w": "por",
+   "f": 514
+  },
+  {
+   "w": "fin",
+   "f": 521
+  },
+  {
+   "w": "se",
+   "f": 529
+  },
+  {
+   "w": "lo",
+   "f": 531
+  },
+  {
+   "w": "reclamas",
+   "f": 534
+  },
+  {
+   "w": "tres",
+   "f": 554
+  },
+  {
+   "w": "días",
+   "f": 564
+  },
+  {
+   "w": "sin",
+   "f": 574
+  },
+  {
+   "w": "agua",
+   "f": 579
+  },
+  {
+   "w": "por",
+   "f": 591
+  },
+  {
+   "w": "tu",
+   "f": 597
+  },
+  {
+   "w": "mentira",
+   "f": 605
+  },
+  {
+   "w": "cómo",
+   "f": 628
+  },
+  {
+   "w": "que",
+   "f": 640
+  },
+  {
+   "w": "mentira",
+   "f": 654
+  },
+  {
+   "w": "él",
+   "f": 686
+  },
+  {
+   "w": "llevaba",
+   "f": 694
+  },
+  {
+   "w": "veinte",
+   "f": 705
+  },
+  {
+   "w": "años",
+   "f": 718
+  },
+  {
+   "w": "sin",
+   "f": 737
+  },
+  {
+   "w": "probar",
+   "f": 742
+  },
+  {
+   "w": "la",
+   "f": 751
+  },
+  {
+   "w": "sandía",
+   "f": 757
+  },
+  {
+   "w": "y",
+   "f": 772
+  },
+  {
+   "w": "a",
+   "f": 778
+  },
+  {
+   "w": "ti",
+   "f": 781
+  },
+  {
+   "w": "quién",
+   "f": 790
+  },
+  {
+   "w": "te",
+   "f": 798
+  },
+  {
+   "w": "lo",
+   "f": 801
+  },
+  {
+   "w": "dijo",
+   "f": 803
+  },
+  {
+   "w": "el",
+   "f": 838
+  },
+  {
+   "w": "abuelo",
+   "f": 845
+  },
+  {
+   "w": "cuál",
+   "f": 870
+  },
+  {
+   "w": "mentira",
+   "f": 877
+  }
+ ],
+ "groups": [
+  {
+   "t": "Te",
+   "f": 17,
+   "end": 22,
+   "y": 0.76
+  },
+  {
+   "t": "tragaste",
+   "f": 22,
+   "end": 35,
+   "y": 0.76
+  },
+  {
+   "t": "la",
+   "f": 35,
+   "end": 38,
+   "y": 0.76
+  },
+  {
+   "t": "SEMILLA",
+   "f": 38,
+   "end": 60,
+   "y": 0.76
+  },
+  {
+   "t": "Tu",
+   "f": 60,
+   "end": 62,
+   "y": 0.76
+  },
+  {
+   "t": "hermano",
+   "f": 62,
+   "end": 69,
+   "y": 0.76
+  },
+  {
+   "t": "mayor",
+   "f": 69,
+   "end": 77,
+   "y": 0.76
+  },
+  {
+   "t": "te",
+   "f": 77,
+   "end": 82,
+   "y": 0.76
+  },
+  {
+   "t": "juró...",
+   "f": 82,
+   "end": 95,
+   "y": 0.76
+  },
+  {
+   "t": "que te",
+   "f": 95,
+   "end": 101,
+   "y": 0.76
+  },
+  {
+   "t": "iba a",
+   "f": 101,
+   "end": 106,
+   "y": 0.76
+  },
+  {
+   "t": "crecer",
+   "f": 106,
+   "end": 112,
+   "y": 0.76
+  },
+  {
+   "t": "un ÁRBOL",
+   "f": 112,
+   "end": 124,
+   "yellow": true,
+   "y": 0.76
+  },
+  {
+   "t": "en la",
+   "f": 124,
+   "end": 131,
+   "y": 0.76
+  },
+  {
+   "t": "panza",
+   "f": 131,
+   "end": 150,
+   "y": 0.76
+  },
+  {
+   "t": "Y tú",
+   "f": 150,
+   "end": 161,
+   "y": 0.76
+  },
+  {
+   "t": "le",
+   "f": 161,
+   "end": 165,
+   "y": 0.76
+  },
+  {
+   "t": "creíste",
+   "f": 165,
+   "end": 187,
+   "y": 0.76
+  },
+  {
+   "t": "Dejaste",
+   "f": 187,
+   "end": 196,
+   "y": 0.76
+  },
+  {
+   "t": "de tomar",
+   "f": 196,
+   "end": 205,
+   "y": 0.76
+  },
+  {
+   "t": "agua...",
+   "f": 205,
+   "end": 219,
+   "y": 0.76
+  },
+  {
+   "t": "para",
+   "f": 219,
+   "end": 224,
+   "y": 0.76
+  },
+  {
+   "t": "no",
+   "f": 224,
+   "end": 231,
+   "y": 0.76
+  },
+  {
+   "t": "regarlo",
+   "f": 231,
+   "end": 249,
+   "y": 0.76
+  },
+  {
+   "t": "Huías",
+   "f": 249,
+   "end": 258,
+   "y": 0.76
+  },
+  {
+   "t": "del",
+   "f": 258,
+   "end": 262,
+   "y": 0.76
+  },
+  {
+   "t": "sol...",
+   "f": 262,
+   "end": 276,
+   "y": 0.76
+  },
+  {
+   "t": "para",
+   "f": 276,
+   "end": 282,
+   "y": 0.76
+  },
+  {
+   "t": "que no",
+   "f": 282,
+   "end": 288,
+   "y": 0.76
+  },
+  {
+   "t": "creciera",
+   "f": 288,
+   "end": 306,
+   "y": 0.76
+  },
+  {
+   "t": "Ya te",
+   "f": 306,
+   "end": 312,
+   "y": 0.76
+  },
+  {
+   "t": "veías",
+   "f": 312,
+   "end": 321,
+   "y": 0.76
+  },
+  {
+   "t": "con ramas",
+   "f": 321,
+   "end": 332,
+   "y": 0.76
+  },
+  {
+   "t": "en las",
+   "f": 332,
+   "end": 338,
+   "y": 0.76
+  },
+  {
+   "t": "orejas...",
+   "f": 338,
+   "end": 354,
+   "y": 0.76
+  },
+  {
+   "t": "y un",
+   "f": 354,
+   "end": 362,
+   "y": 0.76
+  },
+  {
+   "t": "pájaro",
+   "f": 362,
+   "end": 372,
+   "y": 0.76
+  },
+  {
+   "t": "viviendo",
+   "f": 372,
+   "end": 382,
+   "y": 0.76
+  },
+  {
+   "t": "GRATIS",
+   "f": 382,
+   "end": 407,
+   "y": 0.76
+  },
+  {
+   "t": "Mamá...",
+   "f": 407,
+   "end": 428,
+   "y": 0.76
+  },
+  {
+   "t": "reparte",
+   "f": 428,
+   "end": 443,
+   "y": 0.76
+  },
+  {
+   "t": "mis",
+   "f": 443,
+   "end": 450,
+   "y": 0.76
+  },
+  {
+   "t": "sandías",
+   "f": 450,
+   "end": 478,
+   "y": 0.76
+  },
+  {
+   "t": "Veinte",
+   "f": 478,
+   "end": 489,
+   "y": 0.76
+  },
+  {
+   "t": "años",
+   "f": 489,
+   "end": 497,
+   "yellow": true,
+   "y": 0.76
+  },
+  {
+   "t": "después",
+   "f": 497,
+   "end": 513,
+   "y": 0.76
+  },
+  {
+   "t": "por fin",
+   "f": 513,
+   "end": 528,
+   "y": 0.76
+  },
+  {
+   "t": "se lo",
+   "f": 528,
+   "end": 534,
+   "y": 0.76
+  },
+  {
+   "t": "reclamas",
+   "f": 534,
+   "end": 554,
+   "y": 0.76
+  },
+  {
+   "t": "Tres",
+   "f": 554,
+   "end": 564,
+   "y": 0.76
+  },
+  {
+   "t": "días",
+   "f": 564,
+   "end": 574,
+   "y": 0.76
+  },
+  {
+   "t": "sin",
+   "f": 574,
+   "end": 578,
+   "y": 0.76
+  },
+  {
+   "t": "agua...",
+   "f": 578,
+   "end": 591,
+   "y": 0.76
+  },
+  {
+   "t": "por tu",
+   "f": 591,
+   "end": 605,
+   "y": 0.76
+  },
+  {
+   "t": "mentira",
+   "f": 605,
+   "end": 628,
+   "y": 0.76
+  },
+  {
+   "t": "Cómo",
+   "f": 628,
+   "end": 639,
+   "y": 0.76
+  },
+  {
+   "t": "que...",
+   "f": 639,
+   "end": 654,
+   "y": 0.76
+  },
+  {
+   "t": "mentira",
+   "f": 654,
+   "end": 686,
+   "y": 0.76
+  },
+  {
+   "t": "Él",
+   "f": 686,
+   "end": 693,
+   "y": 0.76
+  },
+  {
+   "t": "llevaba",
+   "f": 693,
+   "end": 704,
+   "y": 0.76
+  },
+  {
+   "t": "veinte",
+   "f": 704,
+   "end": 717,
+   "y": 0.76
+  },
+  {
+   "t": "años...",
+   "f": 717,
+   "end": 736,
+   "yellow": true,
+   "y": 0.76
+  },
+  {
+   "t": "sin",
+   "f": 736,
+   "end": 742,
+   "y": 0.76
+  },
+  {
+   "t": "probar",
+   "f": 742,
+   "end": 751,
+   "y": 0.76
+  },
+  {
+   "t": "la",
+   "f": 751,
+   "end": 756,
+   "y": 0.76
+  },
+  {
+   "t": "sandía",
+   "f": 756,
+   "end": 772,
+   "y": 0.76
+  },
+  {
+   "t": "Y a",
+   "f": 772,
+   "end": 781,
+   "y": 0.76
+  },
+  {
+   "t": "ti",
+   "f": 781,
+   "end": 791,
+   "y": 0.76
+  },
+  {
+   "t": "quién",
+   "f": 791,
+   "end": 798,
+   "y": 0.76
+  },
+  {
+   "t": "te lo",
+   "f": 798,
+   "end": 804,
+   "y": 0.76
+  },
+  {
+   "t": "dijo",
+   "f": 804,
+   "end": 838,
+   "y": 0.76
+  },
+  {
+   "t": "El",
+   "f": 838,
+   "end": 845,
+   "y": 0.76
+  },
+  {
+   "t": "abuelo",
+   "f": 845,
+   "end": 870,
+   "y": 0.76
+  },
+  {
+   "t": "Cuál",
+   "f": 870,
+   "end": 877,
+   "y": 0.76
+  },
+  {
+   "t": "mentira",
+   "f": 877,
+   "end": 907,
+   "y": 0.76
+  }
+ ],
+ "audio": [
+  {
+   "src": "isla/semilla/audio/h1.mp3",
+   "from": 1,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n1.mp3",
+   "from": 59,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n2.mp3",
+   "from": 146,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n3.mp3",
+   "from": 185,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n4.mp3",
+   "from": 245,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n5.mp3",
+   "from": 305,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/j1.mp3",
+   "from": 406,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n6.mp3",
+   "from": 475,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/j2.mp3",
+   "from": 554,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/h2.mp3",
+   "from": 628,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/n7.mp3",
+   "from": 683,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/j3.mp3",
+   "from": 772,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/h3.mp3",
+   "from": 823,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/semilla/audio/a1.mp3",
+   "from": 870,
+   "volume": 1,
+   "kind": "voz"
+  },
+  {
+   "src": "isla/sfx/mordisco.mp3",
+   "from": 0,
+   "volume": 0.1739252713092609,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/susto_golpe.mp3",
+   "from": 4,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 59,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/riser.wav",
+   "from": 94,
+   "volume": 0.08716912558536125,
+   "durationInFrames": 24,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crujido_pan.mp3",
+   "from": 101,
+   "volume": 0.1739252713092609,
+   "durationInFrames": 15,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 112,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/parpadeo_cartoon.mp3",
+   "from": 149,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_short.wav",
+   "from": 186,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/splash.wav",
+   "from": 222,
+   "volume": 0.12312966262125868,
+   "durationInFrames": 21,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pasos_correr.mp3",
+   "from": 244,
+   "volume": 0.15501106121954497,
+   "durationInFrames": 24,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/resbalon_boing.mp3",
+   "from": 281,
+   "volume": 0.12312966262125868,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/crujido_pan.mp3",
+   "from": 305,
+   "volume": 0.15501106121954497,
+   "durationInFrames": 15,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_b.wav",
+   "from": 313,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_c.wav",
+   "from": 320,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/aleteo.mp3",
+   "from": 354,
+   "volume": 0.15501106121954497,
+   "durationInFrames": 18,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/silbido_abuela.mp3",
+   "from": 371,
+   "volume": 0.1097394273232884,
+   "durationInFrames": 18,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/papel_crujido.mp3",
+   "from": 403,
+   "volume": 0.1381537537330269,
+   "durationInFrames": 15,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 472,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/clock_tick.wav",
+   "from": 487,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_quick.wav",
+   "from": 515,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop_soft.wav",
+   "from": 593,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/susto_golpe.mp3",
+   "from": 629,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/desinflar.mp3",
+   "from": 643,
+   "volume": 0.09780536755214077,
+   "durationInFrames": 18,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/frasco_pop.mp3",
+   "from": 683,
+   "volume": 0.15501106121954497,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/whoosh_air.wav",
+   "from": 736,
+   "volume": 0.1381537537330269,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/nariz_ding.mp3",
+   "from": 827,
+   "volume": 0.12312966262125868,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/puerta_cruje.mp3",
+   "from": 864,
+   "volume": 0.12312966262125868,
+   "durationInFrames": 15,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/pop.wav",
+   "from": 872,
+   "volume": 0.19514736407846653,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/aleteo.mp3",
+   "from": 898,
+   "volume": 0.1381537537330269,
+   "durationInFrames": 18,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/sfx/risas_ninos.mp3",
+   "from": 907,
+   "volume": 0.09780536755214077,
+   "durationInFrames": 24,
+   "kind": "efecto"
+  },
+  {
+   "src": "isla/semilla/lib_reglas-abuela.mp3",
+   "from": 0,
+   "volume": 0.251188643150958,
+   "trimBefore": 1734,
+   "durationInFrames": 193,
+   "fadeIn": 15,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     18,
+     56
+    ],
+    [
+     60,
+     140
+    ],
+    [
+     150,
+     181
+    ],
+    [
+     187,
+     241
+    ],
+    [
+     249,
+     300
+    ],
+    [
+     307,
+     398
+    ],
+    [
+     407,
+     465
+    ],
+    [
+     479,
+     551
+    ],
+    [
+     554,
+     619
+    ],
+    [
+     628,
+     675
+    ],
+    [
+     686,
+     768
+    ],
+    [
+     772,
+     815
+    ],
+    [
+     838,
+     860
+    ],
+    [
+     870,
+     893
+    ]
+   ],
+   "duckDb": -7,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/semilla/lib_reglas-abuela.mp3",
+   "from": 173,
+   "volume": 0.251188643150958,
+   "trimBefore": 1498,
+   "durationInFrames": 238,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     18,
+     56
+    ],
+    [
+     60,
+     140
+    ],
+    [
+     150,
+     181
+    ],
+    [
+     187,
+     241
+    ],
+    [
+     249,
+     300
+    ],
+    [
+     307,
+     398
+    ],
+    [
+     407,
+     465
+    ],
+    [
+     479,
+     551
+    ],
+    [
+     554,
+     619
+    ],
+    [
+     628,
+     675
+    ],
+    [
+     686,
+     768
+    ],
+    [
+     772,
+     815
+    ],
+    [
+     838,
+     860
+    ],
+    [
+     870,
+     893
+    ]
+   ],
+   "duckDb": -7,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/semilla/lib_reglas-abuela.mp3",
+   "from": 390,
+   "volume": 0.251188643150958,
+   "trimBefore": 170,
+   "durationInFrames": 243,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     18,
+     56
+    ],
+    [
+     60,
+     140
+    ],
+    [
+     150,
+     181
+    ],
+    [
+     187,
+     241
+    ],
+    [
+     249,
+     300
+    ],
+    [
+     307,
+     398
+    ],
+    [
+     407,
+     465
+    ],
+    [
+     479,
+     551
+    ],
+    [
+     554,
+     619
+    ],
+    [
+     628,
+     675
+    ],
+    [
+     686,
+     768
+    ],
+    [
+     772,
+     815
+    ],
+    [
+     838,
+     860
+    ],
+    [
+     870,
+     893
+    ]
+   ],
+   "duckDb": -7,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/semilla/lib_dragon-mentiras.mp3",
+   "from": 611,
+   "volume": 0.251188643150958,
+   "trimBefore": 1028,
+   "durationInFrames": 217,
+   "fadeIn": 21,
+   "fadeOut": 21,
+   "kind": "musica",
+   "duck": [
+    [
+     18,
+     56
+    ],
+    [
+     60,
+     140
+    ],
+    [
+     150,
+     181
+    ],
+    [
+     187,
+     241
+    ],
+    [
+     249,
+     300
+    ],
+    [
+     307,
+     398
+    ],
+    [
+     407,
+     465
+    ],
+    [
+     479,
+     551
+    ],
+    [
+     554,
+     619
+    ],
+    [
+     628,
+     675
+    ],
+    [
+     686,
+     768
+    ],
+    [
+     772,
+     815
+    ],
+    [
+     838,
+     860
+    ],
+    [
+     870,
+     893
+    ]
+   ],
+   "duckDb": -7,
+   "duckRamp": 8
+  },
+  {
+   "src": "isla/semilla/lib_dragon-mentiras.mp3",
+   "from": 808,
+   "volume": 0.251188643150958,
+   "trimBefore": 179,
+   "durationInFrames": 121,
+   "fadeIn": 21,
+   "fadeOut": 45,
+   "kind": "musica",
+   "duck": [
+    [
+     18,
+     56
+    ],
+    [
+     60,
+     140
+    ],
+    [
+     150,
+     181
+    ],
+    [
+     187,
+     241
+    ],
+    [
+     249,
+     300
+    ],
+    [
+     307,
+     398
+    ],
+    [
+     407,
+     465
+    ],
+    [
+     479,
+     551
+    ],
+    [
+     554,
+     619
+    ],
+    [
+     628,
+     675
+    ],
+    [
+     686,
+     768
+    ],
+    [
+     772,
+     815
+    ],
+    [
+     838,
+     860
+    ],
+    [
+     870,
+     893
+    ]
+   ],
+   "duckDb": -7,
+   "duckRamp": 8
+  }
+ ],
+ "banners": [
+  {
+   "f0": 0,
+   "f1": 143,
+   "text": "SI TE TRAGAS UNA SEMILLA… 🍉",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "f0": 469,
+   "f1": 552,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "f0": 897,
+   "f1": 929,
+   "text": "MÁNDASELO A TU HERMANO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "hud": [],
+ "fx": []
+}

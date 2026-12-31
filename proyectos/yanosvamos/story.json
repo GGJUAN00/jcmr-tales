@@ -1,0 +1,480 @@
+{
+ "title": "Ya nos vamos",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[cheerful, loud] ¡Despídete, que ya nos vamos!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Tu mamá decía «ya nos vamos»… y empezaba la ETERNIDAD.",
+   "at": 1.66
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] Ella se despedía en la sala. En la puerta. ¡Y otra vez en la sala!",
+   "at": 4.62
+  },
+  {
+   "id": "t1",
+   "speaker": "tia",
+   "text": "[excited, gossipy] ¡Ay, y no te conté lo mejor!",
+   "at": 7.46
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[dramatic, fast] Se hacía de noche. Caía nieve… y volvían los DINOSAURIOS.",
+   "at": 9.6
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[exhausted, pleading] Mamá… ¿ya?",
+   "at": 13.01
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[cheerful, distracted] ¡Un segundito!",
+   "at": 14.46
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] Y tú… ya eras parte de los muebles.",
+   "at": 15.45
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, por fin le preguntas.",
+   "at": 17.96
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[curious] Mamá… ¿de qué hablaban tanto en esa puerta?",
+   "at": 20.62
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[warm, tender] De ti, mi amor.",
+   "at": 22.99
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[moved, warm] De tu primer diente. De tus dibujos. De lo orgullosa que estaba.",
+   "at": 24.28
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[moved, soft] ¿Dos horas… hablando de mí?",
+   "at": 27.78
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[deadpan, quick] Cinco minutos de ti… y el resto, de la vecina.",
+   "at": 29.56
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[playful] Y ahora… te despides tú.",
+   "at": 31.96
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[cheerful, loud] ¡Despídete, que ya nos vamos!",
+   "at": 33.64
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] Tranquilo, papá… yo traje almohada.",
+   "at": 35.42
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 4.52,
+   "text": "CUANDO MAMÁ DECÍA «YA NOS VAMOS»",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 17.76,
+   "to": 20.5,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 37.67,
+   "to": 38.77,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "campanita_puerta",
+   "at": 0,
+   "gain": -11
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 0.15,
+   "gain": -11
+  },
+  {
+   "name": "pop_soft",
+   "at": 1.8,
+   "gain": -11
+  },
+  {
+   "name": "riser",
+   "at": 2.26,
+   "gain": -15,
+   "dur": 0.9
+  },
+  {
+   "name": "clock_tick_fuerte",
+   "at": 2.46,
+   "gain": -11
+  },
+  {
+   "name": "clock_tick_fuerte",
+   "at": 2.86,
+   "gain": -11
+  },
+  {
+   "name": "pop",
+   "at": 4.62,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 5.7,
+   "gain": -10
+  },
+  {
+   "name": "pop_c",
+   "at": 6.32,
+   "gain": -10
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 6.67,
+   "gain": -13
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 7.36,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_air",
+   "at": 9.55,
+   "gain": -11
+  },
+  {
+   "name": "campanadas_tres",
+   "at": 9.7,
+   "gain": -16,
+   "dur": 0.8
+  },
+  {
+   "name": "nieve_pasos",
+   "at": 10.58,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 11.4,
+   "gain": -5
+  },
+  {
+   "name": "gemido_dragon",
+   "at": 11.65,
+   "gain": -8,
+   "dur": 1.1
+  },
+  {
+   "name": "susto_golpe",
+   "at": 11.6,
+   "gain": -13
+  },
+  {
+   "name": "drip",
+   "at": 12.96,
+   "gain": -11
+  },
+  {
+   "name": "nariz_ding",
+   "at": 14.8,
+   "gain": -12
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 15.33,
+   "gain": -13
+  },
+  {
+   "name": "tela_correr",
+   "at": 16.67,
+   "gain": -11,
+   "dur": 0.5
+  },
+  {
+   "name": "linterna_click",
+   "at": 17.27,
+   "gain": -7
+  },
+  {
+   "name": "clock_tick",
+   "at": 17.86,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 18.36,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 18.86,
+   "gain": -9
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 22.99,
+   "gain": -14
+  },
+  {
+   "name": "papel_vuela",
+   "at": 24.23,
+   "gain": -12,
+   "dur": 0.7
+  },
+  {
+   "name": "camera_shutter",
+   "at": 24.53,
+   "gain": -12
+  },
+  {
+   "name": "camera_shutter",
+   "at": 25.62,
+   "gain": -12
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 26.33,
+   "gain": -14,
+   "dur": 1.3
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 26.63,
+   "gain": -15
+  },
+  {
+   "name": "desinflar",
+   "at": 29.51,
+   "gain": -14,
+   "dur": 0.7
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 30.57,
+   "gain": -10
+  },
+  {
+   "name": "susto_golpe",
+   "at": 30.77,
+   "gain": -12
+  },
+  {
+   "name": "pop_soft",
+   "at": 31.86,
+   "gain": -12
+  },
+  {
+   "name": "campanita_puerta",
+   "at": 33.54,
+   "gain": -12
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 35.37,
+   "gain": -11
+  },
+  {
+   "name": "pop",
+   "at": 35.97,
+   "gain": -10
+  },
+  {
+   "name": "ronquidos",
+   "at": 37.77,
+   "gain": -10,
+   "dur": 0.9
+  },
+  {
+   "name": "risas_ninos",
+   "at": 38.12,
+   "gain": -17,
+   "dur": 0.6
+  }
+ ],
+ "duration": 38.77,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 38.77,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "vamos!",
+  "ETERNIDAD.",
+  "mejor!",
+  "DINOSAURIOS.",
+  "segundito!",
+  "muebles.",
+  "años",
+  "ti,",
+  "diente.",
+  "dibujos.",
+  "orgullosa",
+  "vecina.",
+  "almohada."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Ya nos vamos",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 4.52
+   },
+   {
+    "name": "Otra vez en la sala",
+    "emocion": "persecucion",
+    "from": 4.52,
+    "to": 9.5
+   },
+   {
+    "name": "Los dinosaurios",
+    "emocion": "miedo",
+    "from": 9.5,
+    "to": 12.86
+   },
+   {
+    "name": "Un segundito",
+    "emocion": "comedia",
+    "from": 12.86,
+    "to": 20.5
+   },
+   {
+    "name": "De ti",
+    "emocion": "emotivo",
+    "from": 20.5,
+    "to": 29.41
+   },
+   {
+    "name": "La vecina",
+    "emocion": "comedia",
+    "from": 29.41,
+    "to": 38.77
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Ya nos vamos",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 4.52,
+    "src": 44.6
+   },
+   {
+    "seccion": "Otra vez en la sala",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 4.52,
+    "dur": 4.98,
+    "src": 65.2
+   },
+   {
+    "seccion": "Los dinosaurios",
+    "emocion": "miedo",
+    "tramo": "reglas-abuela#4",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 9.5,
+    "dur": 3.36,
+    "src": 25.4
+   },
+   {
+    "seccion": "Un segundito",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 12.86,
+    "dur": 7.64,
+    "src": 6
+   },
+   {
+    "seccion": "De ti",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 20.5,
+    "dur": 8.91,
+    "src": 100.9
+   },
+   {
+    "seccion": "La vecina",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 29.41,
+    "dur": 9.36,
+    "src": 42.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "title": "Ya nos vamos",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[cheerful, loud] Say goodbye, we're leaving!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Your mom said \"we're leaving\"… and ETERNITY began."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] She said goodbye in the living room. At the door. And again in the living room!"
+  },
+  {
+   "id": "t1",
+   "speaker": "tia",
+   "text": "[excited, gossipy] Oh, and I haven't told you the best part!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[dramatic, fast] Night fell. It snowed… and the DINOSAURS came back."
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[exhausted, pleading] Mom… now?"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[cheerful, distracted] Just one second!"
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] And you… were part of the furniture."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you finally ask her."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[curious] Mom… what did you two talk about at that door?"
+  },
+  {
+   "id": "m3",
+   "speaker": "mama",
+   "text": "[warm, tender] About you, sweetheart."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[moved, warm] Your first tooth. Your drawings. How proud she was."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[moved, soft] Two hours… talking about me?"
+  },
+  {
+   "id": "m4",
+   "speaker": "mama",
+   "text": "[deadpan, quick] Five minutes about you… and the rest, about the neighbor."
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[playful] And now… you're the one saying goodbye."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[cheerful, loud] Say goodbye, we're leaving!"
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] It's okay, Dad… I brought a pillow."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

@@ -1,5 +1,7 @@
 # Fórmula vigente (desde el 21-dic-2026, noche)
 
+> **31-dic-2026 (datos propios, manda sobre todo lo de abajo):** los recuerdos de infancia de 32–40 s tienen mediana de 30 mil vistas; los videos largos de «En este pueblo», 1,5 mil. Gana el truco o creencia de niño que todos hicieron, en segunda persona, pensado para compartir. Las reglas 2–6 de abajo quedan sustituidas por las de [analisis-31dic.md](analisis-31dic.md).
+
 > **29-dic-2026:** «Apagabas la tele» llegó a 148 mil y «67 grados» se quedó en 1,9 mil. Las frases de mamá están quemadas (10–15 copias por frase esta semana). Formato nuevo: **«Cada generación…»** con la misma familia en 1985, 2005 y 2026 (nadie lo hace en español). Ver [investigacion-29dic.md](investigacion-29dic.md).
 
 > **Dato propio (27-dic-2026):** el 67 % de quienes nos ven tiene entre 25 y 44 años y la caída fuerte está en los segundos 5–8. Escribir para adultos con nostalgia y poner un segundo gancho antes del segundo 5. Detalle en `recuerdos-infancia.md`.
@@ -10,7 +12,7 @@ Manda sobre las demás guías cuando se contradigan. Evidencia: `reports/Nichos 
 1. **JC es el protagonista** de la mayoría de los videos: `import isla_jc as JC; jc = JC.make_jc(loc, yaw)`; `props=False` en interiores estrechos o sentado. No usar `isla_rbx2.make_jc` (modelo viejo) en proyectos nuevos. Referencias: `isla/personajes/jc/`.
 2. **Tema:** regla imposible sobre familia, escuela, quien te gusta, comida o miedo a que te descubran. Un deseo humano claro antes del segundo 10.
 3. **Título:** advertencia de 3–5 palabras en mayúsculas o frase que ya cuenta el enredo (probar tres de cada una). «En este pueblo» rinde bien pero está lleno de copias: preferir lugar propio («En mi casa…», «En mi escuela…»). Buscar el título en YouTube antes de producir. Probar #roblox solo si el usuario lo aprueba (#historiasroblox no).
-4. **Duración:** 75–110 s narrados RÁPIDO (250–380 palabras). La vieja regla de 45–58 s queda anulada.
+4. **Duración:** 32–40 s (actualizado el 31-dic-2026; los de 75–110 s no pasaron de 4 mil vistas).
 5. **Ritmo:** 3,3–3,8 palabras/s, sin silencios de más de 0,5 s salvo uno antes del giro; plano nuevo cada 1,3–1,8 s; cámara que siempre empuja; reacción después de cada chiste.
 6. **Guion:** frase 1 = enredo personal («Hoy mi papá es mi hijo»); frase 2 = regla; frase 3 = pregunta abierta con un objeto; 4–6 ejemplos cómicos concretos; «todos menos yo»; pista sembrada; vuelta cada 15–20 s; giro al 70–80 %; última frase = eco de la primera.
 7. **Imagen:** contraste y color saturado, luz media 100–120 de 255, exteriores grandes, el objeto de la regla siempre a la vista. Subtítulo de una palabra al 67–70 % de la altura. Sin tarjetas grandes: como mucho el título del primer segundo.

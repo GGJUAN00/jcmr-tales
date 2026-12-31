@@ -1,0 +1,83 @@
+{
+ "title": "La semilla",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "hermano",
+   "text": "[horrified gasp, loud] You swallowed the SEED?!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Your big brother swore… a TREE would grow in your belly."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[deadpan] And you believed him."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] You stopped drinking water… so you wouldn't water it."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, funny] You ran from the sun… so it wouldn't grow."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[dramatic, fast] You could already see branches in your ears… and a bird living there for FREE!"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[solemn, tearful] Mom… share my watermelons."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[amused] Twenty years later, you finally confront him."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[outraged, funny] Three days without water… because of your lie!"
+  },
+  {
+   "id": "h2",
+   "speaker": "hermano",
+   "text": "[slow, shocked, scared] What do you mean… a lie?"
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] He hadn't touched watermelon… in twenty years."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[confused] And who told YOU that?"
+  },
+  {
+   "id": "h3",
+   "speaker": "hermano",
+   "text": "[small voice, embarrassed] Grandpa."
+  },
+  {
+   "id": "a1",
+   "speaker": "abuelo",
+   "text": "[calm, warm, deadpan] What lie?"
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

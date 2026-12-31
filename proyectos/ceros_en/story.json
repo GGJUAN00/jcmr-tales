@@ -1,0 +1,79 @@
+{
+ "title": "Cada generación y el cero",
+ "names": [
+  "JC",
+  "Nico"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[fast, playful, intrigued] How did EVERY generation hide a ZERO… from Mom?"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, sneaky] Nineteen eighty-five: your mom turned the zero into an EIGHT."
+  },
+  {
+   "id": "b1",
+   "speaker": "bisa",
+   "text": "[suspicious, slow] An eight?"
+  },
+  {
+   "id": "b2",
+   "speaker": "bisa",
+   "text": "[deadpan, then stern] If I turn it… it's INFINITY. Like your punishment."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] Two thousand five: you forged her signature… a hundred times."
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[impressed, surprised] You do it better than me!"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[sudden shout] GROUNDED!"
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, sneaky, whispering] Twenty twenty-six: your son blocks the school app on your phone."
+  },
+  {
+   "id": "e1",
+   "speaker": "parlante",
+   "text": "[robotic, flat, monotone] New grade for Nico: zero."
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[smug, proud] Son… back in my day we were smarter."
+  },
+  {
+   "id": "a1",
+   "speaker": "abuela",
+   "text": "[sweet, mischievous] Oh, really? Well, I kept them ALL."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[curious, innocent] Grandma… whose infinity is this?"
+  },
+  {
+   "id": "a2",
+   "speaker": "abuela",
+   "text": "[nervous, very fast] Dinner time!"
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

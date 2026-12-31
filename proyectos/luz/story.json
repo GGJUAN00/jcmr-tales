@@ -1,0 +1,500 @@
+{
+ "title": "La luz del carro",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[shouting, panicked] ¡Apaga esa luz!",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] Prendías la luz del carro de noche… y empezaba el APOCALIPSIS.",
+   "at": 1.1
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, dramatic] Tu papá sudaba, frenaba… y llegaban tres helicópteros.",
+   "at": 4.05
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[panicked] ¡Nos van a llevar a la cárcel!",
+   "at": 6.97
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[amused] Tú solo buscabas un zapato.",
+   "at": 8.63
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[scared, quiet] ¿Es ilegal?",
+   "at": 10.56
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[whispering, very serious] Es lo más ilegal que existe.",
+   "at": 11.73
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, playful] Y en tu cabeza… ya estabas frente al juez.",
+   "at": 13.8
+  },
+  {
+   "id": "g1",
+   "speaker": "juez",
+   "text": "[solemn, loud] ¡Veinte años de cárcel… por una lucecita!",
+   "at": 15.94
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, por fin le preguntas.",
+   "at": 19
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[curious] Papá… ¿de verdad era ilegal?",
+   "at": 21.88
+  },
+  {
+   "id": "p4",
+   "speaker": "papa",
+   "text": "[warm, laughing softly] No, hijo. Es que con la luz prendida… se me notaba la cara de perdido.",
+   "at": 24.05
+  },
+  {
+   "id": "p5",
+   "speaker": "papa",
+   "text": "[tender, quiet] Y tú creías que yo lo sabía todo.",
+   "at": 29.4
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[warm, playful] Y ahora… manejas tú.",
+   "at": 31.7
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, suspicious] Papá… esa vaca ya la vimos tres veces.",
+   "at": 33.41
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[shouting, panicked] ¡Apaga esa luz!",
+   "at": 36.47
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.95,
+   "text": "LA LUZ PROHIBIDA DEL CARRO",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  },
+  {
+   "from": 18.8,
+   "to": 21.73,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 36.769999999999996,
+   "to": 38.37,
+   "text": "MÁNDASELO A TU PAPÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0,
+   "gain": -13
+  },
+  {
+   "name": "pop",
+   "at": 0.05,
+   "gain": -10
+  },
+  {
+   "name": "pop_b",
+   "at": 1.49,
+   "gain": -8
+  },
+  {
+   "name": "nariz_ding",
+   "at": 1.54,
+   "gain": -14
+  },
+  {
+   "name": "riser_burst",
+   "at": 2.39,
+   "gain": -11,
+   "dur": 1.1
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 2.84,
+   "gain": -8
+  },
+  {
+   "name": "clang",
+   "at": 3.09,
+   "gain": -14
+  },
+  {
+   "name": "drip",
+   "at": 4.15,
+   "gain": -9
+  },
+  {
+   "name": "drip",
+   "at": 4.55,
+   "gain": -10
+  },
+  {
+   "name": "latido",
+   "at": 3.95,
+   "gain": -13,
+   "dur": 0.8
+  },
+  {
+   "name": "resbalon_boing",
+   "at": 4.83,
+   "gain": -12
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 4.85,
+   "gain": -8
+  },
+  {
+   "name": "despegue_cartoon",
+   "at": 5.54,
+   "gain": -13,
+   "dur": 1.1
+  },
+  {
+   "name": "whoosh_air",
+   "at": 5.64,
+   "gain": -9
+  },
+  {
+   "name": "susto_golpe",
+   "at": 5.56,
+   "gain": -11
+  },
+  {
+   "name": "gritos_ninos",
+   "at": 6.94,
+   "gain": -24,
+   "dur": 0.8
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 6.89,
+   "gain": -13
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 8.43,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft",
+   "at": 8.85,
+   "gain": -10
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 10.64,
+   "gain": -12
+  },
+  {
+   "name": "riser_fear",
+   "at": 11.63,
+   "gain": -15,
+   "dur": 1.4
+  },
+  {
+   "name": "latido",
+   "at": 11.93,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "name": "whoosh_air",
+   "at": 13.68,
+   "gain": -10
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 14.48,
+   "gain": -9
+  },
+  {
+   "name": "clang",
+   "at": 16.04,
+   "gain": -8
+  },
+  {
+   "name": "susto_golpe",
+   "at": 16.04,
+   "gain": -11
+  },
+  {
+   "name": "clang",
+   "at": 16.54,
+   "gain": -10
+  },
+  {
+   "name": "bonk_metal",
+   "at": 17.54,
+   "gain": -8
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 18.09,
+   "gain": -12
+  },
+  {
+   "name": "clock_tick",
+   "at": 18.9,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 19.4,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 19.9,
+   "gain": -9
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 24.05,
+   "gain": -15
+  },
+  {
+   "name": "pop_b",
+   "at": 26.15,
+   "gain": -10
+  },
+  {
+   "name": "tela_correr",
+   "at": 28.24,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "desinflar",
+   "at": 28.74,
+   "gain": -14,
+   "dur": 0.7
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 29.25,
+   "gain": -14,
+   "dur": 1.5
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 29.65,
+   "gain": -15
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 31.5,
+   "gain": -12
+  },
+  {
+   "name": "pop_soft",
+   "at": 33.51,
+   "gain": -10
+  },
+  {
+   "name": "nariz_ding",
+   "at": 35.04,
+   "gain": -10
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 34.72,
+   "gain": -14
+  },
+  {
+   "name": "susto_golpe",
+   "at": 36.37,
+   "gain": -10
+  },
+  {
+   "name": "pop",
+   "at": 36.99,
+   "gain": -8
+  },
+  {
+   "name": "risas_ninos",
+   "at": 37.12,
+   "gain": -14,
+   "dur": 0.8
+  }
+ ],
+ "duration": 38.37,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 38.37,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "luz!",
+  "APOCALIPSIS.",
+  "helicópteros.",
+  "cárcel!",
+  "zapato.",
+  "ilegal?",
+  "juez.",
+  "lucecita!",
+  "años",
+  "perdido.",
+  "todo.",
+  "tú.",
+  "vaca",
+  "veces."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "La luz prohibida",
+    "emocion": "tension",
+    "from": 0,
+    "to": 3.95
+   },
+   {
+    "name": "Helicópteros",
+    "emocion": "persecucion",
+    "from": 3.95,
+    "to": 8.45
+   },
+   {
+    "name": "Un zapato",
+    "emocion": "comedia",
+    "from": 8.45,
+    "to": 13.68
+   },
+   {
+    "name": "El juez",
+    "emocion": "miedo",
+    "from": 13.68,
+    "to": 18.8
+   },
+   {
+    "name": "La pregunta",
+    "emocion": "emotivo",
+    "from": 18.8,
+    "to": 31.5
+   },
+   {
+    "name": "Manejas tú",
+    "emocion": "comedia",
+    "from": 31.5,
+    "to": 38.37
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "La luz prohibida",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 3.95,
+    "src": 79.2
+   },
+   {
+    "seccion": "Helicópteros",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 3.95,
+    "dur": 4.5,
+    "src": 65.2
+   },
+   {
+    "seccion": "Un zapato",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 8.45,
+    "dur": 5.23,
+    "src": 44.6
+   },
+   {
+    "seccion": "El juez",
+    "emocion": "miedo",
+    "tramo": "reglas-abuela#4",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 13.68,
+    "dur": 5.12,
+    "src": 25.4
+   },
+   {
+    "seccion": "La pregunta",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 18.8,
+    "dur": 12.7,
+    "src": 100.9
+   },
+   {
+    "seccion": "Manejas tú",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 31.5,
+    "dur": 6.87,
+    "src": 57.43
+   }
+  ]
+ }
+}

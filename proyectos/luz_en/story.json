@@ -1,0 +1,93 @@
+{
+ "title": "La luz del carro",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[shouting, panicked] Turn off that light!"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[urgent, playful, fast] You turned on the car light at night… and the APOCALYPSE began."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, dramatic] Your dad was sweating, braking… and three helicopters showed up."
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[panicked, fast] They're taking us to jail!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[amused] You were just looking for a shoe."
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[scared, quiet] Is it illegal?"
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[whispering, very serious] It's the most illegal thing there is."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, playful] And in your head… you were already facing the judge."
+  },
+  {
+   "id": "g1",
+   "speaker": "juez",
+   "text": "[solemn, loud] Twenty years in prison… for one little light!"
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, you finally ask him."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[curious] Dad… was it really illegal?"
+  },
+  {
+   "id": "p4",
+   "speaker": "papa",
+   "text": "[warm, laughing softly] No, son. It's just that with the light on… you could see I was lost."
+  },
+  {
+   "id": "p5",
+   "speaker": "papa",
+   "text": "[tender, quiet] And you thought I knew everything."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[warm, playful] And now… you're the one driving."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, suspicious] Dad… we've seen that cow three times."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[shouting, panicked] Turn off that light!"
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}
