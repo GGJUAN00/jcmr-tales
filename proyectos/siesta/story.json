@@ -1,0 +1,441 @@
+{
+ "title": "Lo estaba viendo",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[whispering, urgent, fast] Tu papá roncaba frente a la tele… y tú solo querías cambiar el CANAL.",
+   "at": 0.02
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] Pasó la aspiradora… nada.",
+   "at": 3.13
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] Pasó una banda… ¡nada!",
+   "at": 4.81
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[loud, dramatic] ¡Despegó un COHETE en la sala! …Nada.",
+   "at": 6.48
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[tense, quiet, slow] Pero… apenas tocabas el control…",
+   "at": 8.97
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[sudden shout, outraged] ¡LO ESTABA VIENDO!",
+   "at": 11.41
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[indignant] ¡Papá, estabas roncando!",
+   "at": 12.65
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[dignified, deadpan] Estaba descansando los ojos.",
+   "at": 14.54
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[suspicious] ¿Y quién va ganando?",
+   "at": 16.31
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[very confident] Los verdes.",
+   "at": 17.92
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] Era un programa de cocina.",
+   "at": 19.12
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[nostalgic, playful] Veinte años después, papá te hereda su secreto: un HILO… del control al dedo del pie.",
+   "at": 20.77
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[whispering, tense] Y ahora… el que ronca eres tú.",
+   "at": 25.71
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[sudden shout, outraged] ¡LO ESTABA VIENDO!",
+   "at": 27.91
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] Papá… la tele está apagada.",
+   "at": 29.17
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[dignified, quick] Iba en la mejor parte.",
+   "at": 31.53
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.05,
+   "text": "PAPÁ «NO» ESTÁ DORMIDO 📺",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.8
+  },
+  {
+   "from": 20.63,
+   "to": 23.43,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 32.64,
+   "to": 33.76,
+   "text": "MÁNDASELO A TU PAPÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.75
+  }
+ ],
+ "sfx": [
+  {
+   "name": "ronquidos",
+   "at": 0,
+   "gain": -9,
+   "dur": 1.6
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 1.67,
+   "gain": -11,
+   "dur": 0.8
+  },
+  {
+   "name": "ventilador",
+   "at": 3.05,
+   "gain": -9,
+   "dur": 0.9
+  },
+  {
+   "name": "ronquidos",
+   "at": 4.28,
+   "gain": -9,
+   "dur": 0.6
+  },
+  {
+   "name": "desfile",
+   "at": 4.73,
+   "gain": -8,
+   "dur": 0.9
+  },
+  {
+   "name": "ronquidos",
+   "at": 5.83,
+   "gain": -9,
+   "dur": 0.6
+  },
+  {
+   "name": "despegue_cartoon",
+   "at": 6.5,
+   "gain": -6,
+   "dur": 1.2
+  },
+  {
+   "name": "pisada_gigante",
+   "at": 6.75,
+   "gain": -10
+  },
+  {
+   "name": "ronquidos",
+   "at": 8.08,
+   "gain": -8,
+   "dur": 0.8
+  },
+  {
+   "name": "riser_fear",
+   "at": 8.82,
+   "gain": -13,
+   "dur": 1.2
+  },
+  {
+   "name": "click",
+   "at": 11.21,
+   "gain": -5
+  },
+  {
+   "name": "susto_golpe",
+   "at": 11.35,
+   "gain": -8
+  },
+  {
+   "name": "clang",
+   "at": 11.63,
+   "gain": -15
+  },
+  {
+   "name": "pop_soft",
+   "at": 12.67,
+   "gain": -12
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 14.62,
+   "gain": -14
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 16.41,
+   "gain": -11
+  },
+  {
+   "name": "nariz_ding",
+   "at": 18.13,
+   "gain": -12
+  },
+  {
+   "name": "olla",
+   "at": 19.07,
+   "gain": -10,
+   "dur": 0.7
+  },
+  {
+   "name": "risas_pueblo",
+   "at": 19.57,
+   "gain": -17,
+   "dur": 0.8
+  },
+  {
+   "name": "clock_tick",
+   "at": 20.73,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 21.23,
+   "gain": -9
+  },
+  {
+   "name": "caja_abre",
+   "at": 22.01,
+   "gain": -13,
+   "dur": 0.5
+  },
+  {
+   "name": "tela_correr",
+   "at": 23.53,
+   "gain": -11,
+   "dur": 0.5
+  },
+  {
+   "name": "pop",
+   "at": 24.33,
+   "gain": -10
+  },
+  {
+   "name": "ronquidos",
+   "at": 25.59,
+   "gain": -9,
+   "dur": 0.8
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 26.5,
+   "gain": -11,
+   "dur": 0.8
+  },
+  {
+   "name": "click",
+   "at": 27.71,
+   "gain": -5
+  },
+  {
+   "name": "susto_golpe",
+   "at": 27.83,
+   "gain": -8
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 29.12,
+   "gain": -12
+  },
+  {
+   "name": "desinflar",
+   "at": 31.36,
+   "gain": -15,
+   "dur": 0.5
+  },
+  {
+   "name": "ronquidos",
+   "at": 32.74,
+   "gain": -8,
+   "dur": 0.9
+  },
+  {
+   "name": "risas_ninos",
+   "at": 33.14,
+   "gain": -16,
+   "dur": 0.6
+  }
+ ],
+ "duration": 33.76,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 33.76,
+   "y": 0.76
+  }
+ ],
+ "yellow": [
+  "CANAL.",
+  "COHETE",
+  "control…",
+  "VIENDO!",
+  "roncando!",
+  "ojos.",
+  "verdes.",
+  "cocina.",
+  "años",
+  "HILO…",
+  "apagada.",
+  "parte."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Papá ronca",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 3.05
+   },
+   {
+    "name": "Nada lo despierta",
+    "emocion": "persecucion",
+    "from": 3.05,
+    "to": 8.82
+   },
+   {
+    "name": "El control",
+    "emocion": "intriga",
+    "from": 8.82,
+    "to": 12.57
+   },
+   {
+    "name": "Los verdes",
+    "emocion": "comedia",
+    "from": 12.57,
+    "to": 20.63
+   },
+   {
+    "name": "El secreto",
+    "emocion": "comedia",
+    "from": 20.63,
+    "to": 27.81
+   },
+   {
+    "name": "Lo estaba viendo",
+    "emocion": "comedia",
+    "from": 27.81,
+    "to": 33.76
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Papá ronca",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 0,
+    "dur": 3.05,
+    "src": 6.4
+   },
+   {
+    "seccion": "Nada lo despierta",
+    "emocion": "persecucion",
+    "tramo": "dragon-mentiras#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 3.05,
+    "dur": 5.77,
+    "src": 65.13
+   },
+   {
+    "seccion": "El control",
+    "emocion": "intriga",
+    "tramo": "reglas-abuela#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 8.82,
+    "dur": 3.75,
+    "src": 20.1
+   },
+   {
+    "seccion": "Los verdes",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 12.57,
+    "dur": 8.06,
+    "src": 6
+   },
+   {
+    "seccion": "El secreto",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 20.63,
+    "dur": 7.18,
+    "src": 57.12
+   },
+   {
+    "seccion": "Lo estaba viendo",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 27.81,
+    "dur": 5.95,
+    "src": 44.35
+   }
+  ]
+ }
+}

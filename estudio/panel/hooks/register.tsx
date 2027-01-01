@@ -515,7 +515,7 @@ export const register: Register = on => {
     ) : (
       <Box flexDirection="column" padding={1} gap={1} borderStyle="round" borderColor={s.paused ? '#e3b341' : ACCENT}>
         <Box flexDirection="row" gap={1} alignItems="center">
-          {Svg ? <Svg source={clawd(mood)} alt={say} width={96} height={60} isInteractive /> : null}
+          {Svg ? <Svg source={clawd(mood)} alt={say} width={96} height={60} /> : null}
           <Box flexDirection="column" flexGrow={1}>
             <Text dimColor>JCMR TALES · ESTUDIO</Text>
             <Text bold>{s.project || 'Sin video en curso'}</Text>
@@ -706,7 +706,7 @@ export const register: Register = on => {
         {kpi('ETAPA', cur ? `${all.indexOf(cur) + 1} de ${all.length}` : `${done} de ${all.length}`, cur?.name)}
       </Box>,
       <Text key="o3" dimColor bold>OFICINA · pulsa un agente para ver su ficha</Text>,
-      Svg ? <Svg key="o4" source={directorSvg(all, !!cur && !s.paused, focus === 'director', say)} alt={say} isInteractive /> : null,
+      Svg ? <Svg key="o4" source={directorSvg(all, !!cur && !s.paused, focus === 'director', say)} alt={say} /> : null,
       <Button key="pick-director" label={`${focus === 'director' ? '◉' : '○'}  Director · Claude Code`} onPress={() => update($, sel, () => 'director')} />,
       ...rows.map((row, ri) => (
         <Box key={`desk-row-${ri}`} flexDirection="row" gap={1}>
@@ -714,7 +714,7 @@ export const register: Register = on => {
             const st = all.find(x => x.id === d.id)
             return (
               <Box key={`desk-${d.id}`} flexDirection="column" gap={1} flexGrow={1}>
-                {Svg ? <Svg source={deskSvg(d, st, focus === d.id, i + d.id.length)} alt={`${d.role}: ${st ? STATUS_TXT[st.status] : ''}`} isInteractive /> : null}
+                {Svg ? <Svg source={deskSvg(d, st, focus === d.id, i + d.id.length)} alt={`${d.role}: ${st ? STATUS_TXT[st.status] : ''}`} /> : null}
                 <Button key={`pick-${d.id}`} label={`${focus === d.id ? '◉' : '○'}  ${d.role}`} onPress={() => update($, sel, () => d.id)} />
               </Box>
             )

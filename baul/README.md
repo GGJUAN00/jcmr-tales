@@ -4,6 +4,7 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| Papá roncaba… pero NO podías cambiar el canal: «¡LO ESTABA VIENDO!» 📺😴 #humor #animacion | 31 dic 2026 | 58 MB | 9 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-siesta) | [Ver](https://youtu.be/4wuZCvJrbsA) |
 | ¿Cómo escondía CADA generación un CERO de mamá? 1985 vs 2005 vs 2026 📝😱 #humor #animacion | 31 dic 2026 | 61 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-ceros) | [Ver](https://youtu.be/Akhf5R2F3Wc) |
 | Tu mamá decía «YA NOS VAMOS»… y empezaba la ETERNIDAD 🚪🦖 #historias #animacion | 31 dic 2026 | 66 MB | 10 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-yanosvamos) | [Ver](https://youtu.be/VGim65SAYlE) |
 | Si te tragabas una SEMILLA… te crecía un ÁRBOL en la panza 🍉🌳 #humor #animacion | 30 dic 2026 | 49 MB | 8 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-semilla) | [Ver](https://youtu.be/TlfO5lL5-TE) |
@@ -34,7 +35,6 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- Papá roncaba… pero NO podías cambiar el canal: «¡LO ESTABA VIENDO!» 📺😴 #humor #animacion — 31 dic 2026
 - ¿Cómo se quedaba despierta CADA generación? 1985 vs 2005 vs 2026 🌙😱 #humor #animacion — 1 ene 2027
 - Te escondías detrás de la CORTINA… pero se te veían los ZAPATOS 🙈👟 #historias #animacion — 1 ene 2027
 - Mojabas el CEPILLO para que tu mamá creyera que te lavaste los dientes 🪥😏 #historias #animacion — 1 ene 2027

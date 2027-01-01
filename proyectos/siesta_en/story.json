@@ -1,0 +1,93 @@
+{
+ "title": "Lo estaba viendo",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[whispering, urgent, fast] Your dad was snoring in front of the TV… and you just wanted to change the CHANNEL."
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, funny] The vacuum went by… nothing."
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] A marching band went by… nothing!"
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[loud, dramatic] A ROCKET took off in the living room! …Nothing."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[tense, quiet, slow] But the moment you touched the remote…"
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[sudden shout, outraged] I WAS WATCHING THAT!"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[indignant] Dad, you were snoring!"
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[dignified, deadpan] I was resting my eyes."
+  },
+  {
+   "id": "j2",
+   "speaker": "nino",
+   "text": "[suspicious] So who's winning?"
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[very confident] The green team."
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[deadpan, amused] It was a cooking show."
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[nostalgic, playful] Twenty years later, Dad hands down his secret: a STRING… from the remote to his toe."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[whispering, tense] And now… you're the one snoring."
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[sudden shout, outraged] I WAS WATCHING THAT!"
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[calm, deadpan] Dad… the TV is off."
+  },
+  {
+   "id": "j4",
+   "speaker": "jc",
+   "text": "[dignified, quick] It was just getting good."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

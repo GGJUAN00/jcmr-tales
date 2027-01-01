@@ -13,6 +13,7 @@ La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las d
 - [Investigación de viralidad 2: el nicho con más opciones y los factores que lo hacen crecer (20-dic-2026)](guias/investigacion-viralidad-2.md)
 - [Investigación: duración, nichos y viralidad (diciembre 2026)](guias/investigacion-viralidad.md)
 - [Manual del estudio JCMR Tales](guias/manual-del-estudio.md)
+- [Memes y tendencias: semana del 24 al 31 de diciembre de 2026](guias/memes-tendencias-31dic.md)
 - [«¿Te acuerdas?» · recuerdos de infancia con giro (nicho propuesto el 26-dic-2026)](guias/recuerdos-infancia.md)
 - [Render más rápido sin perder calidad](guias/render-rapido.md)
 - [Retención: que vean el video entero](guias/retencion.md)
