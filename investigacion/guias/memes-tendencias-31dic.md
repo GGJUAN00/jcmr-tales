@@ -84,3 +84,10 @@ Vistas por hora de los últimos videos publicados, aproximadas con la hora de pu
 - **Rosca de Reyes** (lunes 4 de enero): un truco secreto de la abuela descubierto de grande. Comprobamos que no está hecho: los videos que existen tratan de esconder, tragar o detectar el muñeco.
 - **«El Aire»**: la creencia de que salir con el pelo mojado te «agarra el aire», contada como algo que se vuelve real. En YouTube solo hay videos de «mito o verdad». No encontramos ninguna historia animada.
 - **«Lo que oías mal de niño»** queda para después: su estructura se parece a «frase de mamá», que es el tipo que peor nos ha ido.
+
+## Estudio de nichos de la noche del 31 de diciembre (16 búsquedas, última semana)
+
+- **En inglés está explotando «Which Mom Raised You? 1, 2 or 3»**: la misma situación con tres mamás distintas y el público comenta su número. Un canal nuevo, «Same Kid, Three Homes», tiene 465 mil, 180 mil y 81 mil vistas en pocos días, y otro de 2.900 suscriptores pasó de 1,1 millones. **En español casi no existe**, así que llegar primero tiene ventaja.
+- También crecen en inglés las historias «20 Years Later» entre padres e hijos, y en portugués «¿Y si todo lo que dice tu papá se volviera verdad?», con 723 mil vistas en un canal de 6 mil suscriptores.
+- **Aplicado:** «¿Qué MAMÁ te crió? 1, 2 o 3», con la situación latina de «Hay comida en la casa» y nuestro cierre de «20 años después». Pide comentar el número, y los comentarios ayudan a que YouTube lo muestre.
+- **Siguiente a probar:** más partes de «¿Qué mamá te crió?» si pasa de 200 vistas por hora en las primeras 24 h. Otras situaciones posibles: la mala nota, la grosería, «¿me das permiso?».
