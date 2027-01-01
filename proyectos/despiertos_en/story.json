@@ -1,0 +1,89 @@
+{
+ "title": "Cada generación despierta",
+ "names": [
+  "JC",
+  "Nico"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[fast, playful, intrigued] How did EVERY generation stay awake… past bedtime?"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[fast, sneaky, whispering] Nineteen eighty-five: your mom listened to the radio… under the blanket."
+  },
+  {
+   "id": "b1",
+   "speaker": "bisa",
+   "text": "[suspicious, slow] And what is that music?"
+  },
+  {
+   "id": "c1",
+   "speaker": "nina",
+   "text": "[nervous, very fast] It's… the crickets!"
+  },
+  {
+   "id": "b2",
+   "speaker": "bisa",
+   "text": "[stern, sudden] CONFISCATED!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, funny] Two thousand five: you played video games… with no sound."
+  },
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, slow] Why is the TV HOT?"
+  },
+  {
+   "id": "k1",
+   "speaker": "nino",
+   "text": "[innocent, very fast] Because of… global warming!"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[sudden shout] CONFISCATED!"
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[fast, sneaky] Twenty twenty-six: your son has a speaker… keeping watch."
+  },
+  {
+   "id": "e1",
+   "speaker": "parlante",
+   "text": "[robotic, flat, monotone] Dad in the hallway. Activating sleep mode."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[exaggerated fake snoring] Zzzz… whoo… zzzz…"
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[calm, smug] Son… you snore with your eyes open. Confiscated!"
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[mysterious, fast] And where did EVERYTHING confiscated go?"
+  },
+  {
+   "id": "a1",
+   "speaker": "abuela",
+   "text": "[whispering, excited, mischievous] Shhh! I'm winning."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}
