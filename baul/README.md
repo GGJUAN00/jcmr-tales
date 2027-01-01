@@ -44,3 +44,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 - Contestabas el TELÉFONO de la casa con voz de tu papá 📞😎 #historias #animacion — 3 ene 2027
 - Escondías las VERDURAS debajo del arroz… y tu mamá sonreía 🥦😏 #historias #animacion — 3 ene 2027
 - Si te sentabas cerca de la TELE… te quedabas CIEGO 📺😱 #historias #animacion — 3 ene 2027
+- Te salía el MUÑECO de la rosca TODOS los años… 👑😱 #historias #animacion — 4 ene 2027

@@ -65,3 +65,22 @@ Medido el 31 de diciembre de 2026. Fuentes: rastreadores de TikTok (TrendRundown
 5. **Volver a medir** el lunes 7 de enero: «Nadie está concentrado», regreso a clases y cuesta de enero.
 
 Herramientas: `node isla/tools/youtube.mjs mercado` (búsquedas) y el análisis por vistas/hora, nuevos en 48 h y canales chicos que pasan de 10 mil vistas.
+
+## Revisión de la noche del 31 de diciembre (números del canal)
+
+Vistas por hora de los últimos videos publicados, aproximadas con la hora de publicación:
+
+| Video | Tipo | Vistas | Vistas/h aprox. |
+|---|---|---|---|
+| Semilla en la panza | creencia de niño que se vuelve real | 30.559 | ~1.200 |
+| Cada generación: el cero | comparación 1985/2005/2026 | 3.321 en ~5 h | ~650 (temprano) |
+| Jarrón «no me voy a enojar» | frase de mamá | 9.529 | ~290 |
+| Luz del carro | regla de papá | 6.127 | ~210 |
+| «Ya nos vamos» | frase de mamá | 1.343 en ~9 h | ~150 |
+
+**Qué confirma:** ganan las **creencias de niño que se vuelven reales** (semilla, lava) y los **trucos secretos de mamá descubiertos de grande** (la fila, «dos y medio»). Pierden las frases o reglas contadas desde el adulto («ya nos vamos», la luz del carro).
+
+**Qué aplicamos:**
+- **Rosca de Reyes** (lunes 4 de enero): un truco secreto de la abuela descubierto de grande. Comprobamos que no está hecho: los videos que existen tratan de esconder, tragar o detectar el muñeco.
+- **«El Aire»**: la creencia de que salir con el pelo mojado te «agarra el aire», contada como algo que se vuelve real. En YouTube solo hay videos de «mito o verdad». No encontramos ninguna historia animada.
+- **«Lo que oías mal de niño»** queda para después: su estructura se parece a «frase de mamá», que es el tipo que peor nos ha ido.
