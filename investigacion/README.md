@@ -3,6 +3,7 @@
 La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las demás guías explican de dónde salió.
 
 ## Guías
+- [Análisis del 1 de enero de 2027 (datos de la API de YouTube)](guias/analisis-1ene.md)
 - [Análisis de todos los videos del canal (31-dic-2026, 5:40 p. m.)](guias/analisis-31dic.md)
 - [JCMR Tales · Cuentas y primera publicación](guias/cuentas-y-publicacion.md)
 - [Diagnóstico: por qué los videos no pasan de ~2000 vistas (2026-12-21)](guias/diagnostico-2000-vistas.md)

@@ -1,5 +1,7 @@
 # Fórmula vigente (desde el 21-dic-2026, noche)
 
+> **1-ene-2027 (manda sobre todo lo de abajo):** ganan el truco secreto de niño, la creencia que se vuelve real, el secreto de mamá descubierto de grande y «¿Cómo ___ CADA generación?» (500–2.100 vistas/h). Pierden las frases y reglas de papás y los números de meme (30–190 vistas/h). Los compartidos son lo que dispara un video. Detalle y reglas en [analisis-1ene.md](analisis-1ene.md).
+
 > **31-dic-2026 (datos propios, manda sobre todo lo de abajo):** los recuerdos de infancia de 32–40 s tienen mediana de 30 mil vistas; los videos largos de «En este pueblo», 1,5 mil. Gana el truco o creencia de niño que todos hicieron, en segunda persona, pensado para compartir. Las reglas 2–6 de abajo quedan sustituidas por las de [analisis-31dic.md](analisis-31dic.md).
 
 > **29-dic-2026:** «Apagabas la tele» llegó a 148 mil y «67 grados» se quedó en 1,9 mil. Las frases de mamá están quemadas (10–15 copias por frase esta semana). Formato nuevo: **«Cada generación…»** con la misma familia en 1985, 2005 y 2026 (nadie lo hace en español). Ver [investigacion-29dic.md](investigacion-29dic.md).
