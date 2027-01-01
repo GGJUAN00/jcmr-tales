@@ -20,6 +20,7 @@ La regla que manda hoy es la [fórmula vigente](guias/formula-vigente.md). Las d
 - [Retención: que vean el video entero](guias/retencion.md)
 - [Miniseries y estilos de render (28-12-2026)](guias/series-y-estilos.md)
 - [Sketch familiar (desde el 22-dic-2026): formato principal a prueba](guias/sketch-familiar.md)
+- [Títulos, horas, videos por día y enganche (1 de enero de 2027)](guias/titulos-horas-enganche-1ene.md)
 
 ## Informes
 - [JC necesita historias más rápidas y claras](informes/Nichos%20virales%20de%20Shorts%20animados.md)
