@@ -43,3 +43,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 - Sacabas un PEDACITO del pastel de la visita… y lo alisabas con el dedo 🍰😏 #historias #animacion — 2 ene 2027
 - Contestabas el TELÉFONO de la casa con voz de tu papá 📞😎 #historias #animacion — 3 ene 2027
 - Escondías las VERDURAS debajo del arroz… y tu mamá sonreía 🥦😏 #historias #animacion — 3 ene 2027
+- Si te sentabas cerca de la TELE… te quedabas CIEGO 📺😱 #historias #animacion — 3 ene 2027
