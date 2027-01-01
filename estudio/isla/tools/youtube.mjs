@@ -116,7 +116,7 @@ async function whoami() {
 //   · con margen para procesar (YouTube 2 h, TikTok 30 min)
 // Los videos programados se guardan en isla/calendario.json (lo lee también el panel /estudio).
 export const SLOTS = {
-  youtube: { weekday: [12, 16, 20], weekend: [11, 15, 19], leadH: 2 }, // 3 al día desde el 30-dic-2026 (isla/guias/frecuencia.md)
+  youtube: { weekday: [7, 15, 21], weekend: [7, 15, 21], leadH: 2 }, // horas fijas 7/15/21 desde el 1-ene-2027 (isla/guias/titulos-horas-enganche-1ene.md)
   tiktok: { weekday: [19, 21, 13], weekend: [12, 19, 16], leadH: 0.5 },
 };
 export const GAP_H = 4;
@@ -324,6 +324,26 @@ async function reprogramar(slug, iso) {
   log(`«${meta.title}» ahora sale ${fmt(new Date(u.status.publishAt))}`);
 }
 
+// Cambia el título (español y, si hay, inglés) de un video ya subido, sin tocar lo demás.
+// node isla/tools/youtube.mjs retitular <slug> "título es" ["título en"]
+async function retitular(slug, es, en) {
+  const pj = path.join(studio, "isla", "projects", slug, "publicar.json");
+  const meta = JSON.parse(fs.readFileSync(pj, "utf8").replace(/^\uFEFF/, ""));
+  const id = (meta.videoId || /youtu\.be\/([\w-]+)/.exec(meta.url || "")?.[1]);
+  if (!id || !es) throw new Error("uso: retitular <slug> <título es> [título en]");
+  const j = await (await api(`https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations&id=${id}`)).json();
+  const it = j.items?.[0]; if (!it) throw new Error("no encontré el video " + id);
+  const sn = it.snippet, loc = it.localizations ?? null;
+  const body = { id, snippet: { title: es, description: sn.description, tags: sn.tags ?? [], categoryId: sn.categoryId, defaultLanguage: sn.defaultLanguage, defaultAudioLanguage: sn.defaultAudioLanguage } };
+  if (loc) { body.localizations = loc; const dl = sn.defaultLanguage || "es"; if (loc[dl]) loc[dl].title = es; if (en && loc.en && dl !== "en") loc.en.title = en; }
+  const u = await (await api("https://www.googleapis.com/youtube/v3/videos?part=snippet" + (loc ? ",localizations" : ""), { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })).json();
+  if (u.snippet?.title !== es) throw new Error("YouTube no aceptó el título: " + JSON.stringify(u).slice(0, 300));
+  meta.tituloAnterior ??= meta.title; meta.title = es; if (en && meta.en) meta.en.title = en;
+  fs.writeFileSync(pj, JSON.stringify(meta, null, 2));
+  const cal = loadCal(); const e = cal.youtube.find((x) => x.slug === slug); if (e) { e.titulo = es; saveCal(cal); }
+  log(`${slug}: «${es}»` + (en && loc?.en ? ` · en: «${en}»` : ""));
+}
+
 // Medidor de mercado: node isla/tools/youtube.mjs mercado <consultas.json> <salida.json>
 // consultas: [{nicho, q, lang, dias, order}] · cada búsqueda gasta 100 unidades de cuota (10.000 al día). Solo lectura.
 async function mercado(qFile, outFile) {
@@ -400,6 +420,7 @@ try {
   else if (cmd === "subir") await upload(arg);
   else if (cmd === "estado") await estado(arg);
   else if (cmd === "reprogramar") await reprogramar(arg, process.argv[4]);
+  else if (cmd === "retitular") await retitular(arg, process.argv[4], process.argv[5]);
   else if (cmd === "stats") await stats();
   else if (cmd === "audiencia") await audiencia();
   else if (cmd === "retencion") await retencion(arg);

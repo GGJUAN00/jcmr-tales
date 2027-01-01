@@ -35,18 +35,18 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- ¿Cómo se quedaba despierta CADA generación? 1985 vs 2005 vs 2026 🌙😱 #humor #animacion — 1 ene 2027
-- Te escondías detrás de la CORTINA… pero se te veían los ZAPATOS 🙈👟 #historias #animacion — 1 ene 2027
-- Mojabas el CEPILLO para que tu mamá creyera que te lavaste los dientes 🪥😏 #historias #animacion — 1 ene 2027
-- You heard mom's keys and TURNED OFF THE TV 📺🔑 #animation #childhood — 2 ene 2027
-- Abrías la DUCHA… y te sentabas en el piso a esperar 🚿😏 #historias #animacion — 2 ene 2027
-- Sacabas un PEDACITO del pastel de la visita… y lo alisabas con el dedo 🍰😏 #historias #animacion — 2 ene 2027
-- Contestabas el TELÉFONO de la casa con voz de tu papá 📞😎 #historias #animacion — 3 ene 2027
-- Escondías las VERDURAS debajo del arroz… y tu mamá sonreía 🥦😏 #historias #animacion — 3 ene 2027
-- Si te sentabas cerca de la TELE… te quedabas CIEGO 📺😱 #historias #animacion — 3 ene 2027
-- Te salía el MUÑECO de la rosca TODOS los años… 👑😱 #historias #animacion — 4 ene 2027
-- Si salías con el pelo MOJADO… te agarraba EL AIRE 🌬️😱 #historias #animacion — 4 ene 2027
-- ¿Qué MAMÁ te crió? 1, 2 o 3 🛒 «Hay comida en la casa» 😂 #historias #animacion — 4 ene 2027
-- Un JUEZ prohibió a las mamás decir «NO» 🚫⚖️ #historias #animacion — 5 ene 2027
-- ¿Qué ABUELA te tocó? 1, 2 o 3 👵 «¿Y la novia?» 😂 #historias #animacion — 5 ene 2027
-- Si TODO lo que dice tu PAPÁ se volviera VERDAD 😱💡 #historias #animacion — 5 ene 2027
+- ¿Cómo se quedaba despierta CADA generación? 🌙😱 — 1 ene 2027
+- Te escondías en la CORTINA… ¿y los ZAPATOS? 🙈👟 — 1 ene 2027
+- Mojabas el CEPILLO para fingir que te lavaste 🪥😏 — 1 ene 2027
+- Abrías la DUCHA… y te sentabas a esperar 🚿😏 — 2 ene 2027
+- Mom's keys jingled… TURN OFF THE TV 📺🔑 — 2 ene 2027
+- Le sacabas un PEDACITO al pastel de visitas 🍰😏 — 2 ene 2027
+- Contestabas el TELÉFONO con la voz de papá 📞😎 — 3 ene 2027
+- ¿Qué MAMÁ te crió? 1, 2 o 3 🛒 — 3 ene 2027
+- Mamá juraba que la TELE te dejaba CIEGO 📺😱 — 3 ene 2027
+- Escondías las VERDURAS… y mamá ya sabía 🥦😏 — 4 ene 2027
+- Si salías con el pelo MOJADO… ¡EL AIRE! 🌬️😱 — 4 ene 2027
+- Siempre te salía el MUÑECO de la rosca 👑😱 — 4 ene 2027
+- Un JUEZ prohibió a las mamás decir «NO» 🚫⚖️ — 5 ene 2027
+- ¿Qué ABUELA te tocó? 1, 2 o 3 👵 — 5 ene 2027
+- Si lo que dice PAPÁ se volviera VERDAD 😱💡 — 5 ene 2027
