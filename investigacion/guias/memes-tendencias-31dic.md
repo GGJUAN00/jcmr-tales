@@ -91,3 +91,11 @@ Vistas por hora de los últimos videos publicados, aproximadas con la hora de pu
 - También crecen en inglés las historias «20 Years Later» entre padres e hijos, y en portugués «¿Y si todo lo que dice tu papá se volviera verdad?», con 723 mil vistas en un canal de 6 mil suscriptores.
 - **Aplicado:** «¿Qué MAMÁ te crió? 1, 2 o 3», con la situación latina de «Hay comida en la casa» y nuestro cierre de «20 años después». Pide comentar el número, y los comentarios ayudan a que YouTube lo muestre.
 - **Siguiente a probar:** más partes de «¿Qué mamá te crió?» si pasa de 200 vistas por hora en las primeras 24 h. Otras situaciones posibles: la mala nota, la grosería, «¿me das permiso?».
+
+## Estudio del 1 de enero (16 búsquedas, últimos 4 días)
+
+- **Lo más fuerte en español ahora: el «JUEZ» con sentencias absurdas.** «Un juez PROHIBIÓ todas las vocales… menos la I» tiene 3,6 millones en 4 días (15,6 mil suscriptores); «Tu BATERÍA son tus años de CÁRCEL», 2,2 millones; y en un canal de 1.190 suscriptores, «Un juez lo condenó a contar del 1 al 2», 695 mil. Ya aparecen copias, y las que copian el chiste de las letras se quedan en pocas vistas. **Nuestra versión:** el juez prohíbe una PALABRA de las mamás («no») y ellas la esquivan con frases latinas («Pregúntale a tu papá», «Ahorita vemos», «Si Dios quiere»).
+- **«En este pueblo…» volvió a funcionar en formato CORTO** (38–39 s): «Nadie puede tocar el piso en este pueblo», 932 mil en un canal de 886 suscriptores. Nuestros videos de pueblo fracasaron porque duraban de 80 a 180 s.
+- **Confesiones emocionales de la familia** («Mi padre solo me mintió una vez», «Mi madre me mintió toda la vida»): 1,7 millones cada una. Son tristes; no las hacemos tal cual.
+- **Frases de papá que se vuelven verdad**: en portugués, 723 mil vistas en un canal de 6 mil suscriptores. En español solo encontramos versiones pequeñas.
+- **Aplicado el martes 5 de enero:** «Un JUEZ prohibió a las mamás decir NO», «¿Qué ABUELA te tocó? 1, 2 o 3» y «Si TODO lo que dice tu PAPÁ se volviera VERDAD».
