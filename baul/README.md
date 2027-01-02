@@ -4,6 +4,7 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 | Video | Estreno | HD | Celular | Descargar | YouTube |
 |---|---|---|---|---|---|
+| Te escondías en la CORTINA… ¿y los ZAPATOS? 🙈👟 | 1 ene 2027 | 47 MB | 6 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-escondidas) | [Ver](https://youtu.be/quj7hBbPZ7k) |
 | ¿Cómo se quedaba despierta CADA generación? 🌙😱 | 1 ene 2027 | 52 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-despiertos) | [Ver](https://youtu.be/aqtYQZp2Uxw) |
 | Papá roncaba… pero NO podías cambiar el canal: «¡LO ESTABA VIENDO!» 📺😴 #humor #animacion | 31 dic 2026 | 58 MB | 9 MB | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-siesta) | [Ver](https://youtu.be/4wuZCvJrbsA) |
 | ¿Cómo escondía CADA generación un CERO de mamá? 1985 vs 2005 vs 2026 📝😱 #humor #animacion | 31 dic 2026 | 61 MB | — | [Abrir](https://github.com/GGJUAN00/jcmr-tales/releases/tag/video-ceros) | [Ver](https://youtu.be/Akhf5R2F3Wc) |
@@ -36,7 +37,6 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 
 ## Guardados en privado hasta su estreno
 
-- Te escondías en la CORTINA… ¿y los ZAPATOS? 🙈👟 — 1 ene 2027
 - Mojabas el CEPILLO para fingir que te lavaste 🪥😏 — 1 ene 2027
 - Abrías la DUCHA… y te sentabas a esperar 🚿😏 — 2 ene 2027
 - Mom's keys jingled… TURN OFF THE TV 📺🔑 — 2 ene 2027
@@ -53,3 +53,4 @@ Los videos pesan demasiado para una carpeta normal, así que cada uno está en l
 - Dejabas las BOTAS de papá para los Reyes 👢👑 — 6 ene 2027
 - ¿Cómo despertaba mamá a CADA generación? ⏰😱 — 6 ene 2027
 - ¿Qué PAPÁ te crió? 1, 2 o 3 💸 — 6 ene 2027
+- How did EVERY generation sneak a snack? 🍪🌙 — 7 ene 2027

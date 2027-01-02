@@ -1,0 +1,489 @@
+{
+ "title": "Las escondidas detrás de la cortina",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] Jugabas a las escondidas detrás de la cortina…",
+   "at": 0.02
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused] con los zapatos por fuera.",
+   "at": 2.04
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[loud, playful] ¡Ocho, nueve, diez! ¿Dónde estará?",
+   "at": 3.65
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, amused] Tu papá buscaba en todos lados. Debajo del sofá. En el refrigerador.",
+   "at": 6.68
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[loud, confused] ¡Aquí tampoco!",
+   "at": 10.35
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[tense, fast] Pero tu hermanita te vio… y señaló la cortina.",
+   "at": 11.52
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[whispering, fast] ¡Shhh! ¡No le digas!",
+   "at": 13.89
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[nostalgic, fast] Veinte años después, cuentas tú.",
+   "at": 15.48
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[loud, playful] ¡Diez! ¿Dónde estará?",
+   "at": 17.48
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[amused] Detrás de la cortina… dos zapatitos.",
+   "at": 19.35
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[surprised, slow] Pero esta vez… hay cuatro.",
+   "at": 21.98
+  },
+  {
+   "id": "a1",
+   "speaker": "papa",
+   "text": "[whispering, old man, happy] ¡Shhh! Vamos ganando.",
+   "at": 24.53
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[warm, fast] Y tú haces lo único que se puede hacer.",
+   "at": 26.81
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[loud, playful] ¿Dónde estarán? ¿En el refrigerador?",
+   "at": 28.77
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 2.02,
+   "text": "TE ESCONDÍAS DETRÁS DE LA CORTINA",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.78
+  },
+  {
+   "from": 15.33,
+   "to": 17.43,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 28.71,
+   "to": 31.72,
+   "text": "MÁNDASELO A TU PAPÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tela_correr",
+   "at": 0,
+   "gain": -12,
+   "dur": 0.7
+  },
+  {
+   "name": "risas_ninos",
+   "at": 0.35,
+   "gain": -20,
+   "dur": 0.8
+  },
+  {
+   "name": "pop_soft",
+   "at": 1.08,
+   "gain": -12
+  },
+  {
+   "name": "bebe_risa",
+   "at": 1.33,
+   "gain": -19,
+   "dur": 0.6
+  },
+  {
+   "name": "nariz_ding",
+   "at": 2.17,
+   "gain": -11
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 2.62,
+   "gain": -12
+  },
+  {
+   "name": "clock_tick",
+   "at": 3.7,
+   "gain": -11
+  },
+  {
+   "name": "clock_tick",
+   "at": 4.38,
+   "gain": -11
+  },
+  {
+   "name": "bell_pop",
+   "at": 5.05,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 5.75,
+   "gain": -11
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 6.63,
+   "gain": -12,
+   "dur": 1
+  },
+  {
+   "name": "caja_abre",
+   "at": 8.57,
+   "gain": -13,
+   "dur": 0.5
+  },
+  {
+   "name": "whoosh_air",
+   "at": 8.67,
+   "gain": -15
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 9.36,
+   "gain": -12,
+   "dur": 0.5
+  },
+  {
+   "name": "microondas_beep",
+   "at": 10.36,
+   "gain": -20
+  },
+  {
+   "name": "bonk_metal",
+   "at": 10.86,
+   "gain": -14
+  },
+  {
+   "name": "ojos_pop",
+   "at": 11.76,
+   "gain": -11
+  },
+  {
+   "name": "riser",
+   "at": 11.46,
+   "gain": -18,
+   "dur": 1
+  },
+  {
+   "name": "pop_b",
+   "at": 13.04,
+   "gain": -11
+  },
+  {
+   "name": "susto_golpe",
+   "at": 13.87,
+   "gain": -13
+  },
+  {
+   "name": "hiss",
+   "at": 13.9,
+   "gain": -20,
+   "dur": 0.5
+  },
+  {
+   "name": "nariz_ding",
+   "at": 14.66,
+   "gain": -11
+  },
+  {
+   "name": "crowd_cheer",
+   "at": 14.76,
+   "gain": -21,
+   "dur": 0.6
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 15.28,
+   "gain": -14
+  },
+  {
+   "name": "clock_tick",
+   "at": 15.63,
+   "gain": -10
+  },
+  {
+   "name": "clock_tick",
+   "at": 16.91,
+   "gain": -10
+  },
+  {
+   "name": "bell_pop",
+   "at": 17.8,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 18.03,
+   "gain": -12
+  },
+  {
+   "name": "pop_soft",
+   "at": 19.44,
+   "gain": -12
+  },
+  {
+   "name": "nariz_ding",
+   "at": 20.95,
+   "gain": -11
+  },
+  {
+   "name": "latido",
+   "at": 21.92,
+   "gain": -15,
+   "dur": 0.9
+  },
+  {
+   "name": "zoom_rayo",
+   "at": 23.05,
+   "gain": -13
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 23.3,
+   "gain": -15,
+   "dur": 0.5
+  },
+  {
+   "name": "tela_correr",
+   "at": 24.41,
+   "gain": -13,
+   "dur": 0.6
+  },
+  {
+   "name": "hiss",
+   "at": 24.56,
+   "gain": -19,
+   "dur": 0.5
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 26.69,
+   "gain": -15,
+   "dur": 1.2
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 28.81,
+   "gain": -12,
+   "dur": 0.9
+  },
+  {
+   "name": "puerta_cruje",
+   "at": 29.95,
+   "gain": -13,
+   "dur": 0.5
+  },
+  {
+   "name": "risas_ninos",
+   "at": 30.2,
+   "gain": -15,
+   "dur": 1.1
+  },
+  {
+   "name": "tela_correr",
+   "at": 31.22,
+   "gain": -14,
+   "dur": 0.4
+  }
+ ],
+ "duration": 31.72,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 31.72,
+   "y": 0.74
+  }
+ ],
+ "yellow": [
+  "escondidas",
+  "cortina…",
+  "zapatos",
+  "diez!",
+  "sofá.",
+  "refrigerador.",
+  "tampoco!",
+  "hermanita",
+  "cortina.",
+  "digas!",
+  "Veinte",
+  "tú.",
+  "zapatitos.",
+  "cuatro.",
+  "ganando.",
+  "refrigerador?"
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Escondido",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 3.6
+   },
+   {
+    "name": "Papá busca",
+    "emocion": "persecucion",
+    "from": 3.6,
+    "to": 11.46
+   },
+   {
+    "name": "La hermanita",
+    "emocion": "tension",
+    "from": 11.46,
+    "to": 15.33
+   },
+   {
+    "name": "Veinte años",
+    "emocion": "comedia",
+    "from": 15.33,
+    "to": 21.92
+   },
+   {
+    "name": "Cuatro zapatos",
+    "emocion": "tension",
+    "from": 21.92,
+    "to": 24.41
+   },
+   {
+    "name": "Vamos ganando",
+    "emocion": "emotivo",
+    "from": 24.41,
+    "to": 28.71
+   },
+   {
+    "name": "Otra vez",
+    "emocion": "comedia",
+    "from": 28.71,
+    "to": 31.72
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Escondido",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 0,
+    "dur": 3.6,
+    "src": 6.4
+   },
+   {
+    "seccion": "Papá busca",
+    "emocion": "persecucion",
+    "tramo": "reglas-abuela#8",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 3.6,
+    "dur": 7.86,
+    "src": 49.94
+   },
+   {
+    "seccion": "La hermanita",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 11.46,
+    "dur": 3.87,
+    "src": 79.2
+   },
+   {
+    "seccion": "Veinte años",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#9",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 15.33,
+    "dur": 6.59,
+    "src": 57.71
+   },
+   {
+    "seccion": "Cuatro zapatos",
+    "emocion": "tension",
+    "tramo": "reglas-abuela#5",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 21.92,
+    "dur": 2.49,
+    "src": 33.4
+   },
+   {
+    "seccion": "Vamos ganando",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 24.41,
+    "dur": 4.3,
+    "src": 64.3
+   },
+   {
+    "seccion": "Otra vez",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 28.71,
+    "dur": 3.01,
+    "src": 44.6
+   }
+  ]
+ }
+}

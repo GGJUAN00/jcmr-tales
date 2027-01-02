@@ -686,5 +686,33 @@
  "microondas_beep": {
   "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
   "prompt": "microwave oven button beeps three times, kitchen, close"
+ },
+ "bolsa_papas": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "slow crinkling of a plastic potato chip bag being opened very carefully, loud crinkle"
+ },
+ "nevera_abre": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "refrigerator door opening with suction pop and soft electric hum"
+ },
+ "nevera_ding": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "smart appliance notification chime, friendly two-tone digital ding"
+ },
+ "trago": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon gulp swallowing sound"
+ },
+ "burbuja_infla": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "bubble gum bubble slowly inflating, stretchy rubbery squeak"
+ },
+ "rayos_x": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "medical x-ray machine hum and beep"
+ },
+ "hipo": {
+  "source": "ElevenLabs sound generation (original, uso comercial con plan de pago)",
+  "prompt": "cartoon hiccup sound"
  }
 }

@@ -1,0 +1,83 @@
+{
+ "title": "Las escondidas detrás de la cortina",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] You played hide and seek behind the curtain…"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused] with your shoes sticking out."
+  },
+  {
+   "id": "p1",
+   "speaker": "papa",
+   "text": "[loud, playful] Eight, nine, ten! Where could he be?"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[fast, amused] Your dad looked everywhere. Under the couch. In the fridge."
+  },
+  {
+   "id": "p2",
+   "speaker": "papa",
+   "text": "[loud, confused] Not in here either!"
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[tense, fast] But your little sister saw you… and pointed at the curtain."
+  },
+  {
+   "id": "p3",
+   "speaker": "papa",
+   "text": "[whispering, fast] Shhh! Don't tell him!"
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[nostalgic, fast] Twenty years later, you're the one counting."
+  },
+  {
+   "id": "j1",
+   "speaker": "jc",
+   "text": "[loud, playful] Ten! Where could he be?"
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[amused] Behind the curtain… two tiny shoes."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[surprised, slow] But this time… there are four."
+  },
+  {
+   "id": "a1",
+   "speaker": "papa",
+   "text": "[whispering, old man, happy] Shhh! We're winning."
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[warm, fast] And you do the only thing you can do."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[loud, playful] Where could they be? In the fridge?"
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}
