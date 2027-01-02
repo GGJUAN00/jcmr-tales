@@ -1,0 +1,480 @@
+{
+ "title": "Mojabas el cepillo",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, loud] ¿Te lavaste los dientes?",
+   "at": 0.02
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] Tu mamá preguntaba… ¡y tú corrías a MOJAR el cepillo!",
+   "at": 1.35
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused, fast] Lo ponías bajo el agua. Lo sacudías. ¡Y hasta le ponías sonido!",
+   "at": 4.1
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[fake brushing noises, fast] ¡Chiqui chiqui chiqui!",
+   "at": 7.76
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[tense, slow] Ella tocaba el cepillo…",
+   "at": 9.46
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[satisfied] Mojado. Muy bien.",
+   "at": 11.86
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[smug, fast] Y te ibas a dormir… invicto.",
+   "at": 13.96
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Veinte años después, tu hijo te jura que ya se lavó los dientes.",
+   "at": 16.41
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[too innocent] ¡Ya me los lavé!",
+   "at": 20.14
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[curious, fast] Tocas el cepillo. Mojado. Miras la pasta…",
+   "at": 21.34
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[amused, realizing] Y está igualita. Desde el lunes.",
+   "at": 23.55
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[quiet, moved] Entonces lo entiendes. Tu mamá nunca revisó el cepillo.",
+   "at": 26.34
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[tender, warm] Revisaba la pasta… y te dejaba ganar.",
+   "at": 29.33
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[playful, whispering] Mojado. Muy bien.",
+   "at": 31.78
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "[amused] Pero esa noche…",
+   "at": 33.68
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[suspicious, slow] Papá… ¿te lavaste los dientes?",
+   "at": 35.06
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[nervous, fake brushing noises] Chiqui… chiqui… chiqui.",
+   "at": 37.71
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [
+  {
+   "from": 0,
+   "to": 3.14,
+   "text": "CUANDO MAMÁ PREGUNTABA",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  },
+  {
+   "from": 16.31,
+   "to": 20.06,
+   "text": "20 AÑOS DESPUÉS…",
+   "tone": "info",
+   "y": 0.115,
+   "scale": 1.15
+  },
+  {
+   "from": 39.99,
+   "to": 42.17,
+   "text": "MÁNDASELO A TU MAMÁ",
+   "tone": "title",
+   "y": 0.1,
+   "scale": 0.85
+  }
+ ],
+ "sfx": [
+  {
+   "name": "susto_golpe",
+   "at": 0,
+   "gain": -15
+  },
+  {
+   "name": "whoosh_quick",
+   "at": 1.29,
+   "gain": -11
+  },
+  {
+   "name": "pasos_caminar",
+   "at": 1.39,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "name": "splash",
+   "at": 3.24,
+   "gain": -15,
+   "dur": 0.8
+  },
+  {
+   "name": "drip",
+   "at": 4.24,
+   "gain": -9
+  },
+  {
+   "name": "drip",
+   "at": 4.54,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_short",
+   "at": 5.61,
+   "gain": -13
+  },
+  {
+   "name": "drip",
+   "at": 5.86,
+   "gain": -10
+  },
+  {
+   "name": "drip",
+   "at": 6.01,
+   "gain": -10
+  },
+  {
+   "name": "nariz_ding",
+   "at": 6.52,
+   "gain": -13
+  },
+  {
+   "name": "pop_soft",
+   "at": 7.73,
+   "gain": -10
+  },
+  {
+   "name": "riser",
+   "at": 9.38,
+   "gain": -18,
+   "dur": 1.6
+  },
+  {
+   "name": "latido",
+   "at": 9.58,
+   "gain": -12,
+   "dur": 1.2
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 11,
+   "gain": -11
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 11.94,
+   "gain": -14
+  },
+  {
+   "name": "salto_banca",
+   "at": 13.98,
+   "gain": -11
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 15.26,
+   "gain": -12
+  },
+  {
+   "name": "risas_ninos",
+   "at": 15.46,
+   "gain": -19,
+   "dur": 0.8
+  },
+  {
+   "name": "clock_tick",
+   "at": 16.36,
+   "gain": -9
+  },
+  {
+   "name": "clock_tick",
+   "at": 16.81,
+   "gain": -9
+  },
+  {
+   "name": "pasitos_pantuflas",
+   "at": 17.82,
+   "gain": -12,
+   "dur": 0.8
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 20.56,
+   "gain": -11
+  },
+  {
+   "name": "drip",
+   "at": 21.48,
+   "gain": -9
+  },
+  {
+   "name": "whoosh_short",
+   "at": 22.74,
+   "gain": -14
+  },
+  {
+   "name": "vinilo_inicio",
+   "at": 23.44,
+   "gain": -15
+  },
+  {
+   "name": "nariz_ding",
+   "at": 25.28,
+   "gain": -13
+  },
+  {
+   "name": "latido",
+   "at": 26.24,
+   "gain": -12,
+   "dur": 1
+  },
+  {
+   "name": "whoosh_short",
+   "at": 27.56,
+   "gain": -15
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 29.57,
+   "gain": -15
+  },
+  {
+   "name": "abrazo_calido",
+   "at": 30.5,
+   "gain": -15,
+   "dur": 1.2
+  },
+  {
+   "name": "medalla_brillo",
+   "at": 31.88,
+   "gain": -14
+  },
+  {
+   "name": "clock_tick",
+   "at": 33.58,
+   "gain": -11
+  },
+  {
+   "name": "splash",
+   "at": 33.83,
+   "gain": -19,
+   "dur": 0.6
+  },
+  {
+   "name": "susto_golpe",
+   "at": 34.94,
+   "gain": -11
+  },
+  {
+   "name": "parpadeo_cartoon",
+   "at": 36.14,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft",
+   "at": 37.79,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft",
+   "at": 38.69,
+   "gain": -10
+  },
+  {
+   "name": "pop_soft",
+   "at": 39.59,
+   "gain": -10
+  },
+  {
+   "name": "risas_ninos",
+   "at": 41.07,
+   "gain": -17,
+   "dur": 1
+  }
+ ],
+ "duration": 42.17,
+ "caption_y": [
+  {
+   "from": 0,
+   "to": 42.17,
+   "y": 0.74
+  }
+ ],
+ "yellow": [
+  "dientes?",
+  "MOJAR",
+  "agua.",
+  "sacudías.",
+  "sonido!",
+  "chiqui!",
+  "cepillo…",
+  "Mojado.",
+  "invicto.",
+  "años",
+  "lavé!",
+  "pasta…",
+  "lunes.",
+  "entiendes.",
+  "cepillo.",
+  "ganar.",
+  "noche…",
+  "chiqui."
+ ],
+ "music": {
+  "gain": -16,
+  "duck": true,
+  "boost": 4,
+  "duckDb": -7,
+  "sections": [
+   {
+    "name": "Te lavaste",
+    "emocion": "comedia",
+    "from": 0,
+    "to": 9.38
+   },
+   {
+    "name": "Ella tocaba",
+    "emocion": "intriga",
+    "from": 9.38,
+    "to": 11.74
+   },
+   {
+    "name": "Invicto",
+    "emocion": "comedia",
+    "from": 11.74,
+    "to": 16.31
+   },
+   {
+    "name": "Veinte años",
+    "emocion": "emotivo",
+    "from": 16.31,
+    "to": 26.24
+   },
+   {
+    "name": "Te dejaba ganar",
+    "emocion": "emotivo",
+    "from": 26.24,
+    "to": 33.53
+   },
+   {
+    "name": "Esa noche",
+    "emocion": "comedia",
+    "from": 33.53,
+    "to": 42.17
+   }
+  ],
+  "pieces": [
+   {
+    "seccion": "Te lavaste",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#2",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 0,
+    "dur": 9.38,
+    "src": 6
+   },
+   {
+    "seccion": "Ella tocaba",
+    "emocion": "intriga",
+    "tramo": "reglas-abuela#3",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 9.38,
+    "dur": 2.36,
+    "src": 20.1
+   },
+   {
+    "seccion": "Invicto",
+    "emocion": "comedia",
+    "tramo": "reglas-abuela#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 11.74,
+    "dur": 4.57,
+    "src": 44.6
+   },
+   {
+    "seccion": "Veinte años",
+    "emocion": "emotivo",
+    "tramo": "dragon-mentiras#12",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 16.31,
+    "dur": 9.93,
+    "src": 100.9
+   },
+   {
+    "seccion": "Te dejaba ganar",
+    "emocion": "emotivo",
+    "tramo": "reglas-abuela#10",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/reglas-abuela.mp3",
+    "at": 26.24,
+    "dur": 7.29,
+    "src": 63.71
+   },
+   {
+    "seccion": "Esa noche",
+    "emocion": "comedia",
+    "tramo": "dragon-mentiras#7",
+    "exacta": true,
+    "archivo": "isla/sonido/musica/dragon-mentiras.mp3",
+    "at": 33.53,
+    "dur": 8.64,
+    "src": 42.5
+   }
+  ]
+ }
+}

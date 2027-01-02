@@ -1,0 +1,98 @@
+{
+ "title": "Mojabas el cepillo",
+ "names": [
+  "JC"
+ ],
+ "style": "pro",
+ "lines": [
+  {
+   "id": "m1",
+   "speaker": "mama",
+   "text": "[suspicious, loud] Did you brush your teeth?"
+  },
+  {
+   "id": "n1",
+   "speaker": "narrador",
+   "text": "[playful, fast] Mom would ask… and you ran to WET the toothbrush!"
+  },
+  {
+   "id": "n2",
+   "speaker": "narrador",
+   "text": "[amused, fast] You put it under the water. Shook it. You even did the sound effects!"
+  },
+  {
+   "id": "j1",
+   "speaker": "nino",
+   "text": "[fake brushing noises, fast] Chika chika chika!"
+  },
+  {
+   "id": "n3",
+   "speaker": "narrador",
+   "text": "[tense, slow] She would touch the brush…"
+  },
+  {
+   "id": "m2",
+   "speaker": "mama",
+   "text": "[satisfied] Wet. Good job."
+  },
+  {
+   "id": "n4",
+   "speaker": "narrador",
+   "text": "[smug, fast] And you went to bed… undefeated."
+  },
+  {
+   "id": "n5",
+   "speaker": "narrador",
+   "text": "[nostalgic] Twenty years later, your son swears he already brushed."
+  },
+  {
+   "id": "h1",
+   "speaker": "hijo",
+   "text": "[too innocent] I already brushed!"
+  },
+  {
+   "id": "n6",
+   "speaker": "narrador",
+   "text": "[curious, fast] You touch the brush. Wet. You look at the toothpaste…"
+  },
+  {
+   "id": "n7",
+   "speaker": "narrador",
+   "text": "[amused, realizing] And it looks the same. Since Monday."
+  },
+  {
+   "id": "n8",
+   "speaker": "narrador",
+   "text": "[quiet, moved] And then you get it. Mom never checked the brush."
+  },
+  {
+   "id": "n9",
+   "speaker": "narrador",
+   "text": "[tender, warm] She checked the toothpaste… and let you win."
+  },
+  {
+   "id": "j2",
+   "speaker": "jc",
+   "text": "[playful, whispering] Wet. Good job."
+  },
+  {
+   "id": "n10",
+   "speaker": "narrador",
+   "text": "[amused] But that night…"
+  },
+  {
+   "id": "h2",
+   "speaker": "hijo",
+   "text": "[suspicious, slow] Dad… did you brush your teeth?"
+  },
+  {
+   "id": "j3",
+   "speaker": "jc",
+   "text": "[nervous, fake brushing noises] Chika… chika… chika."
+  }
+ ],
+ "sound_words": [],
+ "fx": [],
+ "banners": [],
+ "sfx": []
+}

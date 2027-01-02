@@ -417,6 +417,14 @@ try {
     const cal = loadCal(); saveCal(cal);
     for (const k of ["youtube", "tiktok"]) for (const e of cal[k]) log(`${k.padEnd(7)} ${fmt(new Date(e.at))} · ${e.titulo || e.slug}`);
   }
+  else if (cmd === "borrar") {
+    // borrar <videoId>: SOLO un video privado que aún no se publicó (para cambiar una versión programada). No se puede deshacer.
+    const v = (await (await api("https://www.googleapis.com/youtube/v3/videos?part=status,snippet&id=" + arg)).json()).items?.[0];
+    if (!v) throw new Error("No existe el video " + arg);
+    if (v.status.privacyStatus !== "private") throw new Error("Solo se borran videos privados sin publicar; este está " + v.status.privacyStatus);
+    await api("https://www.googleapis.com/youtube/v3/videos?id=" + arg, { method: "DELETE" });
+    log(`Borrado: «${v.snippet.title}» (${arg})`);
+  }
   else if (cmd === "subir") await upload(arg);
   else if (cmd === "estado") await estado(arg);
   else if (cmd === "reprogramar") await reprogramar(arg, process.argv[4]);
