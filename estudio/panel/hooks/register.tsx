@@ -67,6 +67,7 @@ function clawd(mood: 'work' | 'done' | 'idle' | 'error'): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -4 24 15" width="96" height="60" shape-rendering="crispEdges"><g>${hop}${px(2, 2, 11, 6)}${px(0, 4, 2, 2)}${px(13, 4, 2, 2)}${eyes}${legs}</g>${term}</svg>`
 }
 
+let lastSig = '', lastDraw = 0
 // ---------------------------------------------------------------- lectura en vivo
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 async function poll($: any): Promise<void> {
@@ -173,6 +174,12 @@ async function poll($: any): Promise<void> {
   while (autoLog.length > 80) autoLog.shift()
   const log = [...(raw.log ?? []), ...autoLog].sort((a, b) => a.t.localeCompare(b.t)).slice(-40)
   const startedAt = raw.startedAt ? Date.parse(raw.startedAt) : now
+  // El panel se redibuja entero en cada cambio: si cambia cada segundo, el scroll se traba.
+  // Solo se redibuja al instante si cambia algo importante; los relojes y contadores, como mucho cada 5 s.
+  const sig = JSON.stringify([raw.project, raw.slug, raw.cmd, log.length, log[log.length - 1]?.msg, stages.map(x => [x.id, x.status, x.detail, x.work.length]), !!ctl.paused, !!ctl.night, busyAction])
+  if (sig === lastSig && now - lastDraw < 5000) return
+  lastSig = sig
+  lastDraw = now
   await update($, snap, () => ({
     project: raw.project ?? '', slug: raw.slug ?? '', stages, cmd: raw.cmd ?? '', log,
     elapsedSec: (now - startedAt) / 1000,
